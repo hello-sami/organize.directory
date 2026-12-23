@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -79,11 +81,11 @@
     <section id="statewide-organizations" class="group-section" data-section="statewide-organizations" data-title="Statewide Organizations">
       <h2 class="hd"><span>Statewide Organizations</span><span class="k" aria-hidden="true">2</span></h2>
       <ol class="groups">
-        <li data-name="utah valley mutual aid" data-desc="utah valley mutual aid is a mutual aid network for the whole utah valley. we seek to empower each other individually and communally through direct action and mutual aid. this might be groceries, medical supplies, prescriptions or other necessities that are hard to acquire in times of panic.">
+        <li data-name="utah valley mutual aid" data-desc="utah valley mutual aid is a mutual aid network for the whole utah valley. we seek to empower each other individually and communally through direct action and mutual aid. this might be groceries, medical supplies, prescriptions or other necessities that are hard to acquire in times of panic." data-url="utahmutualaid.org">
           <div class="row"><span class="line"><span class="name">Utah Valley Mutual Aid</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://utahmutualaid.org/" target="_blank" rel="noopener noreferrer">utahmutualaid.org</a></div>
           <p class="desc">Utah Valley Mutual Aid is a mutual aid network for the whole Utah Valley. We seek to empower each other individually and communally through direct action and mutual aid. This might be groceries, medical supplies, prescriptions or other necessities that are hard to acquire in times of panic.</p>
         </li>
-        <li data-name="unsheltered utah" data-desc="unsheltered utah is a non-profit organization focused on meeting the immediate needs of the unsheltered residents of utah, coordinating with existing social services, while working toward creating employment and permanent housing solutions.">
+        <li data-name="unsheltered utah" data-desc="unsheltered utah is a non-profit organization focused on meeting the immediate needs of the unsheltered residents of utah, coordinating with existing social services, while working toward creating employment and permanent housing solutions." data-url="unshelteredutah.org">
           <div class="row"><span class="line"><span class="name">Unsheltered Utah</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://unshelteredutah.org/" target="_blank" rel="noopener noreferrer">unshelteredutah.org</a></div>
           <p class="desc">Unsheltered Utah is a non-profit organization focused on meeting the immediate needs of the unsheltered residents of Utah, coordinating with existing social services, while working toward creating employment and permanent housing solutions.</p>
         </li>
@@ -101,7 +103,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,11 +69,11 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-1" data-title="">
       <ol class="groups">
-        <li data-name="mendocino county safe space project" data-desc="fort bragg nonprofit serving lgbtqia+ people in mendocino county with support groups, youth scholarships, a gender care closet and safe-space trainings.">
+        <li data-name="mendocino county safe space project" data-desc="fort bragg nonprofit serving lgbtqia+ people in mendocino county with support groups, youth scholarships, a gender care closet and safe-space trainings." data-url="mcssp.org">
           <div class="row"><span class="line"><span class="name">Mendocino County Safe Space Project</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.mcssp.org/" target="_blank" rel="noopener noreferrer">mcssp.org</a></div>
           <p class="desc">Fort Bragg nonprofit serving LGBTQIA+ people in Mendocino County with support groups, youth scholarships, a gender care closet and safe-space trainings.</p>
         </li>
-        <li data-name="mendocino county aids/viral hepatitis network (mcavhn)" data-desc="ukiah-based nonprofit serving mendocino county, offering hiv and hepatitis c support, syringe exchange and other harm reduction services, crisis counseling, and referrals.">
+        <li data-name="mendocino county aids/viral hepatitis network (mcavhn)" data-desc="ukiah-based nonprofit serving mendocino county, offering hiv and hepatitis c support, syringe exchange and other harm reduction services, crisis counseling, and referrals." data-url="mcavhn.org">
           <div class="row"><span class="line"><span class="name">Mendocino County AIDS/Viral Hepatitis Network (MCAVHN)</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://mcavhn.org/" target="_blank" rel="noopener noreferrer">mcavhn.org</a></div>
           <p class="desc">Ukiah-based nonprofit serving Mendocino County, offering HIV and hepatitis C support, syringe exchange and other harm reduction services, crisis counseling, and referrals.</p>
         </li>
@@ -89,7 +91,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,35 +69,35 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="boulder food rescue" data-desc="picks up surplus food from grocers and other donors and redistributes it, mostly by bike, through free grocery programs for low-income communities in boulder, colorado.">
+        <li data-name="boulder food rescue" data-desc="picks up surplus food from grocers and other donors and redistributes it, mostly by bike, through free grocery programs for low-income communities in boulder, colorado." data-url="boulderfoodrescue.org">
           <div class="row"><span class="line"><span class="name">Boulder Food Rescue</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.boulderfoodrescue.org/" target="_blank" rel="noopener noreferrer">boulderfoodrescue.org</a></div>
           <p class="desc">Picks up surplus food from grocers and other donors and redistributes it, mostly by bike, through free grocery programs for low-income communities in Boulder, Colorado.</p>
         </li>
-        <li data-name="rocky mountain peace and justice center" data-desc="boulder peace and social justice center running nonviolence education and action groups on nuclear issues, economic justice, and palestine solidarity.">
+        <li data-name="rocky mountain peace and justice center" data-desc="boulder peace and social justice center running nonviolence education and action groups on nuclear issues, economic justice, and palestine solidarity." data-url="rmpjc.org">
           <div class="row"><span class="line"><span class="name">Rocky Mountain Peace and Justice Center</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.rmpjc.org/" target="_blank" rel="noopener noreferrer">rmpjc.org</a></div>
           <p class="desc">Boulder peace and social justice center running nonviolence education and action groups on nuclear issues, economic justice, and Palestine solidarity.</p>
         </li>
-        <li data-name="boulder community food pantry" data-desc="take what you need. leave what you can. this pantry is all about helping in the fight for decentralized food access and providing care to our neighbors.">
+        <li data-name="boulder community food pantry" data-desc="take what you need. leave what you can. this pantry is all about helping in the fight for decentralized food access and providing care to our neighbors." data-url="instagram.com/boulderfoodpantry">
           <div class="row"><span class="line"><span class="name">Boulder Community Food Pantry</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/boulderfoodpantry/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Take what you need. Leave what you can. This pantry is all about helping in the fight for decentralized food access and providing care to our neighbors.</p>
         </li>
-        <li data-name="boulder food not bombs" data-desc="find us at the bandshell every saturday afternoon. dm to get involved">
+        <li data-name="boulder food not bombs" data-desc="find us at the bandshell every saturday afternoon. dm to get involved" data-url="instagram.com/boulderfoodnotbombs">
           <div class="row"><span class="line"><span class="name">Boulder Food Not Bombs</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/boulderfoodnotbombs/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">find us at the bandshell every saturday afternoon. DM to get involved</p>
         </li>
-        <li data-name="boulder surj" data-desc="showing up for racial justice in boulder, co. through community organizing, mobilizing and education, bsurj moves white people to act for justice.">
+        <li data-name="boulder surj" data-desc="showing up for racial justice in boulder, co. through community organizing, mobilizing and education, bsurj moves white people to act for justice." data-url="instagram.com/boulder_surj">
           <div class="row"><span class="line"><span class="name">Boulder SURJ</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/boulder_surj/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Showing Up for Racial Justice in Boulder, CO. Through community organizing, mobilizing and education, BSURJ moves white people to act for justice.</p>
         </li>
-        <li data-name="boulder dsa" data-desc="democratic socialists of america | boulder, co">
+        <li data-name="boulder dsa" data-desc="democratic socialists of america | boulder, co" data-url="boulderdsa.wordpress.com">
           <div class="row"><span class="line"><span class="name">Boulder DSA</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://boulderdsa.wordpress.com/" target="_blank" rel="noopener noreferrer">boulderdsa.wordpress.com</a></div>
           <p class="desc">Democratic Socialists of America | Boulder, CO</p>
         </li>
-        <li data-name="denver boulder jvp" data-desc="jews organizing in colorado for palestinian liberation and judaism beyond zionism.">
+        <li data-name="denver boulder jvp" data-desc="jews organizing in colorado for palestinian liberation and judaism beyond zionism." data-url="instagram.com/denverboulderjvp">
           <div class="row"><span class="line"><span class="name">Denver Boulder JVP</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/denverboulderjvp/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Jews organizing in Colorado for Palestinian liberation and Judaism beyond Zionism.</p>
         </li>
-        <li data-name="food security network of boulder &amp; broomfield counties" data-desc="advocating for food justice in boulder &amp; broomfield counties colorado">
+        <li data-name="food security network of boulder &amp; broomfield counties" data-desc="advocating for food justice in boulder &amp; broomfield counties colorado" data-url="bbfsn.org">
           <div class="row"><span class="line"><span class="name">Food Security Network of Boulder &amp; Broomfield Counties</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.bbfsn.org/" target="_blank" rel="noopener noreferrer">bbfsn.org</a></div>
           <p class="desc">Advocating for food justice in Boulder &amp; Broomfield Counties Colorado</p>
         </li>
@@ -113,7 +115,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

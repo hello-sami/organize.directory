@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,11 +69,11 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="blackbird infoshop" data-desc="anarchist infoshop and social center in kingston, ny, with a lending library and free store. its café closed to walk-ins in dec 2025, and it now opens for events and by appointment.">
+        <li data-name="blackbird infoshop" data-desc="anarchist infoshop and social center in kingston, ny, with a lending library and free store. its café closed to walk-ins in dec 2025, and it now opens for events and by appointment." data-url="instagram.com/blackbirdinfoshop">
           <div class="row"><span class="line"><span class="name">Blackbird Infoshop</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/blackbirdinfoshop/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Anarchist infoshop and social center in Kingston, NY, with a lending library and free store. Its café closed to walk-ins in Dec 2025, and it now opens for events and by appointment.</p>
         </li>
-        <li data-name="kingston emergency food" data-desc="coalition of groups and volunteers in kingston, ny delivering prepared meals to people in motels and weekly groceries to households, with a 24-hour food hotline.">
+        <li data-name="kingston emergency food" data-desc="coalition of groups and volunteers in kingston, ny delivering prepared meals to people in motels and weekly groceries to households, with a 24-hour food hotline." data-url="kingstonemergencyfood.com">
           <div class="row"><span class="line"><span class="name">Kingston Emergency Food</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.kingstonemergencyfood.com/" target="_blank" rel="noopener noreferrer">kingstonemergencyfood.com</a></div>
           <p class="desc">Coalition of groups and volunteers in Kingston, NY delivering prepared meals to people in motels and weekly groceries to households, with a 24-hour food hotline.</p>
         </li>
@@ -89,7 +91,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

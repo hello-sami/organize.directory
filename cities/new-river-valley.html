@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,7 +69,7 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="future economy collective (formerly southpaw cafe)" data-desc="volunteer-run mutual aid group in blacksburg, va (the group behind the former southpaw cafe) that runs a community space, a 24/7 free fridge, and monthly essential-supply distributions in the new river valley.">
+        <li data-name="future economy collective (formerly southpaw cafe)" data-desc="volunteer-run mutual aid group in blacksburg, va (the group behind the former southpaw cafe) that runs a community space, a 24/7 free fridge, and monthly essential-supply distributions in the new river valley." data-url="futureeconomycollective.org">
           <div class="row"><span class="line"><span class="name">Future Economy Collective (formerly Southpaw Cafe)</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://futureeconomycollective.org/" target="_blank" rel="noopener noreferrer">futureeconomycollective.org</a></div>
           <p class="desc">Volunteer-run mutual aid group in Blacksburg, VA (the group behind the former Southpaw Cafe) that runs a community space, a 24/7 free fridge, and monthly essential-supply distributions in the New River Valley.</p>
         </li>
@@ -85,7 +87,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

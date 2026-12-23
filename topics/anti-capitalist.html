@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,19 +69,19 @@
       <div id="sections-root">
     <section class="group-section" data-section="main" data-title="">
       <ol class="groups">
-        <li data-name="union for radical political economics (urpe)" data-desc="membership organization of academics and activists, founded in 1968, that studies radical political economy. publishes the review of radical political economics and runs conference panels, caucuses and webinars.">
+        <li data-name="union for radical political economics (urpe)" data-desc="membership organization of academics and activists, founded in 1968, that studies radical political economy. publishes the review of radical political economics and runs conference panels, caucuses and webinars." data-url="urpe.org">
           <div class="row"><span class="line"><span class="name">Union for Radical Political Economics (URPE)</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://urpe.org/" target="_blank" rel="noopener noreferrer">urpe.org</a></div>
           <p class="desc">Membership organization of academics and activists, founded in 1968, that studies radical political economy. Publishes the Review of Radical Political Economics and runs conference panels, caucuses and webinars.</p>
         </li>
-        <li data-name="counter currents" data-desc="reader-funded independent news site based in kottayam district, kerala, india. publishes left-leaning articles on politics, movements and the environment, mostly about india.">
+        <li data-name="counter currents" data-desc="reader-funded independent news site based in kottayam district, kerala, india. publishes left-leaning articles on politics, movements and the environment, mostly about india." data-url="countercurrents.org">
           <div class="row"><span class="line"><span class="name">Counter Currents</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://countercurrents.org/" target="_blank" rel="noopener noreferrer">countercurrents.org</a></div>
           <p class="desc">Reader-funded independent news site based in Kottayam district, Kerala, India. Publishes left-leaning articles on politics, movements and the environment, mostly about India.</p>
         </li>
-        <li data-name="green and red podcast" data-desc="podcast hosted by bob buzzanco and scott parkin. interviews organizers, academics and artists on radical environmental, labor and anti-capitalist politics.">
+        <li data-name="green and red podcast" data-desc="podcast hosted by bob buzzanco and scott parkin. interviews organizers, academics and artists on radical environmental, labor and anti-capitalist politics." data-url="greenandredpodcast.org">
           <div class="row"><span class="line"><span class="name">Green and Red Podcast</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://greenandredpodcast.org/" target="_blank" rel="noopener noreferrer">greenandredpodcast.org</a></div>
           <p class="desc">Podcast hosted by Bob Buzzanco and Scott Parkin. Interviews organizers, academics and artists on radical environmental, labor and anti-capitalist politics.</p>
         </li>
-        <li data-name="countervortex" data-desc="independent news and commentary site run by bill weinberg in new york city. publishes daily reports, features and podcasts on global politics, conflict and social movements.">
+        <li data-name="countervortex" data-desc="independent news and commentary site run by bill weinberg in new york city. publishes daily reports, features and podcasts on global politics, conflict and social movements." data-url="countervortex.org">
           <div class="row"><span class="line"><span class="name">CounterVortex</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://countervortex.org/" target="_blank" rel="noopener noreferrer">countervortex.org</a></div>
           <p class="desc">Independent news and commentary site run by Bill Weinberg in New York City. Publishes daily reports, features and podcasts on global politics, conflict and social movements.</p>
         </li>
@@ -97,7 +99,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,51 +69,51 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="black queer &amp; intersectional collective (bqic)" data-desc="grassroots group in columbus working for black lgbtqia+ people. it hands out free resources monthly, runs an emergency fund, and organizes direct actions.">
+        <li data-name="black queer &amp; intersectional collective (bqic)" data-desc="grassroots group in columbus working for black lgbtqia+ people. it hands out free resources monthly, runs an emergency fund, and organizes direct actions." data-url="bqic.net">
           <div class="row"><span class="line"><span class="name">Black Queer &amp; Intersectional Collective (BQIC)</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://bqic.net/" target="_blank" rel="noopener noreferrer">bqic.net</a></div>
           <p class="desc">Grassroots group in Columbus working for Black LGBTQIA+ people. It hands out free resources monthly, runs an emergency fund, and organizes direct actions.</p>
         </li>
-        <li data-name="mutual aid street solidarity (mass)" data-desc="anarchist mutual aid collective in columbus that hands out free hot food and harm reduction supplies in linden on wednesdays at noon.">
+        <li data-name="mutual aid street solidarity (mass)" data-desc="anarchist mutual aid collective in columbus that hands out free hot food and harm reduction supplies in linden on wednesdays at noon." data-url="instagram.com/mass.ohio">
           <div class="row"><span class="line"><span class="name">Mutual Aid Street Solidarity (MASS)</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/mass.ohio" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Anarchist mutual aid collective in Columbus that hands out free hot food and harm reduction supplies in Linden on Wednesdays at noon.</p>
         </li>
-        <li data-name="fnb produce serves central oh" data-desc="distroing free food to our neighbors! interested in getting involved? send us a dm!">
+        <li data-name="fnb produce serves central oh" data-desc="distroing free food to our neighbors! interested in getting involved? send us a dm!" data-url="instagram.com/fnb_produce_serves_central_oh">
           <div class="row"><span class="line"><span class="name">FNB Produce Serves Central OH</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/fnb_produce_serves_central_oh/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Distroing free food to our neighbors! Interested in getting involved? Send us a DM!</p>
         </li>
-        <li data-name="stop the sweeps 614" data-desc="media outlet covering camp evictions and housing injustice">
+        <li data-name="stop the sweeps 614" data-desc="media outlet covering camp evictions and housing injustice" data-url="instagram.com/stopthesweeps614">
           <div class="row"><span class="line"><span class="name">Stop the Sweeps 614</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/stopthesweeps614/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Media outlet covering camp evictions and housing injustice</p>
         </li>
-        <li data-name="central ohio mesh" data-desc="local meshtastic group for the columbus area, organizing an off-grid, low-power mesh radio network; coordinates on discord.">
+        <li data-name="central ohio mesh" data-desc="local meshtastic group for the columbus area, organizing an off-grid, low-power mesh radio network; coordinates on discord." data-url="meshcolumb.us">
           <div class="row"><span class="line"><span class="name">Central Ohio Mesh</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://meshcolumb.us/" target="_blank" rel="noopener noreferrer">meshcolumb.us</a></div>
           <p class="desc">Local Meshtastic group for the Columbus area, organizing an off-grid, low-power mesh radio network; coordinates on Discord.</p>
         </li>
-        <li data-name="columbus diaper coalition" data-desc="providing free diapers to families facing financial hardship via partner agency distribution.">
+        <li data-name="columbus diaper coalition" data-desc="providing free diapers to families facing financial hardship via partner agency distribution." data-url="columbusdiapercoalition.org">
           <div class="row"><span class="line"><span class="name">Columbus Diaper Coalition</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.columbusdiapercoalition.org/" target="_blank" rel="noopener noreferrer">columbusdiapercoalition.org</a></div>
           <p class="desc">Providing free diapers to families facing financial hardship via partner agency distribution.</p>
         </li>
-        <li data-name="columbus dsa" data-desc="columbus chapter of the democratic socialists of america. it runs local campaigns, including a push for district-elected city council, and backs union drives and left candidates.">
+        <li data-name="columbus dsa" data-desc="columbus chapter of the democratic socialists of america. it runs local campaigns, including a push for district-elected city council, and backs union drives and left candidates." data-url="columbusdsa.org">
           <div class="row"><span class="line"><span class="name">Columbus DSA</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.columbusdsa.org/" target="_blank" rel="noopener noreferrer">columbusdsa.org</a></div>
           <p class="desc">Columbus chapter of the Democratic Socialists of America. It runs local campaigns, including a push for district-elected city council, and backs union drives and left candidates.</p>
         </li>
-        <li data-name="columbus safety collective" data-desc="the columbus safety collective exists to create an anti-racist, health centered, nonpolice emergency response program for the city of columbus.">
+        <li data-name="columbus safety collective" data-desc="the columbus safety collective exists to create an anti-racist, health centered, nonpolice emergency response program for the city of columbus." data-url="cbussafety.org">
           <div class="row"><span class="line"><span class="name">Columbus Safety Collective</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://cbussafety.org/" target="_blank" rel="noopener noreferrer">cbussafety.org</a></div>
           <p class="desc">The Columbus Safety Collective exists to create an anti-racist, health centered, nonpolice emergency response program for the city of Columbus.</p>
         </li>
-        <li data-name="columbus food fescue" data-desc="fighting food insecurity and waste in columbus, oh. sign up as a volunteer, donor, or receiving agency—and help us fill plates, not landfills!">
+        <li data-name="columbus food fescue" data-desc="fighting food insecurity and waste in columbus, oh. sign up as a volunteer, donor, or receiving agency—and help us fill plates, not landfills!" data-url="instagram.com/cbusfoodrescue">
           <div class="row"><span class="line"><span class="name">Columbus Food Fescue</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/cbusfoodrescue/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Fighting food insecurity and waste in Columbus, OH. Sign up as a volunteer, donor, or receiving agency—and help us fill plates, not landfills!</p>
         </li>
-        <li data-name="black men build columbus" data-desc="copowering and organizing black men to build power alongside all black people.">
+        <li data-name="black men build columbus" data-desc="copowering and organizing black men to build power alongside all black people." data-url="instagram.com/blackmenbuildcbus">
           <div class="row"><span class="line"><span class="name">Black Men Build Columbus</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/blackmenbuildcbus/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Copowering and organizing Black Men to build POWER alongside all Black People.</p>
         </li>
-        <li data-name="first collective 614" data-desc="we provide necessary and emergency aid, support, and supplies to our unsheltered neighbors through direct camp and street outreach.">
+        <li data-name="first collective 614" data-desc="we provide necessary and emergency aid, support, and supplies to our unsheltered neighbors through direct camp and street outreach." data-url="instagram.com/firstcollective614">
           <div class="row"><span class="line"><span class="name">First Collective 614</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/firstcollective614/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">We provide necessary and emergency aid, support, and supplies to our unsheltered neighbors through direct camp and street outreach.</p>
         </li>
-        <li data-name="psl columbus" data-desc="columbus, ohio branch of the party for socialism and liberation, a socialist party. runs political education courses, protests, and campaign events.">
+        <li data-name="psl columbus" data-desc="columbus, ohio branch of the party for socialism and liberation, a socialist party. runs political education courses, protests, and campaign events." data-url="instagram.com/pslcolumbus">
           <div class="row"><span class="line"><span class="name">PSL Columbus</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/pslcolumbus/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Columbus, Ohio branch of the Party for Socialism and Liberation, a socialist party. Runs political education courses, protests, and campaign events.</p>
         </li>
@@ -129,7 +131,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

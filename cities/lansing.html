@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,27 +69,27 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="everybody reads" data-desc="lansing, michigan bookstore and neighborhood center serving underserved communities. hosts author events, readings, and fundraisers, and preserves local lgbtq+ history.">
+        <li data-name="everybody reads" data-desc="lansing, michigan bookstore and neighborhood center serving underserved communities. hosts author events, readings, and fundraisers, and preserves local lgbtq+ history." data-url="everybodyreadsbooks.com">
           <div class="row"><span class="line"><span class="name">EVERYbody Reads</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.everybodyreadsbooks.com/" target="_blank" rel="noopener noreferrer">everybodyreadsbooks.com</a></div>
           <p class="desc">Lansing, Michigan bookstore and neighborhood center serving underserved communities. Hosts author events, readings, and fundraisers, and preserves local LGBTQ+ history.</p>
         </li>
-        <li data-name="peace education center" data-desc="greater lansing, michigan peace and justice group. publishes peacenotes, runs youth outreach and educational programs, hosts an alternative holiday sale, and awards the tom schneider peacemaker award.">
+        <li data-name="peace education center" data-desc="greater lansing, michigan peace and justice group. publishes peacenotes, runs youth outreach and educational programs, hosts an alternative holiday sale, and awards the tom schneider peacemaker award." data-url="peaceedcenter.org">
           <div class="row"><span class="line"><span class="name">Peace Education Center</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.peaceedcenter.org/" target="_blank" rel="noopener noreferrer">peaceedcenter.org</a></div>
           <p class="desc">Greater Lansing, Michigan peace and justice group. Publishes PeaceNotes, runs youth outreach and educational programs, hosts an Alternative Holiday Sale, and awards the Tom Schneider Peacemaker Award.</p>
         </li>
-        <li data-name="salus center" data-desc="2slgbtqia+ community center in downtown lansing running peer support groups, youth and family programs, events, and free resource hours.">
+        <li data-name="salus center" data-desc="2slgbtqia+ community center in downtown lansing running peer support groups, youth and family programs, events, and free resource hours." data-url="saluscenter.org">
           <div class="row"><span class="line"><span class="name">Salus Center</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.saluscenter.org/" target="_blank" rel="noopener noreferrer">saluscenter.org</a></div>
           <p class="desc">2SLGBTQIA+ community center in downtown Lansing running peer support groups, youth and family programs, events, and free resource hours.</p>
         </li>
-        <li data-name="punks with lunch lansing" data-desc="punks with lunch lansing provides harm reduction services to marginalized or underserved individuals.">
+        <li data-name="punks with lunch lansing" data-desc="punks with lunch lansing provides harm reduction services to marginalized or underserved individuals." data-url="instagram.com/punkswithlunchlansing">
           <div class="row"><span class="line"><span class="name">Punks With Lunch Lansing</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/punkswithlunchlansing" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Punks With Lunch Lansing provides harm reduction services to marginalized or underserved individuals.</p>
         </li>
-        <li data-name="the rent is too damn high - lansing" data-desc="organization advocating the government for rent control, public housing, and homeless services.">
+        <li data-name="the rent is too damn high - lansing" data-desc="organization advocating the government for rent control, public housing, and homeless services." data-url="instagram.com/rentistoodamnhighlansing">
           <div class="row"><span class="line"><span class="name">The Rent Is Too Damn High - Lansing</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/rentistoodamnhighlansing/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Organization advocating the government for rent control, public housing, and homeless services.</p>
         </li>
-        <li data-name="lansing for palestine" data-desc="lansing for palestine focuses on community driven organizing to end us complicity in israeli apartheid, settler colonialism and genocide.">
+        <li data-name="lansing for palestine" data-desc="lansing for palestine focuses on community driven organizing to end us complicity in israeli apartheid, settler colonialism and genocide." data-url="lansingforpalestine.org">
           <div class="row"><span class="line"><span class="name">Lansing for Palestine</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://lansingforpalestine.org/" target="_blank" rel="noopener noreferrer">lansingforpalestine.org</a></div>
           <p class="desc">Lansing for Palestine focuses on community driven organizing to end US complicity in Israeli apartheid, settler colonialism and genocide.</p>
         </li>
@@ -105,7 +107,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

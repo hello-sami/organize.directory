@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,15 +69,15 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="food not bombs daytona" data-desc="a mutual aid collective fostering food justice and community solidarity through free food sharing in daytona beach. they coordinate regular meal distributions, food recovery initiatives, and solidarity networks while building power through direct action, community care, and creating spaces for food sovereignty and collective nourishment.">
+        <li data-name="food not bombs daytona" data-desc="a mutual aid collective fostering food justice and community solidarity through free food sharing in daytona beach. they coordinate regular meal distributions, food recovery initiatives, and solidarity networks while building power through direct action, community care, and creating spaces for food sovereignty and collective nourishment." data-url="instagram.com/daytona_fnb">
           <div class="row"><span class="line"><span class="name">Food Not Bombs Daytona</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/daytona_fnb/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">A mutual aid collective fostering food justice and community solidarity through free food sharing in Daytona Beach. They coordinate regular meal distributions, food recovery initiatives, and solidarity networks while building power through direct action, community care, and creating spaces for food sovereignty and collective nourishment.</p>
         </li>
-        <li data-name="pflag deland/volusia" data-desc="offering support meetings every month to our lgbtqiap+ community, their family members, &amp; allies.">
+        <li data-name="pflag deland/volusia" data-desc="offering support meetings every month to our lgbtqiap+ community, their family members, &amp; allies." data-url="instagram.com/pflagdeland">
           <div class="row"><span class="line"><span class="name">PFLAG DeLand/Volusia</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/pflagdeland/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Offering support meetings every month to our LGBTQIAP+ community, their family members, &amp; allies.</p>
         </li>
-        <li data-name="florida giving gardens" data-desc="student-led nonprofit from daytona state college that grows produce in community gardens at shelters and a rec center in daytona beach and port orange, and shares it with neighbors in need.">
+        <li data-name="florida giving gardens" data-desc="student-led nonprofit from daytona state college that grows produce in community gardens at shelters and a rec center in daytona beach and port orange, and shares it with neighbors in need." data-url="flgivinggardens.org">
           <div class="row"><span class="line"><span class="name">Florida Giving Gardens</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.flgivinggardens.org/" target="_blank" rel="noopener noreferrer">flgivinggardens.org</a></div>
           <p class="desc">Student-led nonprofit from Daytona State College that grows produce in community gardens at shelters and a rec center in Daytona Beach and Port Orange, and shares it with neighbors in need.</p>
         </li>
@@ -93,7 +95,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

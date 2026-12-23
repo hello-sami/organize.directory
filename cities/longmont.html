@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,23 +69,23 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="longmont for palestine" data-desc="longmont, co residents' group advocating for palestinian liberation through weekly vigils, teatime gatherings, teach-ins and fundraisers.">
+        <li data-name="longmont for palestine" data-desc="longmont, co residents' group advocating for palestinian liberation through weekly vigils, teatime gatherings, teach-ins and fundraisers." data-url="longmontforpalestine.org">
           <div class="row"><span class="line"><span class="name">Longmont for Palestine</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://longmontforpalestine.org/" target="_blank" rel="noopener noreferrer">longmontforpalestine.org</a></div>
           <p class="desc">Longmont, CO residents' group advocating for Palestinian liberation through weekly vigils, teatime gatherings, teach-ins and fundraisers.</p>
         </li>
-        <li data-name="longmont food rescue" data-desc="redistributing perishable food — just in time! fighting for a more just and less wasteful food system">
+        <li data-name="longmont food rescue" data-desc="redistributing perishable food — just in time! fighting for a more just and less wasteful food system" data-url="longmontfoodrescue.org">
           <div class="row"><span class="line"><span class="name">Longmont Food Rescue</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.longmontfoodrescue.org/" target="_blank" rel="noopener noreferrer">longmontfoodrescue.org</a></div>
           <p class="desc">Redistributing perishable food — just in time! Fighting for a more just and less wasteful food system</p>
         </li>
-        <li data-name="longmont community fridges" data-desc="a collaborative effort between longmontfoodrescue and uproot to increase 24/7 access to food in the longmont community">
+        <li data-name="longmont community fridges" data-desc="a collaborative effort between longmontfoodrescue and uproot to increase 24/7 access to food in the longmont community" data-url="instagram.com/longmontcommunityfridges">
           <div class="row"><span class="line"><span class="name">Longmont Community Fridges</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/longmontcommunityfridges" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">A collaborative effort between Longmontfoodrescue and UpRoot to increase 24/7 access to food in the Longmont community</p>
         </li>
-        <li data-name="safe boulder" data-desc="an abolitionist group in boulder, colorado that does mutual aid and direct action with and for unhoused people. it also runs a zine distro.">
+        <li data-name="safe boulder" data-desc="an abolitionist group in boulder, colorado that does mutual aid and direct action with and for unhoused people. it also runs a zine distro." data-url="safeboulder.org">
           <div class="row"><span class="line"><span class="name">SAFE Boulder</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://safeboulder.org/" target="_blank" rel="noopener noreferrer">safeboulder.org</a></div>
           <p class="desc">An abolitionist group in Boulder, Colorado that does mutual aid and direct action with and for unhoused people. It also runs a zine distro.</p>
         </li>
-        <li data-name="the wagon people" data-desc="hot food, first aid + cold supplies for our unhoused people of longmont">
+        <li data-name="the wagon people" data-desc="hot food, first aid + cold supplies for our unhoused people of longmont" data-url="instagram.com/thewagonpeople.co">
           <div class="row"><span class="line"><span class="name">The Wagon People</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/thewagonpeople.co/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Hot Food, First Aid + Cold Supplies for our unhoused people of Longmont</p>
         </li>
@@ -101,7 +103,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

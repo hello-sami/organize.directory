@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -79,15 +81,15 @@
     <section id="statewide-organizations" class="group-section" data-section="statewide-organizations" data-title="Statewide Organizations">
       <h2 class="hd"><span>Statewide Organizations</span><span class="k" aria-hidden="true">3</span></h2>
       <ol class="groups">
-        <li data-name="equality state policy center" data-desc="a statewide organization coordinating mutual aid and community support initiatives across wyoming. they build networks of solidarity through policy research, civic engagement, and community organizing while advocating for social, economic, and environmental justice.">
+        <li data-name="equality state policy center" data-desc="a statewide organization coordinating mutual aid and community support initiatives across wyoming. they build networks of solidarity through policy research, civic engagement, and community organizing while advocating for social, economic, and environmental justice." data-url="equalitystate.org">
           <div class="row"><span class="line"><span class="name">Equality State Policy Center</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://equalitystate.org/" target="_blank" rel="noopener noreferrer">equalitystate.org</a></div>
           <p class="desc">A statewide organization coordinating mutual aid and community support initiatives across Wyoming. They build networks of solidarity through policy research, civic engagement, and community organizing while advocating for social, economic, and environmental justice.</p>
         </li>
-        <li data-name="juntos wyoming" data-desc="immigrant advocacy nonprofit based in cheyenne, with hubs in casper, laramie and rock springs. it runs know your rights trainings, the wyoming rapid response network, and legal clinics.">
+        <li data-name="juntos wyoming" data-desc="immigrant advocacy nonprofit based in cheyenne, with hubs in casper, laramie and rock springs. it runs know your rights trainings, the wyoming rapid response network, and legal clinics." data-url="juntoswyoming.org">
           <div class="row"><span class="line"><span class="name">Juntos Wyoming</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://juntoswyoming.org/" target="_blank" rel="noopener noreferrer">juntoswyoming.org</a></div>
           <p class="desc">Immigrant advocacy nonprofit based in Cheyenne, with hubs in Casper, Laramie and Rock Springs. It runs Know Your Rights trainings, the Wyoming Rapid Response Network, and legal clinics.</p>
         </li>
-        <li data-name="chelsea's fund" data-desc="chelsea's fund enables access to abortion services through funding, information and advocacy.">
+        <li data-name="chelsea's fund" data-desc="chelsea's fund enables access to abortion services through funding, information and advocacy." data-url="chelseasfund.org">
           <div class="row"><span class="line"><span class="name">Chelsea's Fund</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://chelseasfund.org/" target="_blank" rel="noopener noreferrer">chelseasfund.org</a></div>
           <p class="desc">Chelsea's Fund enables access to abortion services through funding, information and advocacy.</p>
         </li>
@@ -105,7 +107,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

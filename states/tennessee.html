@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -81,35 +83,35 @@
     <section id="statewide-organizations" class="group-section" data-section="statewide-organizations" data-title="Statewide Organizations">
       <h2 class="hd"><span>Statewide Organizations</span><span class="k" aria-hidden="true">8</span></h2>
       <ol class="groups">
-        <li data-name="the stay project" data-desc="network of appalachian young people aged 14-30 organizing across central and southern appalachia, with a summer institute, a member support fund, and a black appalachian youth network.">
+        <li data-name="the stay project" data-desc="network of appalachian young people aged 14-30 organizing across central and southern appalachia, with a summer institute, a member support fund, and a black appalachian youth network." data-url="thestayproject.net">
           <div class="row"><span class="line"><span class="name">The STAY Project</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.thestayproject.net/" target="_blank" rel="noopener noreferrer">thestayproject.net</a></div>
           <p class="desc">Network of Appalachian young people aged 14-30 organizing across Central and Southern Appalachia, with a summer institute, a member support fund, and a Black Appalachian youth network.</p>
         </li>
-        <li data-name="tennessee immigrant &amp; refugee rights coalition (tirrc)" data-desc="immigrant- and refugee-led nonprofit in nashville, founded 2003, that organizes, does policy advocacy, and offers citizenship help, a resource line, and know your rights education across tennessee.">
+        <li data-name="tennessee immigrant &amp; refugee rights coalition (tirrc)" data-desc="immigrant- and refugee-led nonprofit in nashville, founded 2003, that organizes, does policy advocacy, and offers citizenship help, a resource line, and know your rights education across tennessee." data-url="tnimmigrant.org">
           <div class="row"><span class="line"><span class="name">Tennessee Immigrant &amp; Refugee Rights Coalition (TIRRC)</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.tnimmigrant.org/" target="_blank" rel="noopener noreferrer">tnimmigrant.org</a></div>
           <p class="desc">Immigrant- and refugee-led nonprofit in Nashville, founded 2003, that organizes, does policy advocacy, and offers citizenship help, a resource line, and Know Your Rights education across Tennessee.</p>
         </li>
-        <li data-name="the remix" data-desc="a mutual aid collective building community power and solidarity across tennessee. they coordinate direct support, resource sharing, and community care initiatives while fostering collective liberation through grassroots organizing and mutual aid networks.">
+        <li data-name="the remix" data-desc="a mutual aid collective building community power and solidarity across tennessee. they coordinate direct support, resource sharing, and community care initiatives while fostering collective liberation through grassroots organizing and mutual aid networks." data-url="instagram.com/theremix_tn">
           <div class="row"><span class="line"><span class="name">The Remix</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/theremix_tn" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">A mutual aid collective building community power and solidarity across Tennessee. They coordinate direct support, resource sharing, and community care initiatives while fostering collective liberation through grassroots organizing and mutual aid networks.</p>
         </li>
-        <li data-name="surj blount county" data-desc="blount county, tennessee chapter of showing up for racial justice, which organizes white people for racial justice and meets monthly.">
+        <li data-name="surj blount county" data-desc="blount county, tennessee chapter of showing up for racial justice, which organizes white people for racial justice and meets monthly." data-url="blountcountysurj.weebly.com">
           <div class="row"><span class="line"><span class="name">SURJ Blount County</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://blountcountysurj.weebly.com/" target="_blank" rel="noopener noreferrer">blountcountysurj.weebly.com</a></div>
           <p class="desc">Blount County, Tennessee chapter of Showing Up for Racial Justice, which organizes white people for racial justice and meets monthly.</p>
         </li>
-        <li data-name="highlander research and education center" data-desc="highlander serves as a catalyst for grassroots organizing and movement building in appalachia and the south.">
+        <li data-name="highlander research and education center" data-desc="highlander serves as a catalyst for grassroots organizing and movement building in appalachia and the south." data-url="beta.highlandercenter.org">
           <div class="row"><span class="line"><span class="name">Highlander Research and Education Center</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://beta.highlandercenter.org/" target="_blank" rel="noopener noreferrer">beta.highlandercenter.org</a></div>
           <p class="desc">Highlander serves as a catalyst for grassroots organizing and movement building in Appalachia and the South.</p>
         </li>
-        <li data-name="the equity alliance" data-desc="building independent black political power since 2016.">
+        <li data-name="the equity alliance" data-desc="building independent black political power since 2016." data-url="theequityalliance.org">
           <div class="row"><span class="line"><span class="name">The Equity Alliance</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://theequityalliance.org/" target="_blank" rel="noopener noreferrer">theequityalliance.org</a></div>
           <p class="desc">Building independent Black political power since 2016.</p>
         </li>
-        <li data-name="mid-south for abolition (ms4a)" data-desc="we are a member lead organization based in west tennessee (chickasaw land) looking to help organize to abolish police and prisons across the entire mid-south area, and replace those systems with systems that actually benefit our communities.">
+        <li data-name="mid-south for abolition (ms4a)" data-desc="we are a member lead organization based in west tennessee (chickasaw land) looking to help organize to abolish police and prisons across the entire mid-south area, and replace those systems with systems that actually benefit our communities." data-url="midsouth4abolition.wixsite.com/ms4a">
           <div class="row"><span class="line"><span class="name">Mid-South for Abolition (MS4A)</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://midsouth4abolition.wixsite.com/ms4a" target="_blank" rel="noopener noreferrer">midsouth4abolition.wixsite.com</a></div>
           <p class="desc">We are a member lead organization based in West Tennessee (Chickasaw land) looking to help organize to abolish police and prisons across the entire Mid-south area, and replace those systems with systems that actually benefit our communities.</p>
         </li>
-        <li data-name="hellbender harm reduction" data-desc="harm reduction supplies and advancing policies that support people who use drugs">
+        <li data-name="hellbender harm reduction" data-desc="harm reduction supplies and advancing policies that support people who use drugs" data-url="hellbenderharmreduction.org">
           <div class="row"><span class="line"><span class="name">Hellbender Harm Reduction</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.hellbenderharmreduction.org/" target="_blank" rel="noopener noreferrer">hellbenderharmreduction.org</a></div>
           <p class="desc">harm reduction supplies and advancing policies that support people who use drugs</p>
         </li>
@@ -127,7 +129,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

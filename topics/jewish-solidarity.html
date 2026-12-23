@@ -26,9 +26,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -74,7 +76,7 @@
     <section id="resources-archives" class="group-section" data-section="resources-archives" data-title="Resources &amp; Archives">
       <h2 class="hd"><span>Resources &amp; Archives</span><span class="k" aria-hidden="true">1</span></h2>
       <ol class="groups">
-        <li data-name="jewish zine archive" data-desc="physical and digital archive of zines by jewish writers and artists, housed at the blacklidge community collective in tucson, az. it accepts zine submissions and runs the jewish zine fest.">
+        <li data-name="jewish zine archive" data-desc="physical and digital archive of zines by jewish writers and artists, housed at the blacklidge community collective in tucson, az. it accepts zine submissions and runs the jewish zine fest." data-url="jewishzinearchive.com">
           <div class="row"><span class="line"><span class="name">Jewish Zine Archive</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://jewishzinearchive.com/" target="_blank" rel="noopener noreferrer">jewishzinearchive.com</a></div>
           <p class="desc">Physical and digital archive of zines by Jewish writers and artists, housed at the Blacklidge Community Collective in Tucson, AZ. It accepts zine submissions and runs the Jewish Zine Fest.</p>
         </li>
@@ -84,7 +86,7 @@
     <section id="jewish-anti-zionist-organizations" class="group-section" data-section="jewish-anti-zionist-organizations" data-title="Jewish Anti-Zionist Organizations">
       <h2 class="hd"><span>Jewish Anti-Zionist Organizations</span><span class="k" aria-hidden="true">1</span></h2>
       <ol class="groups">
-        <li data-name="international jewish antizionist network (ijan)" data-desc="international network of anti-zionist jews with chapters in several countries. does education, campaigns, and actions in support of palestinian rights.">
+        <li data-name="international jewish antizionist network (ijan)" data-desc="international network of anti-zionist jews with chapters in several countries. does education, campaigns, and actions in support of palestinian rights." data-url="ijan.org">
           <div class="row"><span class="line"><span class="name">International Jewish Antizionist Network (IJAN)</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://ijan.org/" target="_blank" rel="noopener noreferrer">ijan.org</a></div>
           <p class="desc">International network of anti-Zionist Jews with chapters in several countries. Does education, campaigns, and actions in support of Palestinian rights.</p>
         </li>
@@ -102,7 +104,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,15 +69,15 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="nevada county iww" data-desc="a grassroots labor union advocating for workers' rights, solidarity, and community organizing through direct action and local events">
+        <li data-name="nevada county iww" data-desc="a grassroots labor union advocating for workers' rights, solidarity, and community organizing through direct action and local events" data-url="instagram.com/nevadacountyiww">
           <div class="row"><span class="line"><span class="name">Nevada County IWW</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/nevadacountyiww/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">A grassroots labor union advocating for workers' rights, solidarity, and community organizing through direct action and local events</p>
         </li>
-        <li data-name="nevada county mutual aid" data-desc="rural organizing solidarity and mutual aid distributions, meets every first friday.">
+        <li data-name="nevada county mutual aid" data-desc="rural organizing solidarity and mutual aid distributions, meets every first friday." data-url="instagram.com/ncmutualaid">
           <div class="row"><span class="line"><span class="name">Nevada County Mutual Aid</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/ncmutualaid/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Rural Organizing Solidarity and mutual aid distributions, meets every first Friday.</p>
         </li>
-        <li data-name="yuba harm reduction" data-desc="harm reduction in grass valley &amp; nevada city, ca">
+        <li data-name="yuba harm reduction" data-desc="harm reduction in grass valley &amp; nevada city, ca" data-url="yubaharmreduction.com">
           <div class="row"><span class="line"><span class="name">Yuba Harm Reduction</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://yubaharmreduction.com/" target="_blank" rel="noopener noreferrer">yubaharmreduction.com</a></div>
           <p class="desc">Harm Reduction in Grass Valley &amp; Nevada City, CA</p>
         </li>
@@ -93,7 +95,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

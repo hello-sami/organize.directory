@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,23 +69,23 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="appalachian prison book project" data-desc="apbp sends free books to people imprisoned in six appalachian states (west virginia, virginia, tennessee, kentucky, ohio, and maryland), hosts book clubs inside prisons in our region, and is leading an effort to bring for-credit college courses into prison.">
+        <li data-name="appalachian prison book project" data-desc="apbp sends free books to people imprisoned in six appalachian states (west virginia, virginia, tennessee, kentucky, ohio, and maryland), hosts book clubs inside prisons in our region, and is leading an effort to bring for-credit college courses into prison." data-url="appalachianprisonbookproject.org">
           <div class="row"><span class="line"><span class="name">Appalachian Prison Book Project</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://appalachianprisonbookproject.org/" target="_blank" rel="noopener noreferrer">appalachianprisonbookproject.org</a></div>
           <p class="desc">APBP sends free books to people imprisoned in six Appalachian states (West Virginia, Virginia, Tennessee, Kentucky, Ohio, and Maryland), hosts book clubs inside prisons in our region, and is leading an effort to bring for-credit college courses into prison.</p>
         </li>
-        <li data-name="morgantown mutual aid" data-desc="we are citizens of morgantown working together to care for one another. we distribute supplies and connect community members with local resources.">
+        <li data-name="morgantown mutual aid" data-desc="we are citizens of morgantown working together to care for one another. we distribute supplies and connect community members with local resources." data-url="instagram.com/morgantown_wv_mutual_aid">
           <div class="row"><span class="line"><span class="name">Morgantown Mutual Aid</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/morgantown_wv_mutual_aid/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">We are citizens of Morgantown working together to care for one another. We distribute supplies and connect community members with local resources.</p>
         </li>
-        <li data-name="morgantown food not bombs" data-desc="morgantown wv's food not bombs chapter. free soup for the revolution.">
+        <li data-name="morgantown food not bombs" data-desc="morgantown wv's food not bombs chapter. free soup for the revolution." data-url="instagram.com/morgantownfnb">
           <div class="row"><span class="line"><span class="name">Morgantown Food Not Bombs</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/morgantownfnb/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Morgantown WV's Food Not Bombs chapter. Free soup for the revolution.</p>
         </li>
-        <li data-name="morgantown coalition for housing action (mocha)" data-desc="working to bridge gaps in resources &amp; advocacy for our unsheltered neighbors in morgantown, wv">
+        <li data-name="morgantown coalition for housing action (mocha)" data-desc="working to bridge gaps in resources &amp; advocacy for our unsheltered neighbors in morgantown, wv" data-url="instagram.com/wvmocha">
           <div class="row"><span class="line"><span class="name">Morgantown Coalition for Housing Action (MoCHA)</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/wvmocha/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Working to bridge gaps in resources &amp; advocacy for our unsheltered neighbors in Morgantown, WV</p>
         </li>
-        <li data-name="project rainbow wv" data-desc="runs the rainbow house in morgantown, west virginia's first lgbtq+ emergency shelter: a low-barrier, 24-bed shelter that puts unhoused lgbtq+ people first but is open to all.">
+        <li data-name="project rainbow wv" data-desc="runs the rainbow house in morgantown, west virginia's first lgbtq+ emergency shelter: a low-barrier, 24-bed shelter that puts unhoused lgbtq+ people first but is open to all." data-url="projectrainbowwv.com">
           <div class="row"><span class="line"><span class="name">Project Rainbow WV</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.projectrainbowwv.com/" target="_blank" rel="noopener noreferrer">projectrainbowwv.com</a></div>
           <p class="desc">Runs the Rainbow House in Morgantown, West Virginia's first LGBTQ+ emergency shelter: a low-barrier, 24-bed shelter that puts unhoused LGBTQ+ people first but is open to all.</p>
         </li>
@@ -101,7 +103,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

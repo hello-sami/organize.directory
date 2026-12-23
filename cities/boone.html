@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,19 +69,19 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="high country mutual aid" data-desc="volunteer mutual aid group in boone and the north carolina high country, formed in 2024, working on needs like food, housing and healthcare access. holds monthly open meetings.">
+        <li data-name="high country mutual aid" data-desc="volunteer mutual aid group in boone and the north carolina high country, formed in 2024, working on needs like food, housing and healthcare access. holds monthly open meetings." data-url="highcountrymutualaid.org">
           <div class="row"><span class="line"><span class="name">High Country Mutual Aid</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.highcountrymutualaid.org/" target="_blank" rel="noopener noreferrer">highcountrymutualaid.org</a></div>
           <p class="desc">Volunteer mutual aid group in Boone and the North Carolina High Country, formed in 2024, working on needs like food, housing and healthcare access. Holds monthly open meetings.</p>
         </li>
-        <li data-name="high country peace and justice" data-desc="hcpj is a grassroots organization focused on education and action around the increasing intersection of global environmental, peace and justice crises">
+        <li data-name="high country peace and justice" data-desc="hcpj is a grassroots organization focused on education and action around the increasing intersection of global environmental, peace and justice crises" data-url="instagram.com/hcpeacejustice">
           <div class="row"><span class="line"><span class="name">High Country Peace and Justice</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/hcpeacejustice/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">HCPJ is a grassroots organization focused on education and action around the increasing intersection of global environmental, peace and justice crises</p>
         </li>
-        <li data-name="appalachian abortion support collective" data-desc="a local source of information for people seeking abortion information in and around boone, north carolina.">
+        <li data-name="appalachian abortion support collective" data-desc="a local source of information for people seeking abortion information in and around boone, north carolina." data-url="instagram.com/booneabortionsupport">
           <div class="row"><span class="line"><span class="name">Appalachian Abortion Support Collective</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/booneabortionsupport/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">A local source of information for people seeking abortion information in and around Boone, North Carolina.</p>
         </li>
-        <li data-name="little free pantry of boone" data-desc="give what you can, take what you need. we are a pantry located at 130 poplar grove road connector available to all.">
+        <li data-name="little free pantry of boone" data-desc="give what you can, take what you need. we are a pantry located at 130 poplar grove road connector available to all." data-url="lfpofboone.wixsite.com/boonepantry">
           <div class="row"><span class="line"><span class="name">Little Free Pantry of Boone</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://lfpofboone.wixsite.com/boonepantry" target="_blank" rel="noopener noreferrer">lfpofboone.wixsite.com</a></div>
           <p class="desc">Give what you can, take what you need. We are a pantry located at 130 Poplar Grove Road Connector available to ALL.</p>
         </li>
@@ -97,7 +99,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

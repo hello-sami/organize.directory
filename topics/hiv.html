@@ -26,9 +26,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -71,7 +73,7 @@
     <section id="regional-organizations" class="group-section" data-section="regional-organizations" data-title="Regional Organizations">
       <h2 class="hd"><span>Regional Organizations</span><span class="k" aria-hidden="true">1</span></h2>
       <ol class="groups">
-        <li data-name="southern aids coalition" data-desc="regional coalition working to end hiv and sti epidemics in the u.s. south through policy advocacy, grantmaking, leadership development, and trainings. hosts the annual saving ourselves symposium.">
+        <li data-name="southern aids coalition" data-desc="regional coalition working to end hiv and sti epidemics in the u.s. south through policy advocacy, grantmaking, leadership development, and trainings. hosts the annual saving ourselves symposium." data-url="southernaidscoalition.org">
           <div class="row"><span class="line"><span class="name">Southern AIDS Coalition</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://southernaidscoalition.org/" target="_blank" rel="noopener noreferrer">southernaidscoalition.org</a></div>
           <p class="desc">Regional coalition working to end HIV and STI epidemics in the U.S. South through policy advocacy, grantmaking, leadership development, and trainings. Hosts the annual Saving Ourselves Symposium.</p>
         </li>
@@ -89,7 +91,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

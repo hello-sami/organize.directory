@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,31 +69,31 @@
       <div id="sections-root">
     <section class="group-section" data-section="main" data-title="">
       <ol class="groups">
-        <li data-name="national network of abortion funds" data-desc="network of organizations that help people access and pay for abortions, providing financial assistance and practical support.">
+        <li data-name="national network of abortion funds" data-desc="network of organizations that help people access and pay for abortions, providing financial assistance and practical support." data-url="abortionfunds.org">
           <div class="row"><span class="line"><span class="name">National Network of Abortion Funds</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://abortionfunds.org/" target="_blank" rel="noopener noreferrer">abortionfunds.org</a></div>
           <p class="desc">Network of organizations that help people access and pay for abortions, providing financial assistance and practical support.</p>
         </li>
-        <li data-name="plan c" data-desc="information about how to access at-home abortion pill options online.">
+        <li data-name="plan c" data-desc="information about how to access at-home abortion pill options online." data-url="plancpills.org">
           <div class="row"><span class="line"><span class="name">Plan C</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.plancpills.org/" target="_blank" rel="noopener noreferrer">plancpills.org</a></div>
           <p class="desc">Information about how to access at-home abortion pill options online.</p>
         </li>
-        <li data-name="i need an a" data-desc="directory of verified abortion clinics, information about financial assistance, and logistical support.">
+        <li data-name="i need an a" data-desc="directory of verified abortion clinics, information about financial assistance, and logistical support." data-url="ineedana.com">
           <div class="row"><span class="line"><span class="name">I Need an A</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.ineedana.com/" target="_blank" rel="noopener noreferrer">ineedana.com</a></div>
           <p class="desc">Directory of verified abortion clinics, information about financial assistance, and logistical support.</p>
         </li>
-        <li data-name="brigid alliance" data-desc="we support people nationwide who must travel for abortion care - funding and arranging logistics for transportation, food, lodging, childcare &amp; more.">
+        <li data-name="brigid alliance" data-desc="we support people nationwide who must travel for abortion care - funding and arranging logistics for transportation, food, lodging, childcare &amp; more." data-url="brigidalliance.org">
           <div class="row"><span class="line"><span class="name">Brigid Alliance</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://brigidalliance.org/" target="_blank" rel="noopener noreferrer">brigidalliance.org</a></div>
           <p class="desc">We support people nationwide who must travel for abortion care - funding and arranging logistics for transportation, food, lodging, childcare &amp; more.</p>
         </li>
-        <li data-name="repro care" data-desc="connects people seeking abortions with community support for practical needs like transportation, lodging, childcare, and emotional support.">
+        <li data-name="repro care" data-desc="connects people seeking abortions with community support for practical needs like transportation, lodging, childcare, and emotional support." data-url="reprocare.com">
           <div class="row"><span class="line"><span class="name">Repro Care</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.reprocare.com/" target="_blank" rel="noopener noreferrer">reprocare.com</a></div>
           <p class="desc">Connects people seeking abortions with community support for practical needs like transportation, lodging, childcare, and emotional support.</p>
         </li>
-        <li data-name="repro legal defense fund" data-desc="provides legal support and defense funds for people facing criminalization for self-managed abortion.">
+        <li data-name="repro legal defense fund" data-desc="provides legal support and defense funds for people facing criminalization for self-managed abortion." data-url="reprolegaldefensefund.org">
           <div class="row"><span class="line"><span class="name">Repro Legal Defense Fund</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://reprolegaldefensefund.org/" target="_blank" rel="noopener noreferrer">reprolegaldefensefund.org</a></div>
           <p class="desc">Provides legal support and defense funds for people facing criminalization for self-managed abortion.</p>
         </li>
-        <li data-name="expose fake clinics" data-desc="take action with us to make sure no one gets tricked, manipulated, and shamed by anti-abortion fake clinics!">
+        <li data-name="expose fake clinics" data-desc="take action with us to make sure no one gets tricked, manipulated, and shamed by anti-abortion fake clinics!" data-url="exposefakeclinics.com">
           <div class="row"><span class="line"><span class="name">Expose Fake Clinics</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.exposefakeclinics.com/" target="_blank" rel="noopener noreferrer">exposefakeclinics.com</a></div>
           <p class="desc">Take action with us to make sure no one gets tricked, manipulated, and shamed by anti-abortion fake clinics!</p>
         </li>
@@ -109,7 +111,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -81,23 +83,23 @@
     <section id="statewide-organizations" class="group-section" data-section="statewide-organizations" data-title="Statewide Organizations">
       <h2 class="hd"><span>Statewide Organizations</span><span class="k" aria-hidden="true">5</span></h2>
       <ol class="groups">
-        <li data-name="live free autonomy collective" data-desc="new hampshire fund that pays for abortion care and gender-affirming care (the repro fund and trans care fund) and distributes free emergency contraception. formerly reproductive freedom fund of nh.">
+        <li data-name="live free autonomy collective" data-desc="new hampshire fund that pays for abortion care and gender-affirming care (the repro fund and trans care fund) and distributes free emergency contraception. formerly reproductive freedom fund of nh." data-url="livefreeautonomy.org">
           <div class="row"><span class="line"><span class="name">Live Free Autonomy Collective</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.livefreeautonomy.org/" target="_blank" rel="noopener noreferrer">livefreeautonomy.org</a></div>
           <p class="desc">New Hampshire fund that pays for abortion care and gender-affirming care (the Repro Fund and Trans Care Fund) and distributes free emergency contraception. Formerly Reproductive Freedom Fund of NH.</p>
         </li>
-        <li data-name="insubordination station" data-desc="registered syringe service program providing harm reduction supplies and community education in new hampshire.">
+        <li data-name="insubordination station" data-desc="registered syringe service program providing harm reduction supplies and community education in new hampshire." data-url="instagram.com/insubordination_station_">
           <div class="row"><span class="line"><span class="name">Insubordination Station</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/insubordination_station_/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">registered Syringe Service Program providing harm reduction supplies and community education in New Hampshire.</p>
         </li>
-        <li data-name="603 equality" data-desc="603 equality is a community driven, statewide organization that works to connect, educate, and advocate for lgbtq+ people across nh.">
+        <li data-name="603 equality" data-desc="603 equality is a community driven, statewide organization that works to connect, educate, and advocate for lgbtq+ people across nh." data-url="603equality.org">
           <div class="row"><span class="line"><span class="name">603 Equality</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://603equality.org/" target="_blank" rel="noopener noreferrer">603equality.org</a></div>
           <p class="desc">603 Equality is a community driven, statewide organization that works to connect, educate, and advocate for LGBTQ+ people across NH.</p>
         </li>
-        <li data-name="nh mutual aid relief fund" data-desc="volunteer-run new hampshire group that runs free stores and street outreach, giving out food and supplies, with free stores in manchester, rochester and dover.">
+        <li data-name="nh mutual aid relief fund" data-desc="volunteer-run new hampshire group that runs free stores and street outreach, giving out food and supplies, with free stores in manchester, rochester and dover." data-url="nhmarf.org">
           <div class="row"><span class="line"><span class="name">NH Mutual Aid Relief Fund</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.nhmarf.org/" target="_blank" rel="noopener noreferrer">nhmarf.org</a></div>
           <p class="desc">Volunteer-run New Hampshire group that runs free stores and street outreach, giving out food and supplies, with free stores in Manchester, Rochester and Dover.</p>
         </li>
-        <li data-name="nh trans action" data-desc="building a movement to fight for trans rights in new hampshire.">
+        <li data-name="nh trans action" data-desc="building a movement to fight for trans rights in new hampshire." data-url="instagram.com/nhtransaction">
           <div class="row"><span class="line"><span class="name">NH Trans Action</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/nhtransaction/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Building a movement to fight for trans rights in New Hampshire.</p>
         </li>
@@ -115,7 +117,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

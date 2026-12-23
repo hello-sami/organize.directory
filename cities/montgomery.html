@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,7 +69,7 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="mutual aid montgomery" data-desc="montgomery, alabama mutual aid group started in may 2020 during covid. members share resources and services through a facebook group on a give-what-you-can, take-what-you-need basis.">
+        <li data-name="mutual aid montgomery" data-desc="montgomery, alabama mutual aid group started in may 2020 during covid. members share resources and services through a facebook group on a give-what-you-can, take-what-you-need basis." data-url="facebook.com/groups/mutualaidmontgomery">
           <div class="row"><span class="line"><span class="name">Mutual Aid Montgomery</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.facebook.com/groups/mutualaidmontgomery" target="_blank" rel="noopener noreferrer">facebook.com</a></div>
           <p class="desc">Montgomery, Alabama mutual aid group started in May 2020 during COVID. Members share resources and services through a Facebook group on a give-what-you-can, take-what-you-need basis.</p>
         </li>
@@ -85,7 +87,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -77,11 +79,11 @@
     <section id="statewide-organizations" class="group-section" data-section="statewide-organizations" data-title="Statewide Organizations">
       <h2 class="hd"><span>Statewide Organizations</span><span class="k" aria-hidden="true">2</span></h2>
       <ol class="groups">
-        <li data-name="idaho abortion rights" data-desc="volunteer-run mutual aid network based in boise that helps people get abortions and provides reproductive and sexual health items by mail or in person.">
+        <li data-name="idaho abortion rights" data-desc="volunteer-run mutual aid network based in boise that helps people get abortions and provides reproductive and sexual health items by mail or in person." data-url="idahoabortionrights.com">
           <div class="row"><span class="line"><span class="name">Idaho Abortion Rights</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://idahoabortionrights.com/" target="_blank" rel="noopener noreferrer">idahoabortionrights.com</a></div>
           <p class="desc">Volunteer-run mutual aid network based in Boise that helps people get abortions and provides reproductive and sexual health items by mail or in person.</p>
         </li>
-        <li data-name="indigenous idaho alliance" data-desc="501(c)3 supporting decolonization, #landback, and #indigenoussovereignty in idaho.">
+        <li data-name="indigenous idaho alliance" data-desc="501(c)3 supporting decolonization, #landback, and #indigenoussovereignty in idaho." data-url="instagram.com/indigenousidahoalliance">
           <div class="row"><span class="line"><span class="name">Indigenous Idaho Alliance</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/indigenousidahoalliance/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">501(c)3 supporting decolonization, #landback, and #indigenoussovereignty in Idaho.</p>
         </li>
@@ -99,7 +101,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

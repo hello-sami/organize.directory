@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,31 +69,31 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="red desert collective" data-desc="local mutual aid and community organizing collective.">
+        <li data-name="red desert collective" data-desc="local mutual aid and community organizing collective." data-url="instagram.com/reddesertcollective">
           <div class="row"><span class="line"><span class="name">Red Desert Collective</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/reddesertcollective/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Local mutual aid and community organizing collective.</p>
         </li>
-        <li data-name="true beginnings" data-desc="north las vegas nonprofit providing transitional housing, job readiness programs and family reunification support for women leaving incarceration.">
+        <li data-name="true beginnings" data-desc="north las vegas nonprofit providing transitional housing, job readiness programs and family reunification support for women leaving incarceration." data-url="truebeginningslv.org">
           <div class="row"><span class="line"><span class="name">True Beginnings</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.truebeginningslv.org/" target="_blank" rel="noopener noreferrer">truebeginningslv.org</a></div>
           <p class="desc">North Las Vegas nonprofit providing transitional housing, job readiness programs and family reunification support for women leaving incarceration.</p>
         </li>
-        <li data-name="nevada desert experience" data-desc="faith-based organization working for peace and nuclear abolition through direct action and community organizing.">
+        <li data-name="nevada desert experience" data-desc="faith-based organization working for peace and nuclear abolition through direct action and community organizing." data-url="nevadadesertexperience.org">
           <div class="row"><span class="line"><span class="name">Nevada Desert Experience</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="http://nevadadesertexperience.org/" target="_blank" rel="noopener noreferrer">nevadadesertexperience.org</a></div>
           <p class="desc">Faith-based organization working for peace and nuclear abolition through direct action and community organizing.</p>
         </li>
-        <li data-name="las vegas zine library" data-desc="collection of about 2,000 zines and diy publications, browsable in the lobby of unlv's marjorie barrick museum in las vegas, with zine-making workshops.">
+        <li data-name="las vegas zine library" data-desc="collection of about 2,000 zines and diy publications, browsable in the lobby of unlv's marjorie barrick museum in las vegas, with zine-making workshops." data-url="lasvegaszinelibrary.com">
           <div class="row"><span class="line"><span class="name">Las Vegas Zine Library</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://lasvegaszinelibrary.com/" target="_blank" rel="noopener noreferrer">lasvegaszinelibrary.com</a></div>
           <p class="desc">Collection of about 2,000 zines and DIY publications, browsable in the lobby of UNLV's Marjorie Barrick Museum in Las Vegas, with zine-making workshops.</p>
         </li>
-        <li data-name="the lgbtq+ center of las vegas" data-desc="las vegas lgbtq+ community center offering sexual health and primary care, hiv services, recovery groups, youth, family and senior programs, and behavioral health.">
+        <li data-name="the lgbtq+ center of las vegas" data-desc="las vegas lgbtq+ community center offering sexual health and primary care, hiv services, recovery groups, youth, family and senior programs, and behavioral health." data-url="thecenterlv.org">
           <div class="row"><span class="line"><span class="name">The LGBTQ+ Center of Las Vegas</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://thecenterlv.org/" target="_blank" rel="noopener noreferrer">thecenterlv.org</a></div>
           <p class="desc">Las Vegas LGBTQ+ community center offering sexual health and primary care, HIV services, recovery groups, youth, family and senior programs, and behavioral health.</p>
         </li>
-        <li data-name="surj las vegas" data-desc="las vegas chapter of showing up for racial justice, which organizes white people around racial and economic justice through meetings and events.">
+        <li data-name="surj las vegas" data-desc="las vegas chapter of showing up for racial justice, which organizes white people around racial and economic justice through meetings and events." data-url="instagram.com/surjvegas">
           <div class="row"><span class="line"><span class="name">SURJ Las Vegas</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/surjvegas/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Las Vegas chapter of Showing Up for Racial Justice, which organizes white people around racial and economic justice through meetings and events.</p>
         </li>
-        <li data-name="love and fury infoshop" data-desc="las vegas based anarchist collective and distro. infoshop, community space, and resource center coming soon">
+        <li data-name="love and fury infoshop" data-desc="las vegas based anarchist collective and distro. infoshop, community space, and resource center coming soon" data-url="instagram.com/loveandfuryinfoshop">
           <div class="row"><span class="line"><span class="name">Love and Fury Infoshop</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/loveandfuryinfoshop/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Las Vegas based anarchist collective and distro. Infoshop, community space, and resource center coming soon</p>
         </li>
@@ -109,7 +111,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

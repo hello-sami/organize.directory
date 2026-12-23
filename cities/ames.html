@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,15 +69,15 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="food at first" data-desc="local non-profit organization consisting of a daily free meal program and perishable food distribution known to the community as the food at first free market.">
+        <li data-name="food at first" data-desc="local non-profit organization consisting of a daily free meal program and perishable food distribution known to the community as the food at first free market." data-url="foodatfirst.com">
           <div class="row"><span class="line"><span class="name">Food at First</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://foodatfirst.com/" target="_blank" rel="noopener noreferrer">foodatfirst.com</a></div>
           <p class="desc">Local non-profit organization consisting of a daily Free Meal program and perishable food distribution known to the community as the Food at First Free Market.</p>
         </li>
-        <li data-name="ames pride" data-desc="creating opportunities for lgbtqia+ community-building and education around gender and sexual diversity in ames, ia.">
+        <li data-name="ames pride" data-desc="creating opportunities for lgbtqia+ community-building and education around gender and sexual diversity in ames, ia." data-url="amespride.org">
           <div class="row"><span class="line"><span class="name">Ames Pride</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.amespride.org/" target="_blank" rel="noopener noreferrer">amespride.org</a></div>
           <p class="desc">Creating opportunities for LGBTQIA+ community-building and education around gender and sexual diversity in Ames, IA.</p>
         </li>
-        <li data-name="evolve ames" data-desc="evolve ames is committed to supporting the trans* and non-binary community through meetings, information/resources, advocacy and education.">
+        <li data-name="evolve ames" data-desc="evolve ames is committed to supporting the trans* and non-binary community through meetings, information/resources, advocacy and education." data-url="instagram.com/evolveames">
           <div class="row"><span class="line"><span class="name">Evolve Ames</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/evolveames/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Evolve Ames is committed to supporting the Trans* and Non-Binary community through meetings, information/resources, advocacy and education.</p>
         </li>
@@ -93,7 +95,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

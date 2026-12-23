@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,15 +69,15 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="aurora mutual aid" data-desc="ama (formerly indivisible aurora) education • advocacy • mutual aid">
+        <li data-name="aurora mutual aid" data-desc="ama (formerly indivisible aurora) education • advocacy • mutual aid" data-url="instagram.com/aurora.mutual.aid">
           <div class="row"><span class="line"><span class="name">Aurora Mutual Aid</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/aurora.mutual.aid/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">AMA (formerly Indivisible Aurora) Education • Advocacy • Mutual Aid</p>
         </li>
-        <li data-name="aurora community fridge" data-desc="community fridge maintained by aurora mutual aid">
+        <li data-name="aurora community fridge" data-desc="community fridge maintained by aurora mutual aid" data-url="instagram.com/aurora.community.fridge">
           <div class="row"><span class="line"><span class="name">Aurora Community Fridge</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/aurora.community.fridge/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Community fridge maintained by Aurora Mutual Aid</p>
         </li>
-        <li data-name="aurora il rapid response team" data-desc="the aurora rapid response team's mission is to educate, advocate, and investigate on behalf of our immigrant and refugee neighbors in the aurora area.">
+        <li data-name="aurora il rapid response team" data-desc="the aurora rapid response team's mission is to educate, advocate, and investigate on behalf of our immigrant and refugee neighbors in the aurora area." data-url="instagram.com/aurorailrrt">
           <div class="row"><span class="line"><span class="name">Aurora IL Rapid Response Team</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/aurorailrrt/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">The Aurora Rapid Response Team's mission is to educate, advocate, and investigate on behalf of our immigrant and refugee neighbors in the Aurora area.</p>
         </li>
@@ -93,7 +95,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

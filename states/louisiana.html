@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -79,7 +81,7 @@
     <section id="statewide-organizations" class="group-section" data-section="statewide-organizations" data-title="Statewide Organizations">
       <h2 class="hd"><span>Statewide Organizations</span><span class="k" aria-hidden="true">1</span></h2>
       <ol class="groups">
-        <li data-name="southern solidarity" data-desc="volunteer group that delivers food, medical supplies, and basic needs to unhoused people in downtown new orleans, and also operates in new york. started in spring 2020.">
+        <li data-name="southern solidarity" data-desc="volunteer group that delivers food, medical supplies, and basic needs to unhoused people in downtown new orleans, and also operates in new york. started in spring 2020." data-url="southernsolidarity.org">
           <div class="row"><span class="line"><span class="name">Southern Solidarity</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://southernsolidarity.org/" target="_blank" rel="noopener noreferrer">southernsolidarity.org</a></div>
           <p class="desc">Volunteer group that delivers food, medical supplies, and basic needs to unhoused people in downtown New Orleans, and also operates in New York. Started in spring 2020.</p>
         </li>
@@ -97,7 +99,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

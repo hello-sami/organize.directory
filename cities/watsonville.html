@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,19 +69,19 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="pajaro valley prevention and student assistance" data-desc="a community organization providing comprehensive mental health services, youth programs, and family support services. they work through mutual aid networks to ensure accessible mental health care and youth development resources for the watsonville community.">
+        <li data-name="pajaro valley prevention and student assistance" data-desc="a community organization providing comprehensive mental health services, youth programs, and family support services. they work through mutual aid networks to ensure accessible mental health care and youth development resources for the watsonville community." data-url="pvpsa.org">
           <div class="row"><span class="line"><span class="name">Pajaro Valley Prevention and Student Assistance</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://pvpsa.org/" target="_blank" rel="noopener noreferrer">pvpsa.org</a></div>
           <p class="desc">A community organization providing comprehensive mental health services, youth programs, and family support services. They work through mutual aid networks to ensure accessible mental health care and youth development resources for the Watsonville community.</p>
         </li>
-        <li data-name="salud para la gente" data-desc="a community health center operating on mutual aid principles to provide comprehensive healthcare services regardless of ability to pay. they offer medical, dental, and behavioral health services while advocating for health equity in the pajaro valley region.">
+        <li data-name="salud para la gente" data-desc="a community health center operating on mutual aid principles to provide comprehensive healthcare services regardless of ability to pay. they offer medical, dental, and behavioral health services while advocating for health equity in the pajaro valley region." data-url="splg.org">
           <div class="row"><span class="line"><span class="name">Salud Para La Gente</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.splg.org/" target="_blank" rel="noopener noreferrer">splg.org</a></div>
           <p class="desc">A community health center operating on mutual aid principles to provide comprehensive healthcare services regardless of ability to pay. They offer medical, dental, and behavioral health services while advocating for health equity in the Pajaro Valley region.</p>
         </li>
-        <li data-name="pajaro rising" data-desc="mutual aid distribution and direct action for unhoused residents.">
+        <li data-name="pajaro rising" data-desc="mutual aid distribution and direct action for unhoused residents." data-url="instagram.com/pajaro.rising">
           <div class="row"><span class="line"><span class="name">Pajaro Rising</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/pajaro.rising/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Mutual aid distribution and direct action for unhoused residents.</p>
         </li>
-        <li data-name="community bridges lift line" data-desc="a community transportation program working through mutual aid networks to provide essential transportation services to seniors and people with disabilities, ensuring access to healthcare and community resources.">
+        <li data-name="community bridges lift line" data-desc="a community transportation program working through mutual aid networks to provide essential transportation services to seniors and people with disabilities, ensuring access to healthcare and community resources." data-url="communitybridges.org/liftline">
           <div class="row"><span class="line"><span class="name">Community Bridges Lift Line</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.communitybridges.org/liftline/" target="_blank" rel="noopener noreferrer">communitybridges.org</a></div>
           <p class="desc">A community transportation program working through mutual aid networks to provide essential transportation services to seniors and people with disabilities, ensuring access to healthcare and community resources.</p>
         </li>
@@ -97,7 +99,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

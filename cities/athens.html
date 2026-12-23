@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,19 +69,19 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="food not bombs athens" data-desc="free soup for the revolution">
+        <li data-name="food not bombs athens" data-desc="free soup for the revolution" data-url="instagram.com/fnbathens">
           <div class="row"><span class="line"><span class="name">Food Not Bombs Athens</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/fnbathens/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Free Soup for the Revolution</p>
         </li>
-        <li data-name="athens food rescue" data-desc="athens food rescue fights food insecurity in the athens community while diverting food from landfills.">
+        <li data-name="athens food rescue" data-desc="athens food rescue fights food insecurity in the athens community while diverting food from landfills." data-url="athensfoodrescue.com">
           <div class="row"><span class="line"><span class="name">Athens Food Rescue</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.athensfoodrescue.com/" target="_blank" rel="noopener noreferrer">athensfoodrescue.com</a></div>
           <p class="desc">Athens Food Rescue fights food insecurity in the Athens community while diverting food from landfills.</p>
         </li>
-        <li data-name="arthouse athens" data-desc="artist &amp; community gathering place in athens, ohio">
+        <li data-name="arthouse athens" data-desc="artist &amp; community gathering place in athens, ohio" data-url="instagram.com/arthouseathens">
           <div class="row"><span class="line"><span class="name">Arthouse Athens</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/arthouseathens/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Artist &amp; Community gathering place in Athens, Ohio</p>
         </li>
-        <li data-name="sunday creek sanctuary" data-desc="6 acre farm in se ohio dedicated to offering land access and creative respite to qtbipoc+ folx &amp; those otherwise marginalized manifold.">
+        <li data-name="sunday creek sanctuary" data-desc="6 acre farm in se ohio dedicated to offering land access and creative respite to qtbipoc+ folx &amp; those otherwise marginalized manifold." data-url="instagram.com/sundaycreeksanctuary">
           <div class="row"><span class="line"><span class="name">Sunday Creek Sanctuary</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/sundaycreeksanctuary/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">6 acre farm in SE Ohio dedicated to offering land access and creative respite to QTBIPOC+ folx &amp; those otherwise marginalized manifold.</p>
         </li>
@@ -97,7 +99,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

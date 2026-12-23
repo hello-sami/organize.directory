@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,15 +69,15 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="max's mission" data-desc="max's mission: to save lives in southern oregon through the free distribution of naloxone, a medication that reverses an opioid overdose.">
+        <li data-name="max's mission" data-desc="max's mission: to save lives in southern oregon through the free distribution of naloxone, a medication that reverses an opioid overdose." data-url="maxsmission.org">
           <div class="row"><span class="line"><span class="name">Max's Mission</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.maxsmission.org/" target="_blank" rel="noopener noreferrer">maxsmission.org</a></div>
           <p class="desc">Max's Mission: To Save lives in Southern Oregon through the FREE distribution of naloxone, a medication that reverses an opioid overdose.</p>
         </li>
-        <li data-name="base oregon" data-desc="base is committed to supporting the advancement and excellence of black people in southern oregon.">
+        <li data-name="base oregon" data-desc="base is committed to supporting the advancement and excellence of black people in southern oregon." data-url="baseoregon.org">
           <div class="row"><span class="line"><span class="name">BASE Oregon</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://baseoregon.org/" target="_blank" rel="noopener noreferrer">baseoregon.org</a></div>
           <p class="desc">BASE is committed to supporting the advancement and excellence of Black people in Southern Oregon.</p>
         </li>
-        <li data-name="hawthorne park potluck" data-desc="we are a community of cooks, servers, and donors building a free-food network.">
+        <li data-name="hawthorne park potluck" data-desc="we are a community of cooks, servers, and donors building a free-food network." data-url="hawthorneparkpotluck.org">
           <div class="row"><span class="line"><span class="name">Hawthorne Park Potluck</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.hawthorneparkpotluck.org/" target="_blank" rel="noopener noreferrer">hawthorneparkpotluck.org</a></div>
           <p class="desc">We are a community of cooks, servers, and donors building a free-food network.</p>
         </li>
@@ -93,7 +95,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

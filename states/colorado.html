@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -63,7 +65,7 @@
   <div class="spread">
     <nav class="thumbs" aria-label="Sections on this page">
       <a href="#places" data-section="places"><span class="notch" aria-hidden="true"></span><span class="lbl">Places</span></a>
-      <a href="#statewide-organizations" data-section="statewide-organizations"><span class="notch" aria-hidden="true"></span><span class="lbl">Statewide Organizations</span><span class="k">3</span></a>
+      <a href="#statewide-organizations" data-section="statewide-organizations"><span class="notch" aria-hidden="true"></span><span class="lbl">Statewide Organizations</span><span class="k">2</span></a>
     </nav>
     <div class="main-col">
       <div id="sections-root">
@@ -81,17 +83,13 @@
     </section>
 
     <section id="statewide-organizations" class="group-section" data-section="statewide-organizations" data-title="Statewide Organizations">
-      <h2 class="hd"><span>Statewide Organizations</span><span class="k" aria-hidden="true">3</span></h2>
+      <h2 class="hd"><span>Statewide Organizations</span><span class="k" aria-hidden="true">2</span></h2>
       <ol class="groups">
-        <li data-name="la plata surj" data-desc="the la plata county chapter of showing up for racial justice (surj), based in durango, co. it organizes white people for racial justice and is accountable to southwest movement for black lives.">
+        <li data-name="la plata surj" data-desc="the la plata county chapter of showing up for racial justice (surj), based in durango, co. it organizes white people for racial justice and is accountable to southwest movement for black lives." data-url="lpsurj.wordpress.com">
           <div class="row"><span class="line"><span class="name">La Plata SURJ</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://lpsurj.wordpress.com/" target="_blank" rel="noopener noreferrer">lpsurj.wordpress.com</a></div>
           <p class="desc">The La Plata County chapter of Showing Up for Racial Justice (SURJ), based in Durango, CO. It organizes white people for racial justice and is accountable to Southwest Movement for Black Lives.</p>
         </li>
-        <li data-name="durango peace and justice" data-desc="durango-based coalition, founded in 2016, that shares resources and event announcements for peace and social justice groups and campaigns in durango and la plata county.">
-          <div class="row"><span class="line"><span class="name">Durango Peace and Justice</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.facebook.com/durangopeaceandjustice/" target="_blank" rel="noopener noreferrer">facebook.com</a></div>
-          <p class="desc">Durango-based coalition, founded in 2016, that shares resources and event announcements for peace and social justice groups and campaigns in Durango and La Plata County.</p>
-        </li>
-        <li data-name="transformative freedom fund" data-desc="supporting the authentic selves of transgender coloradans by removing financial barriers to transition related healthcare.">
+        <li data-name="transformative freedom fund" data-desc="supporting the authentic selves of transgender coloradans by removing financial barriers to transition related healthcare." data-url="transformativefreedomfund.org">
           <div class="row"><span class="line"><span class="name">Transformative Freedom Fund</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://transformativefreedomfund.org/" target="_blank" rel="noopener noreferrer">transformativefreedomfund.org</a></div>
           <p class="desc">Supporting the authentic selves of transgender Coloradans by removing financial barriers to transition related healthcare.</p>
         </li>
@@ -109,7 +107,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

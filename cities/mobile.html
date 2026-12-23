@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -64,7 +66,7 @@
   <div class="spread">
     <nav class="thumbs" aria-label="Sections on this page">
       <a href="#section-0" data-section="section-0"><span class="notch" aria-hidden="true"></span><span class="lbl">Local Organizations</span><span class="k">3</span></a>
-      <a href="#section-1" data-section="section-1"><span class="notch" aria-hidden="true"></span><span class="lbl">LGBTQ+ Support</span><span class="k">3</span></a>
+      <a href="#section-1" data-section="section-1"><span class="notch" aria-hidden="true"></span><span class="lbl">LGBTQ+ Support</span><span class="k">2</span></a>
       <a href="#section-2" data-section="section-2"><span class="notch" aria-hidden="true"></span><span class="lbl">International Solidarity</span><span class="k">1</span></a>
     </nav>
     <div class="main-col">
@@ -72,15 +74,15 @@
     <section id="section-0" class="group-section" data-section="section-0" data-title="Local Organizations">
       <h2 class="hd"><span>Local Organizations</span><span class="k" aria-hidden="true">3</span></h2>
       <ol class="groups">
-        <li data-name="dream defenders mobile" data-desc="the mobile chapter of the dream defenders, an organization of black and brown youth organizing against police and prisons.">
+        <li data-name="dream defenders mobile" data-desc="the mobile chapter of the dream defenders, an organization of black and brown youth organizing against police and prisons." data-url="instagram.com/dreamdefendersmobile">
           <div class="row"><span class="line"><span class="name">Dream Defenders Mobile</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/dreamdefendersmobile/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">The Mobile chapter of The Dream Defenders, an organization of Black and Brown youth organizing against police and prisons.</p>
         </li>
-        <li data-name="one mobile" data-desc="one mobile™ is a grassroots coalition of local organizations and individuals in mobile county, alabama, united in supporting justice.">
+        <li data-name="one mobile" data-desc="one mobile™ is a grassroots coalition of local organizations and individuals in mobile county, alabama, united in supporting justice." data-url="onemobileal.org">
           <div class="row"><span class="line"><span class="name">ONE Mobile</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://onemobileal.org/" target="_blank" rel="noopener noreferrer">onemobileal.org</a></div>
           <p class="desc">One Mobile™ is a grassroots coalition of local organizations and individuals in Mobile County, Alabama, united in supporting justice.</p>
         </li>
-        <li data-name="belong" data-desc="mobile-based nonprofit founded in 2016 that supports immigrant children and families on the gulf coast with tutoring, esl classes, life skills, health and rights-awareness help.">
+        <li data-name="belong" data-desc="mobile-based nonprofit founded in 2016 that supports immigrant children and families on the gulf coast with tutoring, esl classes, life skills, health and rights-awareness help." data-url="facebook.com/doyoubelong.org">
           <div class="row"><span class="line"><span class="name">BELONG</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.facebook.com/doyoubelong.org/" target="_blank" rel="noopener noreferrer">facebook.com</a></div>
           <p class="desc">Mobile-based nonprofit founded in 2016 that supports immigrant children and families on the Gulf Coast with tutoring, ESL classes, life skills, health and rights-awareness help.</p>
         </li>
@@ -88,19 +90,15 @@
     </section>
 
     <section id="section-1" class="group-section" data-section="section-1" data-title="LGBTQ+ Support">
-      <h2 class="hd"><span>LGBTQ+ Support</span><span class="k" aria-hidden="true">3</span></h2>
+      <h2 class="hd"><span>LGBTQ+ Support</span><span class="k" aria-hidden="true">2</span></h2>
       <ol class="groups">
-        <li data-name="rainbow pride of mobile" data-desc="nonprofit that organizes mobile's annual pridefest and trans pride of mobile programming for lgbtq+ people in southwest alabama.">
+        <li data-name="rainbow pride of mobile" data-desc="nonprofit that organizes mobile's annual pridefest and trans pride of mobile programming for lgbtq+ people in southwest alabama." data-url="rainbowprideofmobile.org">
           <div class="row"><span class="line"><span class="name">Rainbow Pride of Mobile</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.rainbowprideofmobile.org/" target="_blank" rel="noopener noreferrer">rainbowprideofmobile.org</a></div>
           <p class="desc">Nonprofit that organizes Mobile's annual PrideFest and Trans Pride of Mobile programming for LGBTQ+ people in southwest Alabama.</p>
         </li>
-        <li data-name="prism united" data-desc="serving lgbtq+ youth and their loved ones in southwest alabama">
+        <li data-name="prism united" data-desc="serving lgbtq+ youth and their loved ones in southwest alabama" data-url="prismunited.org">
           <div class="row"><span class="line"><span class="name">PRISM United</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://prismunited.org/" target="_blank" rel="noopener noreferrer">prismunited.org</a></div>
           <p class="desc">Serving LGBTQ+ youth and their loved ones in southwest Alabama</p>
-        </li>
-        <li data-name="lgbtq+ of mobile bay" data-desc="we are a secular progressive grassroots lgbtqia+ organization serving mobile and baldwin county, al.">
-          <div class="row"><span class="line"><span class="name">LGBTQ+ of Mobile Bay</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.facebook.com/lgbtqofmobilebay" target="_blank" rel="noopener noreferrer">facebook.com</a></div>
-          <p class="desc">We are a secular progressive grassroots LGBTQIA+ organization serving Mobile and Baldwin County, AL.</p>
         </li>
       </ol>
     </section>
@@ -108,7 +106,7 @@
     <section id="section-2" class="group-section" data-section="section-2" data-title="International Solidarity">
       <h2 class="hd"><span>International Solidarity</span><span class="k" aria-hidden="true">1</span></h2>
       <ol class="groups">
-        <li data-name="mobile for palestine" data-desc="local group in mobile alabama advocating for the peace, and justice of palestine.">
+        <li data-name="mobile for palestine" data-desc="local group in mobile alabama advocating for the peace, and justice of palestine." data-url="instagram.com/mobileforpalestine">
           <div class="row"><span class="line"><span class="name">Mobile for Palestine</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/mobileforpalestine/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Local group in mobile alabama advocating for the peace, and justice of Palestine.</p>
         </li>
@@ -126,7 +124,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

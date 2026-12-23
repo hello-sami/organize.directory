@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,11 +69,11 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="food not bombs o'ahu" data-desc="a volunteer collective recovering food that would otherwise be discarded and sharing free vegetarian meals with the community.">
+        <li data-name="food not bombs o'ahu" data-desc="a volunteer collective recovering food that would otherwise be discarded and sharing free vegetarian meals with the community." data-url="facebook.com/foodnotbombsoahu">
           <div class="row"><span class="line"><span class="name">Food Not Bombs O'ahu</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.facebook.com/FoodNotBombsOahu/" target="_blank" rel="noopener noreferrer">facebook.com</a></div>
           <p class="desc">A volunteer collective recovering food that would otherwise be discarded and sharing free vegetarian meals with the community.</p>
         </li>
-        <li data-name="oʻahu water protectors" data-desc="coalition of o‘ahu organizers campaigning to shut down and clean up the navy's red hill fuel facility, which leaked fuel into o‘ahu's drinking water in 2021.">
+        <li data-name="oʻahu water protectors" data-desc="coalition of o‘ahu organizers campaigning to shut down and clean up the navy's red hill fuel facility, which leaked fuel into o‘ahu's drinking water in 2021." data-url="oahuwaterprotectors.org">
           <div class="row"><span class="line"><span class="name">Oʻahu Water Protectors</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://oahuwaterprotectors.org/" target="_blank" rel="noopener noreferrer">oahuwaterprotectors.org</a></div>
           <p class="desc">Coalition of O‘ahu organizers campaigning to shut down and clean up the Navy's Red Hill fuel facility, which leaked fuel into O‘ahu's drinking water in 2021.</p>
         </li>
@@ -89,7 +91,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

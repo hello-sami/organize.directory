@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,11 +69,11 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="green bay anti-war committee" data-desc="a group of locals organizing locally, regionally and nationally against imperialist war and destruction">
+        <li data-name="green bay anti-war committee" data-desc="a group of locals organizing locally, regionally and nationally against imperialist war and destruction" data-url="instagram.com/gbantiwar">
           <div class="row"><span class="line"><span class="name">Green Bay Anti-War Committee</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/gbantiwar/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">A group of locals organizing locally, regionally and nationally against imperialist war and destruction</p>
         </li>
-        <li data-name="voces de la frontera green bay" data-desc="green bay chapter of voces de la frontera, a wisconsin membership group led by low-wage workers, immigrants and youth that organizes for immigrant and worker rights.">
+        <li data-name="voces de la frontera green bay" data-desc="green bay chapter of voces de la frontera, a wisconsin membership group led by low-wage workers, immigrants and youth that organizes for immigrant and worker rights." data-url="facebook.com/vocesdelafronteragreenbay">
           <div class="row"><span class="line"><span class="name">Voces de la Frontera Green Bay</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.facebook.com/VocesdelaFronteraGreenBay" target="_blank" rel="noopener noreferrer">facebook.com</a></div>
           <p class="desc">Green Bay chapter of Voces de la Frontera, a Wisconsin membership group led by low-wage workers, immigrants and youth that organizes for immigrant and worker rights.</p>
         </li>
@@ -89,7 +91,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

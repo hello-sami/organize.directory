@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -76,11 +78,11 @@
 
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="hawaii peace &amp; justice" data-desc="a honolulu nonprofit founded in 2011 that works on demilitarization in hawaiʻi and the pacific, including a campaign against renewing the army's state land leases.">
+        <li data-name="hawaii peace &amp; justice" data-desc="a honolulu nonprofit founded in 2011 that works on demilitarization in hawaiʻi and the pacific, including a campaign against renewing the army's state land leases." data-url="hawaiipeaceandjustice.org">
           <div class="row"><span class="line"><span class="name">Hawaii Peace &amp; Justice</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://hawaiipeaceandjustice.org/" target="_blank" rel="noopener noreferrer">hawaiipeaceandjustice.org</a></div>
           <p class="desc">A Honolulu nonprofit founded in 2011 that works on demilitarization in Hawaiʻi and the Pacific, including a campaign against renewing the Army's state land leases.</p>
         </li>
-        <li data-name="hawaii community foundation - mutual aid" data-desc="supporting community-led mutual aid initiatives throughout hawaii.">
+        <li data-name="hawaii community foundation - mutual aid" data-desc="supporting community-led mutual aid initiatives throughout hawaii." data-url="hawaiicommunityfoundation.org/mutual-aid">
           <div class="row"><span class="line"><span class="name">Hawaii Community Foundation - Mutual Aid</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.hawaiicommunityfoundation.org/mutual-aid" target="_blank" rel="noopener noreferrer">hawaiicommunityfoundation.org</a></div>
           <p class="desc">Supporting community-led mutual aid initiatives throughout Hawaii.</p>
         </li>
@@ -98,7 +100,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,15 +69,15 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="north star fund" data-desc="community foundation supporting grassroots organizing and mutual aid initiatives across new york city and the hudson valley through grantmaking and movement building.">
+        <li data-name="north star fund" data-desc="community foundation supporting grassroots organizing and mutual aid initiatives across new york city and the hudson valley through grantmaking and movement building." data-url="northstarfund.org">
           <div class="row"><span class="line"><span class="name">North Star Fund</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://northstarfund.org/" target="_blank" rel="noopener noreferrer">northstarfund.org</a></div>
           <p class="desc">Community foundation supporting grassroots organizing and mutual aid initiatives across New York City and the Hudson Valley through grantmaking and movement building.</p>
         </li>
-        <li data-name="psl hudson valley" data-desc="hudson valley branch of the party for socialism and liberation, a national socialist party; organizes protests and rallies in the region, including in new paltz.">
+        <li data-name="psl hudson valley" data-desc="hudson valley branch of the party for socialism and liberation, a national socialist party; organizes protests and rallies in the region, including in new paltz." data-url="instagram.com/pslhudsonvalley">
           <div class="row"><span class="line"><span class="name">PSL Hudson Valley</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/pslhudsonvalley/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Hudson Valley branch of the Party for Socialism and Liberation, a national socialist party; organizes protests and rallies in the region, including in New Paltz.</p>
         </li>
-        <li data-name="upper hudson valley codepink" data-desc="local chapter of codepink, the anti-war feminist group, covering greene, columbia, albany and rensselaer counties in new york. organizes rallies and vigils.">
+        <li data-name="upper hudson valley codepink" data-desc="local chapter of codepink, the anti-war feminist group, covering greene, columbia, albany and rensselaer counties in new york. organizes rallies and vigils." data-url="instagram.com/uhvcodepink">
           <div class="row"><span class="line"><span class="name">Upper Hudson Valley CODEPINK</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/uhvcodepink/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Local chapter of CODEPINK, the anti-war feminist group, covering Greene, Columbia, Albany and Rensselaer counties in New York. Organizes rallies and vigils.</p>
         </li>
@@ -93,7 +95,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

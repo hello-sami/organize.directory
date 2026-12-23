@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,23 +69,23 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="beyouuu" data-desc="nonprofit in little rock serving black, indigenous and people of color transmasculine and gender non-conforming people with peer mentorship, support groups, direct financial help, and a gender-affirming closet.">
+        <li data-name="beyouuu" data-desc="nonprofit in little rock serving black, indigenous and people of color transmasculine and gender non-conforming people with peer mentorship, support groups, direct financial help, and a gender-affirming closet." data-url="beyouuu.org">
           <div class="row"><span class="line"><span class="name">BeYoUUU</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.beyouuu.org/" target="_blank" rel="noopener noreferrer">beyouuu.org</a></div>
           <p class="desc">Nonprofit in Little Rock serving Black, Indigenous and people of color transmasculine and gender non-conforming people with peer mentorship, support groups, direct financial help, and a gender-affirming closet.</p>
         </li>
-        <li data-name="little rock freedom fund" data-desc="black-led group in little rock that pays cash bail for people across arkansas and offers court rides, mutual aid, know-your-rights trainings and organizing.">
+        <li data-name="little rock freedom fund" data-desc="black-led group in little rock that pays cash bail for people across arkansas and offers court rides, mutual aid, know-your-rights trainings and organizing." data-url="lrfreedomfund.com">
           <div class="row"><span class="line"><span class="name">Little Rock Freedom Fund</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.lrfreedomfund.com/" target="_blank" rel="noopener noreferrer">lrfreedomfund.com</a></div>
           <p class="desc">Black-led group in Little Rock that pays cash bail for people across Arkansas and offers court rides, mutual aid, know-your-rights trainings and organizing.</p>
         </li>
-        <li data-name="rock city defense" data-desc="little rock group founded in 2025 that offers firearm and self-defense training and emergency preparedness, aimed at protecting immigrants, women, lgbtq+ people and others targeted by the far right.">
+        <li data-name="rock city defense" data-desc="little rock group founded in 2025 that offers firearm and self-defense training and emergency preparedness, aimed at protecting immigrants, women, lgbtq+ people and others targeted by the far right." data-url="instagram.com/rockcitydefense">
           <div class="row"><span class="line"><span class="name">Rock City Defense</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/rockcitydefense" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Little Rock group founded in 2025 that offers firearm and self-defense training and emergency preparedness, aimed at protecting immigrants, women, LGBTQ+ people and others targeted by the far right.</p>
         </li>
-        <li data-name="it's the van" data-desc="little rock nonprofit that drives supplies like food, water, clothing and hygiene items to unhoused people, and runs a donation warehouse, a farm, and a cold-weather shelter.">
+        <li data-name="it's the van" data-desc="little rock nonprofit that drives supplies like food, water, clothing and hygiene items to unhoused people, and runs a donation warehouse, a farm, and a cold-weather shelter." data-url="itsthevan.org">
           <div class="row"><span class="line"><span class="name">It's The Van</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://itsthevan.org/" target="_blank" rel="noopener noreferrer">itsthevan.org</a></div>
           <p class="desc">Little Rock nonprofit that drives supplies like food, water, clothing and hygiene items to unhoused people, and runs a donation warehouse, a farm, and a cold-weather shelter.</p>
         </li>
-        <li data-name="food justice united of arkansas" data-desc="coordinates harm reduction programs, hosts and supports mutual aid free stores and resources-access programs through collaboration with food banks, community and governmental entities, extending the reach of their goals of community mutual aid and empowerment.">
+        <li data-name="food justice united of arkansas" data-desc="coordinates harm reduction programs, hosts and supports mutual aid free stores and resources-access programs through collaboration with food banks, community and governmental entities, extending the reach of their goals of community mutual aid and empowerment." data-url="foodjusticeunited.org">
           <div class="row"><span class="line"><span class="name">Food Justice United of Arkansas</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://foodjusticeunited.org/" target="_blank" rel="noopener noreferrer">foodjusticeunited.org</a></div>
           <p class="desc">Coordinates harm reduction programs, hosts and supports mutual aid Free Stores and resources-access programs through collaboration with food banks, community and governmental entities, extending the reach of their goals of community mutual aid and empowerment.</p>
         </li>
@@ -101,7 +103,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

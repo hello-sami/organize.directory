@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -55,14 +57,28 @@
   <div class="opener">
     <h1 class="title">Charleston, WV</h1>
     <div class="meta"><nav aria-label="Breadcrumb">Part of <a href="/west-virginia">West Virginia</a>.</nav></div>
+    <div class="filter" role="search">
+      <label class="skip" for="page-filter">Filter groups in Charleston, WV</label>
+      <input id="page-filter" type="search" placeholder="Filter groups in Charleston, WV" autocomplete="off">
+    </div>
   </div>
 
   <div class="spread">
 
     <div class="main-col">
       <div id="sections-root">
-
-        <p class="empty">No groups are listed here yet.</p>
+    <section class="group-section" data-section="section-0" data-title="">
+      <ol class="groups">
+        <li data-name="soar wv (solutions oriented addiction response)" data-desc="volunteer-run harm reduction group in charleston, founded in 2018. gives out free naloxone and training, keeps naloxone boxes around the city, and holds monthly mutual aid fairs." data-url="soarwv.org">
+          <div class="row"><span class="line"><span class="name">SOAR WV (Solutions Oriented Addiction Response)</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://soarwv.org/" target="_blank" rel="noopener noreferrer">soarwv.org</a></div>
+          <p class="desc">Volunteer-run harm reduction group in Charleston, founded in 2018. Gives out free naloxone and training, keeps naloxone boxes around the city, and holds monthly mutual aid fairs.</p>
+        </li>
+        <li data-name="holler health justice" data-desc="charleston-based, community-led abortion fund for appalachians. helps pay for abortion costs, travel, lodging and childcare, and provides free emergency contraception and birth control in west virginia." data-url="hollerhealthjustice.org">
+          <div class="row"><span class="line"><span class="name">Holler Health Justice</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.hollerhealthjustice.org/" target="_blank" rel="noopener noreferrer">hollerhealthjustice.org</a></div>
+          <p class="desc">Charleston-based, community-led abortion fund for Appalachians. Helps pay for abortion costs, travel, lodging and childcare, and provides free emergency contraception and birth control in West Virginia.</p>
+        </li>
+      </ol>
+    </section>
         <p class="empty" id="empty-state" hidden>No groups match <b id="empty-query"></b>. Try a different search.</p>
       </div>
 
@@ -75,7 +91,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

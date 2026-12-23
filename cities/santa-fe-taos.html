@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,11 +69,11 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="chainbreaker collective" data-desc="santa fe collective running a bicycle resource center, tenant education workshops, and an eviction prevention hotline.">
+        <li data-name="chainbreaker collective" data-desc="santa fe collective running a bicycle resource center, tenant education workshops, and an eviction prevention hotline." data-url="chainbreaker.org">
           <div class="row"><span class="line"><span class="name">Chainbreaker Collective</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.chainbreaker.org/" target="_blank" rel="noopener noreferrer">chainbreaker.org</a></div>
           <p class="desc">Santa Fe collective running a Bicycle Resource Center, tenant education workshops, and an eviction prevention hotline.</p>
         </li>
-        <li data-name="surj northern new mexico" data-desc="northern new mexico chapter of showing up for racial justice, started june 2020. volunteer-run, mostly in santa fe and the espanola valley; holds discussions on unlearning racism.">
+        <li data-name="surj northern new mexico" data-desc="northern new mexico chapter of showing up for racial justice, started june 2020. volunteer-run, mostly in santa fe and the espanola valley; holds discussions on unlearning racism." data-url="instagram.com/surjnnm">
           <div class="row"><span class="line"><span class="name">SURJ Northern New Mexico</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/surjnnm/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Northern New Mexico chapter of Showing Up for Racial Justice, started June 2020. Volunteer-run, mostly in Santa Fe and the Espanola Valley; holds discussions on unlearning racism.</p>
         </li>
@@ -89,7 +91,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

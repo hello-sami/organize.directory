@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,15 +69,15 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="rockford promise" data-desc="nonprofit that funds college scholarships for rockford public schools district 205 and partner private school graduates, with mentoring and academic advising.">
+        <li data-name="rockford promise" data-desc="nonprofit that funds college scholarships for rockford public schools district 205 and partner private school graduates, with mentoring and academic advising." data-url="rockfordpromise.org">
           <div class="row"><span class="line"><span class="name">Rockford Promise</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://rockfordpromise.org/" target="_blank" rel="noopener noreferrer">rockfordpromise.org</a></div>
           <p class="desc">Nonprofit that funds college scholarships for Rockford Public Schools District 205 and partner private school graduates, with mentoring and academic advising.</p>
         </li>
-        <li data-name="bridges to prosperity northern il" data-desc="nonprofit in rockford that runs 'getting ahead' programs and consults with communities and organizations on poverty reduction and economic mobility.">
+        <li data-name="bridges to prosperity northern il" data-desc="nonprofit in rockford that runs 'getting ahead' programs and consults with communities and organizations on poverty reduction and economic mobility." data-url="bridgesnorthernil.com">
           <div class="row"><span class="line"><span class="name">Bridges to Prosperity Northern IL</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.bridgesnorthernil.com/" target="_blank" rel="noopener noreferrer">bridgesnorthernil.com</a></div>
           <p class="desc">Nonprofit in Rockford that runs 'Getting Ahead' programs and consults with communities and organizations on poverty reduction and economic mobility.</p>
         </li>
-        <li data-name="815 mutual aid" data-desc="rockford, illinois mutual aid collective that delivers food and supplies, runs jail support, and does political education. describes itself as anti-capitalist and abolitionist.">
+        <li data-name="815 mutual aid" data-desc="rockford, illinois mutual aid collective that delivers food and supplies, runs jail support, and does political education. describes itself as anti-capitalist and abolitionist." data-url="facebook.com/815mutualaid">
           <div class="row"><span class="line"><span class="name">815 Mutual Aid</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.facebook.com/815mutualaid/" target="_blank" rel="noopener noreferrer">facebook.com</a></div>
           <p class="desc">Rockford, Illinois mutual aid collective that delivers food and supplies, runs jail support, and does political education. Describes itself as anti-capitalist and abolitionist.</p>
         </li>
@@ -93,7 +95,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

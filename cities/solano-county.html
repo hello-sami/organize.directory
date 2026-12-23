@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -79,19 +81,19 @@
     <section id="section-0" class="group-section" data-section="section-0" data-title="Regional Organizations">
       <h2 class="hd"><span>Regional Organizations</span><span class="k" aria-hidden="true">4</span></h2>
       <ol class="groups">
-        <li data-name="food is free bay area" data-desc="vallejo nonprofit that gives out free produce, groceries, and diapers at the solano county fairgrounds, and runs food rescue and gleaning programs.">
+        <li data-name="food is free bay area" data-desc="vallejo nonprofit that gives out free produce, groceries, and diapers at the solano county fairgrounds, and runs food rescue and gleaning programs." data-url="fifbayarea.org">
           <div class="row"><span class="line"><span class="name">Food is Free Bay Area</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://fifbayarea.org/" target="_blank" rel="noopener noreferrer">fifbayarea.org</a></div>
           <p class="desc">Vallejo nonprofit that gives out free produce, groceries, and diapers at the Solano County Fairgrounds, and runs food rescue and gleaning programs.</p>
         </li>
-        <li data-name="solano unity network" data-desc="community building • mutual aid • hella based">
+        <li data-name="solano unity network" data-desc="community building • mutual aid • hella based" data-url="instagram.com/solanounitynetwork">
           <div class="row"><span class="line"><span class="name">Solano Unity Network</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/solanounitynetwork/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Community Building • Mutual Aid • Hella Based</p>
         </li>
-        <li data-name="solano napa solidarity" data-desc="anticapitalist and antiauthoritarian base-building in solano and napa counties">
+        <li data-name="solano napa solidarity" data-desc="anticapitalist and antiauthoritarian base-building in solano and napa counties" data-url="instagram.com/solanonapasolidarity">
           <div class="row"><span class="line"><span class="name">Solano Napa Solidarity</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/solanonapasolidarity/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Anticapitalist and antiauthoritarian base-building in Solano and Napa Counties</p>
         </li>
-        <li data-name="voices of vv" data-desc="vacaville-based grassroots org committed to the fight for black liberation and indigenous sovereignty. follow us for mutual aid, events, and calls to action.">
+        <li data-name="voices of vv" data-desc="vacaville-based grassroots org committed to the fight for black liberation and indigenous sovereignty. follow us for mutual aid, events, and calls to action." data-url="instagram.com/voicesofvv2.0">
           <div class="row"><span class="line"><span class="name">Voices of VV</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/voicesofvv2.0" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Vacaville-based grassroots org committed to the fight for Black liberation and Indigenous sovereignty. Follow us for mutual aid, events, and calls to action.</p>
         </li>
@@ -109,7 +111,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,11 +69,11 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="shasta county mutual aid" data-desc="volunteer mutual aid group in shasta county, california. has run a free community table, sock and gift drives, and holiday meals.">
+        <li data-name="shasta county mutual aid" data-desc="volunteer mutual aid group in shasta county, california. has run a free community table, sock and gift drives, and holiday meals." data-url="instagram.com/shastamutualaid">
           <div class="row"><span class="line"><span class="name">Shasta County Mutual Aid</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/shastamutualaid" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Volunteer mutual aid group in Shasta County, California. Has run a free community table, sock and gift drives, and holiday meals.</p>
         </li>
-        <li data-name="unharm" data-desc="a harm reduction and mutual aid collective serving the shasta region, including redding. they provide direct support, resource distribution, and community care while building networks of solidarity through harm reduction practices and collective organizing.">
+        <li data-name="unharm" data-desc="a harm reduction and mutual aid collective serving the shasta region, including redding. they provide direct support, resource distribution, and community care while building networks of solidarity through harm reduction practices and collective organizing." data-url="instagram.com/unharm_">
           <div class="row"><span class="line"><span class="name">UNHARM</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/unharm_/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">A harm reduction and mutual aid collective serving the Shasta region, including Redding. They provide direct support, resource distribution, and community care while building networks of solidarity through harm reduction practices and collective organizing.</p>
         </li>
@@ -89,7 +91,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

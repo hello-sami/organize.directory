@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,11 +69,11 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="salem soup squad" data-desc="volunteer mutual aid group serving free hot meals to unhoused people in salem's marion square park and wallace marine park.">
+        <li data-name="salem soup squad" data-desc="volunteer mutual aid group serving free hot meals to unhoused people in salem's marion square park and wallace marine park." data-url="instagram.com/salemsoupsquad">
           <div class="row"><span class="line"><span class="name">Salem Soup Squad</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/salemsoupsquad/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Volunteer mutual aid group serving free hot meals to unhoused people in Salem's Marion Square Park and Wallace Marine Park.</p>
         </li>
-        <li data-name="free fridge salem" data-desc="network of community fridges and dry pantries around salem with free food, hygiene products and harm reduction supplies; anyone can take or leave items.">
+        <li data-name="free fridge salem" data-desc="network of community fridges and dry pantries around salem with free food, hygiene products and harm reduction supplies; anyone can take or leave items." data-url="instagram.com/freefridgesalem">
           <div class="row"><span class="line"><span class="name">Free Fridge Salem</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/freefridgesalem/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Network of community fridges and dry pantries around Salem with free food, hygiene products and harm reduction supplies; anyone can take or leave items.</p>
         </li>
@@ -89,7 +91,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,11 +69,11 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="cooperation jackson" data-desc="a cooperative network building economic democracy and creating sustainable community development in jackson, mississippi.">
+        <li data-name="cooperation jackson" data-desc="a cooperative network building economic democracy and creating sustainable community development in jackson, mississippi." data-url="cooperationjackson.org">
           <div class="row"><span class="line"><span class="name">Cooperation Jackson</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://cooperationjackson.org/" target="_blank" rel="noopener noreferrer">cooperationjackson.org</a></div>
           <p class="desc">A cooperative network building economic democracy and creating sustainable community development in Jackson, Mississippi.</p>
         </li>
-        <li data-name="the rech foundation" data-desc="jackson reentry nonprofit run by formerly incarcerated founders, offering transitional housing, reintegration services, digital skills training, and camps for children of incarcerated parents.">
+        <li data-name="the rech foundation" data-desc="jackson reentry nonprofit run by formerly incarcerated founders, offering transitional housing, reintegration services, digital skills training, and camps for children of incarcerated parents." data-url="rechfoundationms.org">
           <div class="row"><span class="line"><span class="name">The RECH Foundation</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://rechfoundationms.org/" target="_blank" rel="noopener noreferrer">rechfoundationms.org</a></div>
           <p class="desc">Jackson reentry nonprofit run by formerly incarcerated founders, offering transitional housing, reintegration services, digital skills training, and camps for children of incarcerated parents.</p>
         </li>
@@ -89,7 +91,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

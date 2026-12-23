@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,15 +69,15 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="cares free store" data-desc="volunteer-run free store in casper, wyoming, operated through the casper housing authority, giving away clothing, household goods and personal care items.">
-          <div class="row"><span class="line"><span class="name">CARES Free Store</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.facebook.com/CARESFreeStore/" target="_blank" rel="noopener noreferrer">facebook.com</a></div>
+        <li data-name="cares free store" data-desc="volunteer-run free store in casper, wyoming, operated through the casper housing authority, giving away clothing, household goods and personal care items." data-url="chaoffice.org/cares">
+          <div class="row"><span class="line"><span class="name">CARES Free Store</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.chaoffice.org/cares" target="_blank" rel="noopener noreferrer">chaoffice.org</a></div>
           <p class="desc">Volunteer-run free store in Casper, Wyoming, operated through the Casper Housing Authority, giving away clothing, household goods and personal care items.</p>
         </li>
-        <li data-name="casper pflag" data-desc="pflag promotes the health and well-being of lesbian, gay, bisexual and transgender persons, their families and friends">
+        <li data-name="casper pflag" data-desc="pflag promotes the health and well-being of lesbian, gay, bisexual and transgender persons, their families and friends" data-url="casperpflag.org">
           <div class="row"><span class="line"><span class="name">Casper PFLAG</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://casperpflag.org/" target="_blank" rel="noopener noreferrer">casperpflag.org</a></div>
           <p class="desc">PFLAG promotes the health and well-being of lesbian, gay, bisexual and transgender persons, their families and friends</p>
         </li>
-        <li data-name="casper pride" data-desc="casper pride is your home for lgbtq+ events, resources, and involvement opportunities in central wyoming.">
+        <li data-name="casper pride" data-desc="casper pride is your home for lgbtq+ events, resources, and involvement opportunities in central wyoming." data-url="casperpride.com">
           <div class="row"><span class="line"><span class="name">Casper Pride</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://casperpride.com/" target="_blank" rel="noopener noreferrer">casperpride.com</a></div>
           <p class="desc">Casper Pride is your home for LGBTQ+ events, resources, and involvement opportunities in central Wyoming.</p>
         </li>
@@ -93,7 +95,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

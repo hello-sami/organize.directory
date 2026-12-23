@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -68,15 +70,15 @@
     <section id="section-0" class="group-section" data-section="section-0" data-title="Local Organizations">
       <h2 class="hd"><span>Local Organizations</span><span class="k" aria-hidden="true">3</span></h2>
       <ol class="groups">
-        <li data-name="keene mutual aid" data-desc="dedicated to building community power and autonomy in the monadnock region through resource sharing, skill sharing, and community care.">
+        <li data-name="keene mutual aid" data-desc="dedicated to building community power and autonomy in the monadnock region through resource sharing, skill sharing, and community care." data-url="instagram.com/keenemutualaid">
           <div class="row"><span class="line"><span class="name">Keene Mutual Aid</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/keenemutualaid/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Dedicated to building community power and autonomy in the Monadnock region through resource sharing, skill sharing, and community care.</p>
         </li>
-        <li data-name="keene pride" data-desc="the mission of keene pride is to promote the visibility of lgbtq+ people in the monadnock region, create community-building programming, and develop a coalition of services, organizations and businesses that embrace and serve the lgbtq+ population.">
+        <li data-name="keene pride" data-desc="the mission of keene pride is to promote the visibility of lgbtq+ people in the monadnock region, create community-building programming, and develop a coalition of services, organizations and businesses that embrace and serve the lgbtq+ population." data-url="keenepride.org">
           <div class="row"><span class="line"><span class="name">Keene Pride</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.keenepride.org/" target="_blank" rel="noopener noreferrer">keenepride.org</a></div>
           <p class="desc">The mission of Keene Pride is to promote the visibility of LGBTQ+ people in the Monadnock Region, create community-building programming, and develop a coalition of services, organizations and businesses that embrace and serve the LGBTQ+ population.</p>
         </li>
-        <li data-name="keene for palestine" data-desc="organizing in solidarity with palestine in keene, nh and across cheshire county">
+        <li data-name="keene for palestine" data-desc="organizing in solidarity with palestine in keene, nh and across cheshire county" data-url="instagram.com/keeneforpalestine">
           <div class="row"><span class="line"><span class="name">Keene For Palestine</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/keeneforpalestine/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Organizing in solidarity with Palestine in Keene, NH and across Cheshire County</p>
         </li>
@@ -94,7 +96,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

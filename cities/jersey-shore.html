@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,15 +69,15 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="jersey shore food not bombs" data-desc="volunteers who recover and share free vegan food weekly at train stations in asbury park (sundays), long branch (wednesdays) and lakewood (fridays), new jersey.">
+        <li data-name="jersey shore food not bombs" data-desc="volunteers who recover and share free vegan food weekly at train stations in asbury park (sundays), long branch (wednesdays) and lakewood (fridays), new jersey." data-url="instagram.com/jerseyshorefnb">
           <div class="row"><span class="line"><span class="name">Jersey Shore Food Not Bombs</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/jerseyshorefnb/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Volunteers who recover and share free vegan food weekly at train stations in Asbury Park (Sundays), Long Branch (Wednesdays) and Lakewood (Fridays), New Jersey.</p>
         </li>
-        <li data-name="ap transformative justice" data-desc="asbury park nonprofit that provides temporary housing, job training, classes, and counseling for people returning from prison, and runs community safety alternatives to calling police.">
+        <li data-name="ap transformative justice" data-desc="asbury park nonprofit that provides temporary housing, job training, classes, and counseling for people returning from prison, and runs community safety alternatives to calling police." data-url="aptransformativejustice.org">
           <div class="row"><span class="line"><span class="name">AP Transformative Justice</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://aptransformativejustice.org/" target="_blank" rel="noopener noreferrer">aptransformativejustice.org</a></div>
           <p class="desc">Asbury Park nonprofit that provides temporary housing, job training, classes, and counseling for people returning from prison, and runs community safety alternatives to calling police.</p>
         </li>
-        <li data-name="help not handcuffs" data-desc="asbury park, nj group that advocates for drug decriminalization and harm reduction through community education, including syringe access programs.">
+        <li data-name="help not handcuffs" data-desc="asbury park, nj group that advocates for drug decriminalization and harm reduction through community education, including syringe access programs." data-url="facebook.com/helpnothandcuffs">
           <div class="row"><span class="line"><span class="name">Help Not Handcuffs</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.facebook.com/HelpnotHandcuffs" target="_blank" rel="noopener noreferrer">facebook.com</a></div>
           <p class="desc">Asbury Park, NJ group that advocates for drug decriminalization and harm reduction through community education, including syringe access programs.</p>
         </li>
@@ -93,7 +95,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

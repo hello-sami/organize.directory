@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,39 +69,39 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="beloved asheville" data-desc="a grassroots organization building community power through mutual aid, housing justice, and economic dignity. beloved works to create systemic change while providing direct support through their street medic team, community house, food distribution, and advocacy for unhoused neighbors.">
+        <li data-name="beloved asheville" data-desc="a grassroots organization building community power through mutual aid, housing justice, and economic dignity. beloved works to create systemic change while providing direct support through their street medic team, community house, food distribution, and advocacy for unhoused neighbors." data-url="belovedasheville.com">
           <div class="row"><span class="line"><span class="name">BeLoved Asheville</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.belovedasheville.com/" target="_blank" rel="noopener noreferrer">belovedasheville.com</a></div>
           <p class="desc">A grassroots organization building community power through mutual aid, housing justice, and economic dignity. BeLoved works to create systemic change while providing direct support through their street medic team, community house, food distribution, and advocacy for unhoused neighbors.</p>
         </li>
-        <li data-name="pansy collective" data-desc="a queer mutual aid collective in asheville providing direct support, community care, and solidarity to lgbtq+ community members through resource sharing, emergency assistance, and collective organizing.">
+        <li data-name="pansy collective" data-desc="a queer mutual aid collective in asheville providing direct support, community care, and solidarity to lgbtq+ community members through resource sharing, emergency assistance, and collective organizing." data-url="instagram.com/pansy.collective">
           <div class="row"><span class="line"><span class="name">Pansy Collective</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/pansy.collective/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">A queer mutual aid collective in Asheville providing direct support, community care, and solidarity to LGBTQ+ community members through resource sharing, emergency assistance, and collective organizing.</p>
         </li>
-        <li data-name="tranzmission prison project" data-desc="volunteer-run group in asheville, nc that sends free books, zines, and resources to incarcerated lgbtq+ people, mainly in the southeastern us.">
+        <li data-name="tranzmission prison project" data-desc="volunteer-run group in asheville, nc that sends free books, zines, and resources to incarcerated lgbtq+ people, mainly in the southeastern us." data-url="instagram.com/tranzmissionprisonproject">
           <div class="row"><span class="line"><span class="name">Tranzmission Prison Project</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/tranzmissionprisonproject/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Volunteer-run group in Asheville, NC that sends free books, zines, and resources to incarcerated LGBTQ+ people, mainly in the southeastern US.</p>
         </li>
-        <li data-name="firestorm books" data-desc="collectively owned radical bookstore and event space at 1022 haywood rd in asheville. run by a worker collective using consensus decision-making; open since 2008.">
+        <li data-name="firestorm books" data-desc="collectively owned radical bookstore and event space at 1022 haywood rd in asheville. run by a worker collective using consensus decision-making; open since 2008." data-url="firestorm.coop">
           <div class="row"><span class="line"><span class="name">Firestorm Books</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://firestorm.coop/" target="_blank" rel="noopener noreferrer">firestorm.coop</a></div>
           <p class="desc">Collectively owned radical bookstore and event space at 1022 Haywood Rd in Asheville. Run by a worker collective using consensus decision-making; open since 2008.</p>
         </li>
-        <li data-name="the steady collective" data-desc="the steady collective distributes naloxone, and provides syringe exchange services, wound care and a range of other services in three locations around asheville.">
+        <li data-name="the steady collective" data-desc="the steady collective distributes naloxone, and provides syringe exchange services, wound care and a range of other services in three locations around asheville." data-url="thesteadycollective.org">
           <div class="row"><span class="line"><span class="name">The Steady Collective</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.thesteadycollective.org/" target="_blank" rel="noopener noreferrer">thesteadycollective.org</a></div>
           <p class="desc">The Steady Collective distributes Naloxone, and provides syringe exchange services, wound care and a range of other services in three locations around Asheville.</p>
         </li>
-        <li data-name="blue ridge anarchist black cross" data-desc="asheville chapter of the anarchist black cross. holds monthly political prisoner letter-writing events at firestorm books in west asheville and supports prison abolition.">
+        <li data-name="blue ridge anarchist black cross" data-desc="asheville chapter of the anarchist black cross. holds monthly political prisoner letter-writing events at firestorm books in west asheville and supports prison abolition." data-url="facebook.com/blueridgeabc">
           <div class="row"><span class="line"><span class="name">Blue Ridge Anarchist Black Cross</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.facebook.com/BlueRidgeABC/" target="_blank" rel="noopener noreferrer">facebook.com</a></div>
           <p class="desc">Asheville chapter of the Anarchist Black Cross. Holds monthly political prisoner letter-writing events at Firestorm Books in West Asheville and supports prison abolition.</p>
         </li>
-        <li data-name="asheville dsa" data-desc="western north carolina chapter of the democratic socialists of america, based in asheville. holds monthly meetings and runs working groups on housing, electoral work, mutual aid, and community gardening.">
+        <li data-name="asheville dsa" data-desc="western north carolina chapter of the democratic socialists of america, based in asheville. holds monthly meetings and runs working groups on housing, electoral work, mutual aid, and community gardening." data-url="avldsa.org">
           <div class="row"><span class="line"><span class="name">Asheville DSA</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://avldsa.org/" target="_blank" rel="noopener noreferrer">avldsa.org</a></div>
           <p class="desc">Western North Carolina chapter of the Democratic Socialists of America, based in Asheville. Holds monthly meetings and runs working groups on housing, electoral work, mutual aid, and community gardening.</p>
         </li>
-        <li data-name="asheville survival program" data-desc="mutual aid network formed in 2020 that runs streetside, a food, camping gear and supply distribution for unhoused people in asheville, nc.">
+        <li data-name="asheville survival program" data-desc="mutual aid network formed in 2020 that runs streetside, a food, camping gear and supply distribution for unhoused people in asheville, nc." data-url="instagram.com/avlsurvival">
           <div class="row"><span class="line"><span class="name">Asheville Survival Program</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/avlsurvival/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Mutual aid network formed in 2020 that runs Streetside, a food, camping gear and supply distribution for unhoused people in Asheville, NC.</p>
         </li>
-        <li data-name="12 baskets cafe: a program of asheville poverty initiative" data-desc="cafe at 610 haywood rd in west asheville serving free meals to anyone, run by asheville poverty initiative. also gives out grocery boxes and rescues food.">
+        <li data-name="12 baskets cafe: a program of asheville poverty initiative" data-desc="cafe at 610 haywood rd in west asheville serving free meals to anyone, run by asheville poverty initiative. also gives out grocery boxes and rescues food." data-url="ashevillepovertyinitiative.org/12baskets">
           <div class="row"><span class="line"><span class="name">12 Baskets Cafe: a program of Asheville Poverty Initiative</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.ashevillepovertyinitiative.org/12baskets" target="_blank" rel="noopener noreferrer">ashevillepovertyinitiative.org</a></div>
           <p class="desc">Cafe at 610 Haywood Rd in West Asheville serving free meals to anyone, run by Asheville Poverty Initiative. Also gives out grocery boxes and rescues food.</p>
         </li>
@@ -117,7 +119,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

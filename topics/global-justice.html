@@ -26,9 +26,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -71,15 +73,15 @@
     <section id="international-networks" class="group-section" data-section="international-networks" data-title="International Networks">
       <h2 class="hd"><span>International Networks</span><span class="k" aria-hidden="true">3</span></h2>
       <ol class="groups">
-        <li data-name="international league of peoples' struggle (ilps)" data-desc="international alliance of anti-imperialist mass organizations that publishes statements and coordinates campaigns on war, repression, and people's movements worldwide.">
+        <li data-name="international league of peoples' struggle (ilps)" data-desc="international alliance of anti-imperialist mass organizations that publishes statements and coordinates campaigns on war, repression, and people's movements worldwide." data-url="peoplesstruggle.org/en">
           <div class="row"><span class="line"><span class="name">International League of Peoples' Struggle (ILPS)</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://peoplesstruggle.org/en/" target="_blank" rel="noopener noreferrer">peoplesstruggle.org</a></div>
           <p class="desc">International alliance of anti-imperialist mass organizations that publishes statements and coordinates campaigns on war, repression, and people's movements worldwide.</p>
         </li>
-        <li data-name="syrian american medical society (sams)" data-desc="a global medical relief organization providing crucial healthcare services and organizing mutual aid networks in conflict zones and underserved regions. they coordinate medical missions, emergency response, and direct support while building sustainable healthcare infrastructure and training local medical professionals.">
+        <li data-name="syrian american medical society (sams)" data-desc="a global medical relief organization providing crucial healthcare services and organizing mutual aid networks in conflict zones and underserved regions. they coordinate medical missions, emergency response, and direct support while building sustainable healthcare infrastructure and training local medical professionals." data-url="sams-usa.net">
           <div class="row"><span class="line"><span class="name">Syrian American Medical Society (SAMS)</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.sams-usa.net/" target="_blank" rel="noopener noreferrer">sams-usa.net</a></div>
           <p class="desc">A global medical relief organization providing crucial healthcare services and organizing mutual aid networks in conflict zones and underserved regions. They coordinate medical missions, emergency response, and direct support while building sustainable healthcare infrastructure and training local medical professionals.</p>
         </li>
-        <li data-name="grassroots global justice alliance" data-desc="national alliance of over 60 us grassroots organizing groups that links them with global social movements on climate justice, gender justice, anti-war work and a just transition.">
+        <li data-name="grassroots global justice alliance" data-desc="national alliance of over 60 us grassroots organizing groups that links them with global social movements on climate justice, gender justice, anti-war work and a just transition." data-url="ggjalliance.org">
           <div class="row"><span class="line"><span class="name">Grassroots Global Justice Alliance</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://ggjalliance.org/" target="_blank" rel="noopener noreferrer">ggjalliance.org</a></div>
           <p class="desc">National alliance of over 60 US grassroots organizing groups that links them with global social movements on climate justice, gender justice, anti-war work and a just transition.</p>
         </li>
@@ -97,7 +99,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

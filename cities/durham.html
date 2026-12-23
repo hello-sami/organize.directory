@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,19 +69,19 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="the regulator bookshop" data-desc="independent bookstore on ninth street in durham, open since 1976, selling new and used books and hosting author readings, signings, and community events.">
+        <li data-name="the regulator bookshop" data-desc="independent bookstore on ninth street in durham, open since 1976, selling new and used books and hosting author readings, signings, and community events." data-url="regulatorbookshop.com">
           <div class="row"><span class="line"><span class="name">The Regulator Bookshop</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.regulatorbookshop.com/" target="_blank" rel="noopener noreferrer">regulatorbookshop.com</a></div>
           <p class="desc">Independent bookstore on Ninth Street in Durham, open since 1976, selling new and used books and hosting author readings, signings, and community events.</p>
         </li>
-        <li data-name="dataworks nc" data-desc="durham nonprofit that builds public neighborhood data tools, including the durham neighborhood compass, and helps residents with research and mapping on issues like displacement.">
+        <li data-name="dataworks nc" data-desc="durham nonprofit that builds public neighborhood data tools, including the durham neighborhood compass, and helps residents with research and mapping on issues like displacement." data-url="x.com/dataworks_nc">
           <div class="row"><span class="line"><span class="name">DataWorks NC</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://x.com/DataWorks_NC" target="_blank" rel="noopener noreferrer">x.com</a></div>
           <p class="desc">Durham nonprofit that builds public neighborhood data tools, including the Durham Neighborhood Compass, and helps residents with research and mapping on issues like displacement.</p>
         </li>
-        <li data-name="food not bombs durham" data-desc="food not bombs chapter in durham, nc that shares free vegan and vegetarian food. meals are left saturdays at oakwood park.">
+        <li data-name="food not bombs durham" data-desc="food not bombs chapter in durham, nc that shares free vegan and vegetarian food. meals are left saturdays at oakwood park." data-url="instagram.com/durhamfnb">
           <div class="row"><span class="line"><span class="name">Food Not Bombs Durham</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/durhamfnb/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Food Not Bombs chapter in Durham, NC that shares free vegan and vegetarian food. Meals are left Saturdays at Oakwood Park.</p>
         </li>
-        <li data-name="changed paths durham" data-desc="a mutual aid project in east durham.">
+        <li data-name="changed paths durham" data-desc="a mutual aid project in east durham." data-url="instagram.com/changedpathsdurham">
           <div class="row"><span class="line"><span class="name">Changed Paths Durham</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/changedpathsdurham" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">A mutual aid project in East Durham.</p>
         </li>
@@ -97,7 +99,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

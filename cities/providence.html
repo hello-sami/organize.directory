@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,31 +69,31 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="amos house" data-desc="a comprehensive social service organization providing mutual aid and direct support through their soup kitchen, food pantry, and housing programs. they combine immediate assistance with long-term support through job training, recovery services, and financial literacy programs to help build community resilience.">
+        <li data-name="amos house" data-desc="a comprehensive social service organization providing mutual aid and direct support through their soup kitchen, food pantry, and housing programs. they combine immediate assistance with long-term support through job training, recovery services, and financial literacy programs to help build community resilience." data-url="amoshouse.com">
           <div class="row"><span class="line"><span class="name">Amos House</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://amoshouse.com/" target="_blank" rel="noopener noreferrer">amoshouse.com</a></div>
           <p class="desc">A comprehensive social service organization providing mutual aid and direct support through their soup kitchen, food pantry, and housing programs. They combine immediate assistance with long-term support through job training, recovery services, and financial literacy programs to help build community resilience.</p>
         </li>
-        <li data-name="food not bombs providence" data-desc="a grassroots mutual aid collective dedicated to recovering and sharing free vegan meals in providence. they coordinate food recovery, community meals, and resource distribution while building solidarity through direct action against hunger and food waste.">
+        <li data-name="food not bombs providence" data-desc="a grassroots mutual aid collective dedicated to recovering and sharing free vegan meals in providence. they coordinate food recovery, community meals, and resource distribution while building solidarity through direct action against hunger and food waste." data-url="instagram.com/food.not.bombs.providence">
           <div class="row"><span class="line"><span class="name">Food Not Bombs Providence</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/food.not.bombs.providence" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">A grassroots mutual aid collective dedicated to recovering and sharing free vegan meals in Providence. They coordinate food recovery, community meals, and resource distribution while building solidarity through direct action against hunger and food waste.</p>
         </li>
-        <li data-name="direct action for rights and equality (dare)" data-desc="membership organization in providence's south side, founded 1986, organizing low-income families of color. campaigns cover housing and gentrification, prison reform, and education.">
+        <li data-name="direct action for rights and equality (dare)" data-desc="membership organization in providence's south side, founded 1986, organizing low-income families of color. campaigns cover housing and gentrification, prison reform, and education." data-url="daretowin.org">
           <div class="row"><span class="line"><span class="name">Direct Action for Rights and Equality (DARE)</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://daretowin.org/" target="_blank" rel="noopener noreferrer">daretowin.org</a></div>
           <p class="desc">Membership organization in Providence's South Side, founded 1986, organizing low-income families of color. Campaigns cover housing and gentrification, prison reform, and education.</p>
         </li>
-        <li data-name="red ink community library" data-desc="a radical community library and mutual aid space providing free access to books, zines, and educational resources. red ink fosters community learning and solidarity through their lending library, workshops, and organizing space.">
+        <li data-name="red ink community library" data-desc="a radical community library and mutual aid space providing free access to books, zines, and educational resources. red ink fosters community learning and solidarity through their lending library, workshops, and organizing space." data-url="redinkri.org">
           <div class="row"><span class="line"><span class="name">Red Ink Community Library</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.redinkri.org/" target="_blank" rel="noopener noreferrer">redinkri.org</a></div>
           <p class="desc">A radical community library and mutual aid space providing free access to books, zines, and educational resources. Red Ink fosters community learning and solidarity through their lending library, workshops, and organizing space.</p>
         </li>
-        <li data-name="black and pink providence" data-desc="ri chapter of @blackandpinkorg fighting alongside #lgbtqi2+ prisoners.">
+        <li data-name="black and pink providence" data-desc="ri chapter of @blackandpinkorg fighting alongside #lgbtqi2+ prisoners." data-url="instagram.com/blackandpinkpvd">
           <div class="row"><span class="line"><span class="name">Black and Pink Providence</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/blackandpinkpvd/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">RI chapter of @blackandpinkorg fighting alongside #LGBTQI2+ prisoners.</p>
         </li>
-        <li data-name="providence organization of workers and renters" data-desc="directly democratic group in providence that organizes tenants and workers around rent, housing conditions, wage theft and unionizing.">
+        <li data-name="providence organization of workers and renters" data-desc="directly democratic group in providence that organizes tenants and workers around rent, housing conditions, wage theft and unionizing." data-url="powrpvd.org">
           <div class="row"><span class="line"><span class="name">Providence Organization of Workers and Renters</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://powrpvd.org/" target="_blank" rel="noopener noreferrer">powrpvd.org</a></div>
           <p class="desc">Directly democratic group in Providence that organizes tenants and workers around rent, housing conditions, wage theft and unionizing.</p>
         </li>
-        <li data-name="providence youth student movement" data-desc="prysm mobilizes queer southeast asian youth, families, and allies to build grassroots power and organize collectively for social justice.">
+        <li data-name="providence youth student movement" data-desc="prysm mobilizes queer southeast asian youth, families, and allies to build grassroots power and organize collectively for social justice." data-url="prysm.us">
           <div class="row"><span class="line"><span class="name">Providence Youth Student Movement</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.prysm.us/" target="_blank" rel="noopener noreferrer">prysm.us</a></div>
           <p class="desc">PrYSM mobilizes queer Southeast Asian youth, families, and allies to build grassroots power and organize collectively for social justice.</p>
         </li>
@@ -109,7 +111,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

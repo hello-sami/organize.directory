@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -68,7 +70,7 @@
     <section id="elder-activism-support" class="group-section" data-section="elder-activism-support" data-title="Elder Activism &amp; Support">
       <h2 class="hd"><span>Elder Activism &amp; Support</span><span class="k" aria-hidden="true">1</span></h2>
       <ol class="groups">
-        <li data-name="radical elders" data-desc="left-leaning, democratically governed group of activists aged 55 and older in the us. takes part in actions and events, with activity in new york city and newark.">
+        <li data-name="radical elders" data-desc="left-leaning, democratically governed group of activists aged 55 and older in the us. takes part in actions and events, with activity in new york city and newark." data-url="radicalelders.net">
           <div class="row"><span class="line"><span class="name">Radical Elders</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://radicalelders.net/" target="_blank" rel="noopener noreferrer">radicalelders.net</a></div>
           <p class="desc">Left-leaning, democratically governed group of activists aged 55 and older in the US. Takes part in actions and events, with activity in New York City and Newark.</p>
         </li>
@@ -86,7 +88,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

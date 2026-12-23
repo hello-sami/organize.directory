@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -68,7 +70,7 @@
     <section id="section-0" class="group-section" data-section="section-0" data-title="Regional Organizations">
       <h2 class="hd"><span>Regional Organizations</span><span class="k" aria-hidden="true">1</span></h2>
       <ol class="groups">
-        <li data-name="ak seagla" data-desc="juneau-based volunteer nonprofit for lgbtq+ people in southeast alaska. it organizes juneau pride, pride prom, queer crafts and other community events, and shares resources.">
+        <li data-name="ak seagla" data-desc="juneau-based volunteer nonprofit for lgbtq+ people in southeast alaska. it organizes juneau pride, pride prom, queer crafts and other community events, and shares resources." data-url="akseagla.org">
           <div class="row"><span class="line"><span class="name">AK SEAGLA</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://akseagla.org/" target="_blank" rel="noopener noreferrer">akseagla.org</a></div>
           <p class="desc">Juneau-based volunteer nonprofit for LGBTQ+ people in Southeast Alaska. It organizes Juneau Pride, Pride Prom, Queer Crafts and other community events, and shares resources.</p>
         </li>
@@ -86,7 +88,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

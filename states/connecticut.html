@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -78,11 +80,11 @@
     <section id="statewide-organizations" class="group-section" data-section="statewide-organizations" data-title="Statewide Organizations">
       <h2 class="hd"><span>Statewide Organizations</span><span class="k" aria-hidden="true">2</span></h2>
       <ol class="groups">
-        <li data-name="ct dissenters" data-desc="a new wave of young people dedicated to taking back our resources from elites, &amp; their violent wars, prisons, police, weapons &amp; walls">
+        <li data-name="ct dissenters" data-desc="a new wave of young people dedicated to taking back our resources from elites, &amp; their violent wars, prisons, police, weapons &amp; walls" data-url="instagram.com/ctdissenters">
           <div class="row"><span class="line"><span class="name">CT Dissenters</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/ctdissenters/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">A new wave of young people dedicated to taking back our resources from elites, &amp; their violent wars, prisons, police, weapons &amp; walls</p>
         </li>
-        <li data-name="connecticut tenants union" data-desc="statewide tenant union in connecticut that organizes tenants to win safe, stable housing, including a boycott campaign against landlord alpha capital.">
+        <li data-name="connecticut tenants union" data-desc="statewide tenant union in connecticut that organizes tenants to win safe, stable housing, including a boycott campaign against landlord alpha capital." data-url="cttenantsunion.org">
           <div class="row"><span class="line"><span class="name">Connecticut Tenants Union</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.cttenantsunion.org/" target="_blank" rel="noopener noreferrer">cttenantsunion.org</a></div>
           <p class="desc">Statewide tenant union in Connecticut that organizes tenants to win safe, stable housing, including a boycott campaign against landlord Alpha Capital.</p>
         </li>
@@ -100,7 +102,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

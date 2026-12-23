@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -68,11 +70,11 @@
     <section id="section-0" class="group-section" data-section="section-0" data-title="Regional Organizations">
       <h2 class="hd"><span>Regional Organizations</span><span class="k" aria-hidden="true">2</span></h2>
       <ol class="groups">
-        <li data-name="association of village council presidents" data-desc="tribal nonprofit consortium based in bethel serving 56 yukon-kuskokwim delta communities. it runs social services, cultural programs and advocacy for tribes in the region.">
+        <li data-name="association of village council presidents" data-desc="tribal nonprofit consortium based in bethel serving 56 yukon-kuskokwim delta communities. it runs social services, cultural programs and advocacy for tribes in the region." data-url="avcp.org">
           <div class="row"><span class="line"><span class="name">Association of Village Council Presidents</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.avcp.org/" target="_blank" rel="noopener noreferrer">avcp.org</a></div>
           <p class="desc">Tribal nonprofit consortium based in Bethel serving 56 Yukon-Kuskokwim Delta communities. It runs social services, cultural programs and advocacy for tribes in the region.</p>
         </li>
-        <li data-name="bristol bay native association" data-desc="regional tribal nonprofit in dillingham serving 31 bristol bay tribes with head start, family services, workforce training, and natural resources programs.">
+        <li data-name="bristol bay native association" data-desc="regional tribal nonprofit in dillingham serving 31 bristol bay tribes with head start, family services, workforce training, and natural resources programs." data-url="bbna.com">
           <div class="row"><span class="line"><span class="name">Bristol Bay Native Association</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.bbna.com/" target="_blank" rel="noopener noreferrer">bbna.com</a></div>
           <p class="desc">Regional tribal nonprofit in Dillingham serving 31 Bristol Bay tribes with Head Start, family services, workforce training, and natural resources programs.</p>
         </li>
@@ -90,7 +92,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

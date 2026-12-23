@@ -26,9 +26,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -71,11 +73,11 @@
     <section id="socialist-orgs-federations" class="group-section" data-section="socialist-orgs-federations" data-title="Socialist Orgs &amp; Federations">
       <h2 class="hd"><span>Socialist Orgs &amp; Federations</span><span class="k" aria-hidden="true">2</span></h2>
       <ol class="groups">
-        <li data-name="freedom road socialist organization" data-desc="a national organization fighting for working class liberation and socialism. frso works to build the people's struggle, promote solidarity between movements, and advance revolutionary theory and practice while supporting mutual aid initiatives across communities.">
+        <li data-name="freedom road socialist organization" data-desc="a national organization fighting for working class liberation and socialism. frso works to build the people's struggle, promote solidarity between movements, and advance revolutionary theory and practice while supporting mutual aid initiatives across communities." data-url="frso.org">
           <div class="row"><span class="line"><span class="name">Freedom Road Socialist Organization</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://frso.org/" target="_blank" rel="noopener noreferrer">frso.org</a></div>
           <p class="desc">A national organization fighting for working class liberation and socialism. FRSO works to build the people's struggle, promote solidarity between movements, and advance revolutionary theory and practice while supporting mutual aid initiatives across communities.</p>
         </li>
-        <li data-name="black rose anarchist federation" data-desc="a us anarchist political organization, founded in 2014, with locals in over a dozen cities. members organize in tenant unions, workplaces, schools and prisoner support.">
+        <li data-name="black rose anarchist federation" data-desc="a us anarchist political organization, founded in 2014, with locals in over a dozen cities. members organize in tenant unions, workplaces, schools and prisoner support." data-url="blackrosefed.org">
           <div class="row"><span class="line"><span class="name">Black Rose Anarchist Federation</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.blackrosefed.org/" target="_blank" rel="noopener noreferrer">blackrosefed.org</a></div>
           <p class="desc">A US anarchist political organization, founded in 2014, with locals in over a dozen cities. Members organize in tenant unions, workplaces, schools and prisoner support.</p>
         </li>
@@ -93,7 +95,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

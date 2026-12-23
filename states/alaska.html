@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -83,11 +85,11 @@
     <section id="statewide-initiatives" class="group-section" data-section="statewide-initiatives" data-title="Statewide Initiatives">
       <h2 class="hd"><span>Statewide Initiatives</span><span class="k" aria-hidden="true">2</span></h2>
       <ol class="groups">
-        <li data-name="native movement" data-desc="an indigenous-led organization building grassroots power through decolonial education, mutual aid, and community organizing across alaska. they focus on climate justice, food sovereignty, indigenous rights, and cultural revitalization while supporting community-led solutions and traditional knowledge systems.">
+        <li data-name="native movement" data-desc="an indigenous-led organization building grassroots power through decolonial education, mutual aid, and community organizing across alaska. they focus on climate justice, food sovereignty, indigenous rights, and cultural revitalization while supporting community-led solutions and traditional knowledge systems." data-url="nativemovement.org">
           <div class="row"><span class="line"><span class="name">Native Movement</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.nativemovement.org/" target="_blank" rel="noopener noreferrer">nativemovement.org</a></div>
           <p class="desc">An Indigenous-led organization building grassroots power through decolonial education, mutual aid, and community organizing across Alaska. They focus on climate justice, food sovereignty, Indigenous rights, and cultural revitalization while supporting community-led solutions and traditional knowledge systems.</p>
         </li>
-        <li data-name="alaska just transition collective" data-desc="alaska coalition that hosts community convenings, summits, films and podcasts on a just transition, guided by indigenous values.">
+        <li data-name="alaska just transition collective" data-desc="alaska coalition that hosts community convenings, summits, films and podcasts on a just transition, guided by indigenous values." data-url="justtransitionak.org">
           <div class="row"><span class="line"><span class="name">Alaska Just Transition Collective</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.justtransitionak.org/" target="_blank" rel="noopener noreferrer">justtransitionak.org</a></div>
           <p class="desc">Alaska coalition that hosts community convenings, summits, films and podcasts on a just transition, guided by Indigenous values.</p>
         </li>
@@ -105,7 +107,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

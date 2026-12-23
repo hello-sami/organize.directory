@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,15 +69,15 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="lunch punks" data-desc="volunteer group that serves free food to neighbors every saturday in the east colfax area of aurora, colorado. takes donations by instagram dm.">
+        <li data-name="lunch punks" data-desc="volunteer group that serves free food to neighbors every saturday in the east colfax area of aurora, colorado. takes donations by instagram dm." data-url="instagram.com/lunch_punks">
           <div class="row"><span class="line"><span class="name">Lunch Punks</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/lunch_punks" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Volunteer group that serves free food to neighbors every Saturday in the East Colfax area of Aurora, Colorado. Takes donations by Instagram DM.</p>
         </li>
-        <li data-name="denver-aurora community action committee" data-desc="a group of local organizers combating injustice and fighting for equality in denver and aurora through education, advocacy, and direct action.">
+        <li data-name="denver-aurora community action committee" data-desc="a group of local organizers combating injustice and fighting for equality in denver and aurora through education, advocacy, and direct action." data-url="dacac.net">
           <div class="row"><span class="line"><span class="name">Denver-Aurora Community Action Committee</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.dacac.net/" target="_blank" rel="noopener noreferrer">dacac.net</a></div>
           <p class="desc">A group of local organizers combating injustice and fighting for equality in Denver and Aurora through education, advocacy, and direct action.</p>
         </li>
-        <li data-name="aurora unidos cso" data-desc="we are a grassroots group welcoming all who stand for immigrant rights and justice.">
+        <li data-name="aurora unidos cso" data-desc="we are a grassroots group welcoming all who stand for immigrant rights and justice." data-url="auroraunidoscso.org">
           <div class="row"><span class="line"><span class="name">Aurora Unidos CSO</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://auroraunidoscso.org/" target="_blank" rel="noopener noreferrer">auroraunidoscso.org</a></div>
           <p class="desc">We are a grassroots group welcoming all who stand for immigrant rights and justice.</p>
         </li>
@@ -93,7 +95,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

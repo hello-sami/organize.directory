@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,23 +69,23 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="peace iowa" data-desc="peace education and action center of eastern iowa. runs peace education programs, community forums and public protests in the iowa city area.">
+        <li data-name="peace iowa" data-desc="peace education and action center of eastern iowa. runs peace education programs, community forums and public protests in the iowa city area." data-url="peaceiowa.org">
           <div class="row"><span class="line"><span class="name">PEACE Iowa</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="http://peaceiowa.org/" target="_blank" rel="noopener noreferrer">peaceiowa.org</a></div>
           <p class="desc">Peace Education and Action Center of Eastern Iowa. Runs peace education programs, community forums and public protests in the Iowa City area.</p>
         </li>
-        <li data-name="iowa city mutual aid" data-desc="iowa city mutual aid group that distributes propane and supplies to unhoused people, gives rent and utility help, runs a community garden and writes to incarcerated people.">
+        <li data-name="iowa city mutual aid" data-desc="iowa city mutual aid group that distributes propane and supplies to unhoused people, gives rent and utility help, runs a community garden and writes to incarcerated people." data-url="icmutualaid.org">
           <div class="row"><span class="line"><span class="name">Iowa City Mutual Aid</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://icmutualaid.org/" target="_blank" rel="noopener noreferrer">icmutualaid.org</a></div>
           <p class="desc">Iowa City mutual aid group that distributes propane and supplies to unhoused people, gives rent and utility help, runs a community garden and writes to incarcerated people.</p>
         </li>
-        <li data-name="iowa city fridge" data-desc="take what you need. leave what you can.">
+        <li data-name="iowa city fridge" data-desc="take what you need. leave what you can." data-url="instagram.com/iowacityfridge">
           <div class="row"><span class="line"><span class="name">Iowa City Fridge</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/iowacityfridge/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Take what you need. Leave what you can.</p>
         </li>
-        <li data-name="corridor community action network" data-desc="corridor community action network serves to facilitate resident participation and empowerment, raising awareness about opportunities to improve the quality of life for all individuals in the iowa corridor.">
+        <li data-name="corridor community action network" data-desc="corridor community action network serves to facilitate resident participation and empowerment, raising awareness about opportunities to improve the quality of life for all individuals in the iowa corridor." data-url="facebook.com/corridorcan">
           <div class="row"><span class="line"><span class="name">Corridor Community Action Network</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.facebook.com/CorridorCAN/" target="_blank" rel="noopener noreferrer">facebook.com</a></div>
           <p class="desc">Corridor Community Action Network serves to facilitate resident participation and empowerment, raising awareness about opportunities to improve the quality of life for all individuals in the Iowa Corridor.</p>
         </li>
-        <li data-name="🌽 🌹💡iowa city dsa 🍃🍞 ✊" data-desc="iowa city chapter of the democratic socialists of america, a membership socialist organization that organizes locally and welcomes non-members.">
+        <li data-name="🌽 🌹💡iowa city dsa 🍃🍞 ✊" data-desc="iowa city chapter of the democratic socialists of america, a membership socialist organization that organizes locally and welcomes non-members." data-url="instagram.com/iowacitydsa">
           <div class="row"><span class="line"><span class="name">🌽 🌹💡Iowa City DSA 🍃🍞 ✊</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/iowacitydsa/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Iowa City chapter of the Democratic Socialists of America, a membership socialist organization that organizes locally and welcomes non-members.</p>
         </li>
@@ -101,7 +103,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

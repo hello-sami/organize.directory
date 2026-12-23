@@ -26,9 +26,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -70,15 +72,15 @@
       <div id="sections-root">
     <section class="group-section" data-section="main" data-title="">
       <ol class="groups">
-        <li data-name="national harm reduction coalition" data-desc="a national advocacy and capacity-building organization that promotes the health and dignity of individuals and communities affected by drug use. they coordinate training, education, and advocacy programs to expand access to sterile syringes, naloxone (narcan), and other harm reduction services while working to change policies and attitudes that stigmatize people who use drugs.">
+        <li data-name="national harm reduction coalition" data-desc="a national advocacy and capacity-building organization that promotes the health and dignity of individuals and communities affected by drug use. they coordinate training, education, and advocacy programs to expand access to sterile syringes, naloxone (narcan), and other harm reduction services while working to change policies and attitudes that stigmatize people who use drugs." data-url="harmreduction.org">
           <div class="row"><span class="line"><span class="name">National Harm Reduction Coalition</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://harmreduction.org/" target="_blank" rel="noopener noreferrer">harmreduction.org</a></div>
           <p class="desc">A national advocacy and capacity-building organization that promotes the health and dignity of individuals and communities affected by drug use. They coordinate training, education, and advocacy programs to expand access to sterile syringes, naloxone (NARCAN), and other harm reduction services while working to change policies and attitudes that stigmatize people who use drugs.</p>
         </li>
-        <li data-name="international network of people who use drugs (inpud)" data-desc="global peer-led network of people who use drugs. advocates on harm reduction, health and human rights, and publishes reports and technical resources.">
+        <li data-name="international network of people who use drugs (inpud)" data-desc="global peer-led network of people who use drugs. advocates on harm reduction, health and human rights, and publishes reports and technical resources." data-url="inpud.net">
           <div class="row"><span class="line"><span class="name">International Network of People Who Use Drugs (INPUD)</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://inpud.net/" target="_blank" rel="noopener noreferrer">inpud.net</a></div>
           <p class="desc">Global peer-led network of people who use drugs. Advocates on harm reduction, health and human rights, and publishes reports and technical resources.</p>
         </li>
-        <li data-name="each+every" data-desc="">
+        <li data-name="each+every" data-desc="" data-url="eachandevery.org">
           <div class="row"><span class="line"><span class="name">EACH+EVERY</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.eachandevery.org/" target="_blank" rel="noopener noreferrer">eachandevery.org</a></div>
         </li>
       </ol>
@@ -95,7 +97,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

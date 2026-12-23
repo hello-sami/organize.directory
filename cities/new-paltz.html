@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,11 +69,11 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="millions of butterflies" data-desc="new paltz, ny nonprofit founded in 2020 to address food insecurity. started the village's free food fridge in 2021 and runs chrysalis kitchen, back-to-school packages and bake sales.">
+        <li data-name="millions of butterflies" data-desc="new paltz, ny nonprofit founded in 2020 to address food insecurity. started the village's free food fridge in 2021 and runs chrysalis kitchen, back-to-school packages and bake sales." data-url="millionsofbutterflies.org">
           <div class="row"><span class="line"><span class="name">Millions of Butterflies</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.millionsofbutterflies.org/" target="_blank" rel="noopener noreferrer">millionsofbutterflies.org</a></div>
           <p class="desc">New Paltz, NY nonprofit founded in 2020 to address food insecurity. Started the village's Free Food Fridge in 2021 and runs Chrysalis Kitchen, back-to-school packages and bake sales.</p>
         </li>
-        <li data-name="new paltz free food fridge" data-desc="a community mutual aid initiative providing free food access at the village hall (25 plattekill ave). the fridge offers a space for neighbors to share food resources, operating on the principle that food is a human right and should be freely accessible to all community members.">
+        <li data-name="new paltz free food fridge" data-desc="a community mutual aid initiative providing free food access at the village hall (25 plattekill ave). the fridge offers a space for neighbors to share food resources, operating on the principle that food is a human right and should be freely accessible to all community members." data-url="instagram.com/newpaltzfreefoodfridge">
           <div class="row"><span class="line"><span class="name">New Paltz Free Food Fridge</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/newpaltzfreefoodfridge/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">A community mutual aid initiative providing free food access at the Village Hall (25 Plattekill Ave). The fridge offers a space for neighbors to share food resources, operating on the principle that food is a human right and should be freely accessible to all community members.</p>
         </li>
@@ -89,7 +91,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

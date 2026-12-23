@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -68,11 +70,11 @@
     <section id="section-0" class="group-section" data-section="section-0" data-title="Regional Organizations">
       <h2 class="hd"><span>Regional Organizations</span><span class="k" aria-hidden="true">2</span></h2>
       <ol class="groups">
-        <li data-name="fairbanks community food bank" data-desc="fairbanks nonprofit that collects donated food and distributes it through food boxes and to partner agencies. open weekdays and saturdays at 725 26th avenue.">
+        <li data-name="fairbanks community food bank" data-desc="fairbanks nonprofit that collects donated food and distributes it through food boxes and to partner agencies. open weekdays and saturdays at 725 26th avenue." data-url="fairbanksfoodbank.org">
           <div class="row"><span class="line"><span class="name">Fairbanks Community Food Bank</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.fairbanksfoodbank.org/" target="_blank" rel="noopener noreferrer">fairbanksfoodbank.org</a></div>
           <p class="desc">Fairbanks nonprofit that collects donated food and distributes it through food boxes and to partner agencies. Open weekdays and Saturdays at 725 26th Avenue.</p>
         </li>
-        <li data-name="tanana chiefs conference" data-desc="alaska native nonprofit consortium in fairbanks serving 39 villages across interior alaska with health care, behavioral health, wellness and tribal support services.">
+        <li data-name="tanana chiefs conference" data-desc="alaska native nonprofit consortium in fairbanks serving 39 villages across interior alaska with health care, behavioral health, wellness and tribal support services." data-url="tananachiefs.org">
           <div class="row"><span class="line"><span class="name">Tanana Chiefs Conference</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.tananachiefs.org/" target="_blank" rel="noopener noreferrer">tananachiefs.org</a></div>
           <p class="desc">Alaska Native nonprofit consortium in Fairbanks serving 39 villages across Interior Alaska with health care, behavioral health, wellness and tribal support services.</p>
         </li>
@@ -90,7 +92,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

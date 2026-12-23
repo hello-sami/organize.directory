@@ -26,9 +26,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -75,11 +77,11 @@
     <section id="national-resources" class="group-section" data-section="national-resources" data-title="National Resources">
       <h2 class="hd"><span>National Resources</span><span class="k" aria-hidden="true">2</span></h2>
       <ol class="groups">
-        <li data-name="food not bombs" data-desc="global volunteer movement, started in 1980, whose local chapters share free vegan meals made from recovered food, as a protest against war and poverty.">
+        <li data-name="food not bombs" data-desc="global volunteer movement, started in 1980, whose local chapters share free vegan meals made from recovered food, as a protest against war and poverty." data-url="foodnotbombs.net">
           <div class="row"><span class="line"><span class="name">Food Not Bombs</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://foodnotbombs.net/" target="_blank" rel="noopener noreferrer">foodnotbombs.net</a></div>
           <p class="desc">Global volunteer movement, started in 1980, whose local chapters share free vegan meals made from recovered food, as a protest against war and poverty.</p>
         </li>
-        <li data-name="mutual aid hub" data-desc="nationwide map of mutual aid networks, started by town hall project during covid-19. users can search by zip code to find local groups.">
+        <li data-name="mutual aid hub" data-desc="nationwide map of mutual aid networks, started by town hall project during covid-19. users can search by zip code to find local groups." data-url="mutualaidhub.org">
           <div class="row"><span class="line"><span class="name">Mutual Aid Hub</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.mutualaidhub.org/" target="_blank" rel="noopener noreferrer">mutualaidhub.org</a></div>
           <p class="desc">Nationwide map of mutual aid networks, started by Town Hall Project during COVID-19. Users can search by zip code to find local groups.</p>
         </li>
@@ -89,11 +91,11 @@
     <section id="community-resources" class="group-section" data-section="community-resources" data-title="Community Resources">
       <h2 class="hd"><span>Community Resources</span><span class="k" aria-hidden="true">2</span></h2>
       <ol class="groups">
-        <li data-name="little free pantry mapping" data-desc="crowdsourced map from the little free pantry project for finding mini food pantries near you and adding new ones. covers the us and other countries.">
+        <li data-name="little free pantry mapping" data-desc="crowdsourced map from the little free pantry project for finding mini food pantries near you and adding new ones. covers the us and other countries." data-url="mapping.littlefreepantry.org">
           <div class="row"><span class="line"><span class="name">Little Free Pantry Mapping</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://mapping.littlefreepantry.org/" target="_blank" rel="noopener noreferrer">mapping.littlefreepantry.org</a></div>
           <p class="desc">Crowdsourced map from the Little Free Pantry project for finding mini food pantries near you and adding new ones. Covers the US and other countries.</p>
         </li>
-        <li data-name="freedge (community refrigerators)" data-desc="a map and resource network for community refrigerators—publicly accessible fridges where people can take or leave food at no cost. these cooperatively managed fridges help reduce food waste while increasing food access in neighborhoods across the country.">
+        <li data-name="freedge (community refrigerators)" data-desc="a map and resource network for community refrigerators—publicly accessible fridges where people can take or leave food at no cost. these cooperatively managed fridges help reduce food waste while increasing food access in neighborhoods across the country." data-url="freedge.org/locations">
           <div class="row"><span class="line"><span class="name">Freedge (Community Refrigerators)</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://freedge.org/locations/" target="_blank" rel="noopener noreferrer">freedge.org</a></div>
           <p class="desc">A map and resource network for community refrigerators—publicly accessible fridges where people can take or leave food at no cost. These cooperatively managed fridges help reduce food waste while increasing food access in neighborhoods across the country.</p>
         </li>
@@ -103,7 +105,7 @@
     <section id="toolkits-guides" class="group-section" data-section="toolkits-guides" data-title="Toolkits &amp; Guides">
       <h2 class="hd"><span>Toolkits &amp; Guides</span><span class="k" aria-hidden="true">1</span></h2>
       <ol class="groups">
-        <li data-name="mutual aid disaster relief - resources" data-desc="resource library from mutual aid disaster relief, a national disaster mutual aid network, with guides, zines, and readings on disaster response and community infrastructure.">
+        <li data-name="mutual aid disaster relief - resources" data-desc="resource library from mutual aid disaster relief, a national disaster mutual aid network, with guides, zines, and readings on disaster response and community infrastructure." data-url="mutualaiddisasterrelief.org/resources">
           <div class="row"><span class="line"><span class="name">Mutual Aid Disaster Relief - Resources</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://mutualaiddisasterrelief.org/resources/" target="_blank" rel="noopener noreferrer">mutualaiddisasterrelief.org</a></div>
           <p class="desc">Resource library from Mutual Aid Disaster Relief, a national disaster mutual aid network, with guides, zines, and readings on disaster response and community infrastructure.</p>
         </li>
@@ -121,7 +123,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

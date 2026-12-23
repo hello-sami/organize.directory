@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -55,14 +57,28 @@
   <div class="opener">
     <h1 class="title">Hawaii Island (Big Island)</h1>
     <div class="meta"><nav aria-label="Breadcrumb">Part of <a href="/hawaii">Hawaii</a>.</nav></div>
+    <div class="filter" role="search">
+      <label class="skip" for="page-filter">Filter groups in Hawaii Island (Big Island)</label>
+      <input id="page-filter" type="search" placeholder="Filter groups in Hawaii Island (Big Island)" autocomplete="off">
+    </div>
   </div>
 
   <div class="spread">
 
     <div class="main-col">
       <div id="sections-root">
-
-        <p class="empty">No groups are listed here yet.</p>
+    <section class="group-section" data-section="section-0" data-title="">
+      <ol class="groups">
+        <li data-name="malu ʻāina" data-desc="volunteer-run nonviolence and peace center in ōlaʻa (kurtistown). holds a weekly hilo peace vigil and organizing meetings, runs an emergency food program, and opposes military training at pōhakuloa." data-url="malu-aina.org">
+          <div class="row"><span class="line"><span class="name">Malu ʻĀina</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://malu-aina.org/" target="_blank" rel="noopener noreferrer">malu-aina.org</a></div>
+          <p class="desc">Volunteer-run nonviolence and peace center in Ōlaʻa (Kurtistown). Holds a weekly Hilo peace vigil and organizing meetings, runs an emergency food program, and opposes military training at Pōhakuloa.</p>
+        </li>
+        <li data-name="nāʻālehu resilience hub" data-desc="volunteer-powered community hub in kaʻū, part of vibrant hawaiʻi's resilience hub network. began as a pandemic meal site, runs free community lunches, and was the main food and water site after hurricane lala." data-url="vibranthawaii.org/collaborative-partnerships/n%c4%81%ca%bb%c4%81lehu-resilience-hub">
+          <div class="row"><span class="line"><span class="name">Nāʻālehu Resilience Hub</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.vibranthawaii.org/collaborative-partnerships/n%C4%81%CA%BB%C4%81lehu-resilience-hub" target="_blank" rel="noopener noreferrer">vibranthawaii.org</a></div>
+          <p class="desc">Volunteer-powered community hub in Kaʻū, part of Vibrant Hawaiʻi's resilience hub network. Began as a pandemic meal site, runs free community lunches, and was the main food and water site after Hurricane Lala.</p>
+        </li>
+      </ol>
+    </section>
         <p class="empty" id="empty-state" hidden>No groups match <b id="empty-query"></b>. Try a different search.</p>
       </div>
 
@@ -75,7 +91,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

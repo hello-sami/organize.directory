@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -81,7 +83,7 @@
     <section id="statewide-organizations" class="group-section" data-section="statewide-organizations" data-title="Statewide Organizations">
       <h2 class="hd"><span>Statewide Organizations</span><span class="k" aria-hidden="true">1</span></h2>
       <ol class="groups">
-        <li data-name="beloved community incubator" data-desc="worker self-directed nonprofit in washington, dc that helps start and support worker-owned cooperatives, with a solidarity economy loan fund (dc self).">
+        <li data-name="beloved community incubator" data-desc="worker self-directed nonprofit in washington, dc that helps start and support worker-owned cooperatives, with a solidarity economy loan fund (dc self)." data-url="belovedcommunityincubator.org">
           <div class="row"><span class="line"><span class="name">Beloved Community Incubator</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.belovedcommunityincubator.org/" target="_blank" rel="noopener noreferrer">belovedcommunityincubator.org</a></div>
           <p class="desc">Worker self-directed nonprofit in Washington, DC that helps start and support worker-owned cooperatives, with a solidarity economy loan fund (DC SELF).</p>
         </li>
@@ -99,7 +101,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

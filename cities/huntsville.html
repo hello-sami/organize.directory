@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -68,31 +70,31 @@
     <section id="section-0" class="group-section" data-section="section-0" data-title="Local Organizations">
       <h2 class="hd"><span>Local Organizations</span><span class="k" aria-hidden="true">7</span></h2>
       <ol class="groups">
-        <li data-name="manna house" data-desc="manna house is the food distribution program of the huntsville dream center, a 501(c)(3) public charity.">
+        <li data-name="manna house" data-desc="manna house is the food distribution program of the huntsville dream center, a 501(c)(3) public charity." data-url="mymannahouse.com">
           <div class="row"><span class="line"><span class="name">Manna House</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.mymannahouse.com/" target="_blank" rel="noopener noreferrer">mymannahouse.com</a></div>
           <p class="desc">Manna House is the food distribution program of the Huntsville Dream Center, a 501(c)(3) public charity.</p>
         </li>
-        <li data-name="love huntsville" data-desc="love huntsville is a grassroots organization working toward ending homelessness &amp; intergenerational poverty">
+        <li data-name="love huntsville" data-desc="love huntsville is a grassroots organization working toward ending homelessness &amp; intergenerational poverty" data-url="facebook.com/lovehuntsvilleal">
           <div class="row"><span class="line"><span class="name">Love Huntsville</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.facebook.com/LoveHuntsvilleAL/" target="_blank" rel="noopener noreferrer">facebook.com</a></div>
           <p class="desc">Love Huntsville is a grassroots organization working toward ending homelessness &amp; intergenerational poverty</p>
         </li>
-        <li data-name="industrial workers of the world - huntsville" data-desc="huntsville branch of the industrial workers of the world, a member-run union helping workers in north alabama and southern tennessee organize their workplaces.">
+        <li data-name="industrial workers of the world - huntsville" data-desc="huntsville branch of the industrial workers of the world, a member-run union helping workers in north alabama and southern tennessee organize their workplaces." data-url="facebook.com/hsviww">
           <div class="row"><span class="line"><span class="name">Industrial Workers of the World - Huntsville</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.facebook.com/HSVIWW/" target="_blank" rel="noopener noreferrer">facebook.com</a></div>
           <p class="desc">Huntsville branch of the Industrial Workers of the World, a member-run union helping workers in north Alabama and southern Tennessee organize their workplaces.</p>
         </li>
-        <li data-name="the lgbtq+ closet" data-desc="a free clothing closet in huntsville for lgbtq+ people and anyone in need, run by shenanigans comedy theatre. it now operates from a mobile closet in a converted u-haul.">
+        <li data-name="the lgbtq+ closet" data-desc="a free clothing closet in huntsville for lgbtq+ people and anyone in need, run by shenanigans comedy theatre. it now operates from a mobile closet in a converted u-haul." data-url="huntsvillelaughs.com/lgbtqcloset">
           <div class="row"><span class="line"><span class="name">The LGBTQ+ Closet</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.huntsvillelaughs.com/lgbtqcloset" target="_blank" rel="noopener noreferrer">huntsvillelaughs.com</a></div>
           <p class="desc">A free clothing closet in Huntsville for LGBTQ+ people and anyone in need, run by Shenanigans Comedy Theatre. It now operates from a mobile closet in a converted U-Haul.</p>
         </li>
-        <li data-name="rocket city street medics" data-desc="rocket city medic collective (rcmc) is a group of activists and health care providers who offer medical support at protests and in our communities.">
+        <li data-name="rocket city street medics" data-desc="rocket city medic collective (rcmc) is a group of activists and health care providers who offer medical support at protests and in our communities." data-url="instagram.com/rocketcitymedics">
           <div class="row"><span class="line"><span class="name">Rocket City Street Medics</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/rocketcitymedics/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Rocket City Medic Collective (RCMC) is a group of activists and health care providers who offer medical support at protests and in our communities.</p>
         </li>
-        <li data-name="huntsville bail fund" data-desc="huntsville bail fund is dedicated to addressing the disproportionate harm of pretrial detention on marginalized communities in north alabama. huntsville bail fund helps our neighbors secure their freedom by providing direct aid and advocacy to arrested individuals and their families.">
+        <li data-name="huntsville bail fund" data-desc="huntsville bail fund is dedicated to addressing the disproportionate harm of pretrial detention on marginalized communities in north alabama. huntsville bail fund helps our neighbors secure their freedom by providing direct aid and advocacy to arrested individuals and their families." data-url="hsvbailfund.org">
           <div class="row"><span class="line"><span class="name">Huntsville Bail Fund</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.hsvbailfund.org/" target="_blank" rel="noopener noreferrer">hsvbailfund.org</a></div>
           <p class="desc">Huntsville Bail Fund is dedicated to addressing the disproportionate harm of pretrial detention on marginalized communities in North Alabama. Huntsville Bail Fund helps our neighbors secure their freedom by providing direct aid and advocacy to arrested individuals and their families.</p>
         </li>
-        <li data-name="surj huntsville" data-desc="north alabama chapter of showing up for racial justice, a network of white people organizing for racial justice, based in huntsville. runs a private facebook group.">
+        <li data-name="surj huntsville" data-desc="north alabama chapter of showing up for racial justice, a network of white people organizing for racial justice, based in huntsville. runs a private facebook group." data-url="facebook.com/groups/1527443274244627">
           <div class="row"><span class="line"><span class="name">SURJ Huntsville</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.facebook.com/groups/1527443274244627/" target="_blank" rel="noopener noreferrer">facebook.com</a></div>
           <p class="desc">North Alabama chapter of Showing Up for Racial Justice, a network of white people organizing for racial justice, based in Huntsville. Runs a private Facebook group.</p>
         </li>
@@ -110,7 +112,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,15 +69,15 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="racine mutual aid" data-desc="a grassroots network coordinating mutual aid and community support initiatives in racine. they organize direct assistance, resource sharing, and neighborhood solidarity while building sustainable networks of care and support through community organizing and collective action.">
+        <li data-name="racine mutual aid" data-desc="a grassroots network coordinating mutual aid and community support initiatives in racine. they organize direct assistance, resource sharing, and neighborhood solidarity while building sustainable networks of care and support through community organizing and collective action." data-url="facebook.com/racinemutualaid">
           <div class="row"><span class="line"><span class="name">Racine Mutual Aid</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.facebook.com/RacineMutualAid" target="_blank" rel="noopener noreferrer">facebook.com</a></div>
           <p class="desc">A grassroots network coordinating mutual aid and community support initiatives in Racine. They organize direct assistance, resource sharing, and neighborhood solidarity while building sustainable networks of care and support through community organizing and collective action.</p>
         </li>
-        <li data-name="racine voces de la frontera" data-desc="voces de la frontera is wisconsin's leading immigrant rights &amp; low-wage workers center.">
+        <li data-name="racine voces de la frontera" data-desc="voces de la frontera is wisconsin's leading immigrant rights &amp; low-wage workers center." data-url="facebook.com/racinevdlf">
           <div class="row"><span class="line"><span class="name">Racine Voces de la Frontera</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.facebook.com/RacineVDLF" target="_blank" rel="noopener noreferrer">facebook.com</a></div>
           <p class="desc">Voces de la Frontera is Wisconsin's leading immigrant rights &amp; low-wage workers center.</p>
         </li>
-        <li data-name="green light project" data-desc="organizers in racine, wi that educate and empower communities and liberation movements.">
+        <li data-name="green light project" data-desc="organizers in racine, wi that educate and empower communities and liberation movements." data-url="instagram.com/greenlightproject262">
           <div class="row"><span class="line"><span class="name">Green Light Project</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/greenlightproject262/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Organizers in Racine, WI that educate and empower communities and liberation movements.</p>
         </li>
@@ -93,7 +95,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

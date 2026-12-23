@@ -26,9 +26,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -71,11 +73,11 @@
     <section id="international-organizations" class="group-section" data-section="international-organizations" data-title="International Organizations">
       <h2 class="hd"><span>International Organizations</span><span class="k" aria-hidden="true">2</span></h2>
       <ol class="groups">
-        <li data-name="general strike us" data-desc="national campaign collecting signed strike cards from workers, with a goal of 11 million (3.5% of the u.s. population) before calling a general strike.">
+        <li data-name="general strike us" data-desc="national campaign collecting signed strike cards from workers, with a goal of 11 million (3.5% of the u.s. population) before calling a general strike." data-url="generalstrikeus.com">
           <div class="row"><span class="line"><span class="name">General Strike US</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://generalstrikeus.com/" target="_blank" rel="noopener noreferrer">generalstrikeus.com</a></div>
           <p class="desc">National campaign collecting signed strike cards from workers, with a goal of 11 million (3.5% of the U.S. population) before calling a general strike.</p>
         </li>
-        <li data-name="international alliance of waste pickers" data-desc="a global federation of waste picker organizations, with about 59 member groups in africa, asia, europe, latin america and north america, advocating for waste pickers' rights and working conditions.">
+        <li data-name="international alliance of waste pickers" data-desc="a global federation of waste picker organizations, with about 59 member groups in africa, asia, europe, latin america and north america, advocating for waste pickers' rights and working conditions." data-url="wastepickersinternational.org">
           <div class="row"><span class="line"><span class="name">International Alliance of Waste Pickers</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://wastepickersinternational.org/" target="_blank" rel="noopener noreferrer">wastepickersinternational.org</a></div>
           <p class="desc">A global federation of waste picker organizations, with about 59 member groups in Africa, Asia, Europe, Latin America and North America, advocating for waste pickers' rights and working conditions.</p>
         </li>
@@ -93,7 +95,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

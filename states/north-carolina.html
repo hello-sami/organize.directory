@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -86,63 +88,63 @@
     <section id="statewide-organizations" class="group-section" data-section="statewide-organizations" data-title="Statewide Organizations">
       <h2 class="hd"><span>Statewide Organizations</span><span class="k" aria-hidden="true">15</span></h2>
       <ol class="groups">
-        <li data-name="carolina abortion fund" data-desc="runs a toll-free helpline giving financial, practical and emotional support to people seeking abortions in north and south carolina.">
+        <li data-name="carolina abortion fund" data-desc="runs a toll-free helpline giving financial, practical and emotional support to people seeking abortions in north and south carolina." data-url="carolinaabortionfund.org">
           <div class="row"><span class="line"><span class="name">Carolina Abortion Fund</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.carolinaabortionfund.org/" target="_blank" rel="noopener noreferrer">carolinaabortionfund.org</a></div>
           <p class="desc">Runs a toll-free helpline giving financial, practical and emotional support to people seeking abortions in North and South Carolina.</p>
         </li>
-        <li data-name="kiran" data-desc="a community-based organization providing crisis intervention, support services, and mutual aid to south asian and middle eastern survivors of domestic violence across north carolina. through culturally-specific services, advocacy, and community organizing, they work to build safety and empowerment.">
+        <li data-name="kiran" data-desc="a community-based organization providing crisis intervention, support services, and mutual aid to south asian and middle eastern survivors of domestic violence across north carolina. through culturally-specific services, advocacy, and community organizing, they work to build safety and empowerment." data-url="kiraninc.org">
           <div class="row"><span class="line"><span class="name">Kiran</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://kiraninc.org/" target="_blank" rel="noopener noreferrer">kiraninc.org</a></div>
           <p class="desc">A community-based organization providing crisis intervention, support services, and mutual aid to South Asian and Middle Eastern survivors of domestic violence across North Carolina. Through culturally-specific services, advocacy, and community organizing, they work to build safety and empowerment.</p>
         </li>
-        <li data-name="nc harm reduction coalition" data-desc="statewide harm reduction nonprofit running syringe services, overdose prevention, and law enforcement assisted diversion (lead) programs across north carolina.">
+        <li data-name="nc harm reduction coalition" data-desc="statewide harm reduction nonprofit running syringe services, overdose prevention, and law enforcement assisted diversion (lead) programs across north carolina." data-url="nchrc.org">
           <div class="row"><span class="line"><span class="name">NC Harm Reduction Coalition</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.nchrc.org/" target="_blank" rel="noopener noreferrer">nchrc.org</a></div>
           <p class="desc">Statewide harm reduction nonprofit running syringe services, overdose prevention, and Law Enforcement Assisted Diversion (LEAD) programs across North Carolina.</p>
         </li>
-        <li data-name="nc women's prison book project" data-desc="all-volunteer collective in durham that mails books and letters to people in nc women's prisons and the durham county jail, about 15-25 packages a week.">
+        <li data-name="nc women's prison book project" data-desc="all-volunteer collective in durham that mails books and letters to people in nc women's prisons and the durham county jail, about 15-25 packages a week." data-url="ncwpb.org">
           <div class="row"><span class="line"><span class="name">NC Women's Prison Book Project</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://ncwpb.org/" target="_blank" rel="noopener noreferrer">ncwpb.org</a></div>
           <p class="desc">All-volunteer collective in Durham that mails books and letters to people in NC women's prisons and the Durham County Jail, about 15-25 packages a week.</p>
         </li>
-        <li data-name="nc tree" data-desc="a community-run calendar of diy and radical events in north carolina's triangle area (raleigh, durham, chapel hill), where anyone can submit events.">
+        <li data-name="nc tree" data-desc="a community-run calendar of diy and radical events in north carolina's triangle area (raleigh, durham, chapel hill), where anyone can submit events." data-url="nctree.xyz">
           <div class="row"><span class="line"><span class="name">NC Tree</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://nctree.xyz/" target="_blank" rel="noopener noreferrer">nctree.xyz</a></div>
           <p class="desc">A community-run calendar of DIY and radical events in North Carolina's Triangle area (Raleigh, Durham, Chapel Hill), where anyone can submit events.</p>
         </li>
-        <li data-name="operation stop cps" data-desc="durham group led by former cps caseworker amanda wallace that campaigns against the child welfare system, offers education and family support, and pushes durham county to fund family preservation.">
+        <li data-name="operation stop cps" data-desc="durham group led by former cps caseworker amanda wallace that campaigns against the child welfare system, offers education and family support, and pushes durham county to fund family preservation." data-url="operationstopcps.com">
           <div class="row"><span class="line"><span class="name">Operation Stop CPS</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.operationstopcps.com/" target="_blank" rel="noopener noreferrer">operationstopcps.com</a></div>
           <p class="desc">Durham group led by former CPS caseworker Amanda Wallace that campaigns against the child welfare system, offers education and family support, and pushes Durham County to fund family preservation.</p>
         </li>
-        <li data-name="cypress fund" data-desc="funder that gives multi-year general operating grants to grassroots social justice groups led by affected communities in north and south carolina, and organizes donors.">
+        <li data-name="cypress fund" data-desc="funder that gives multi-year general operating grants to grassroots social justice groups led by affected communities in north and south carolina, and organizes donors." data-url="cypressfund.org">
           <div class="row"><span class="line"><span class="name">Cypress Fund</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.cypressfund.org/" target="_blank" rel="noopener noreferrer">cypressfund.org</a></div>
           <p class="desc">Funder that gives multi-year general operating grants to grassroots social justice groups led by affected communities in North and South Carolina, and organizes donors.</p>
         </li>
-        <li data-name="siembra nc" data-desc="a latinx organization providing mutual aid and organizing support to immigrant communities across north carolina. they coordinate direct support through wage theft recovery, workers' rights education, and rapid response networks while building community power through solidarity initiatives and collective action.">
+        <li data-name="siembra nc" data-desc="a latinx organization providing mutual aid and organizing support to immigrant communities across north carolina. they coordinate direct support through wage theft recovery, workers' rights education, and rapid response networks while building community power through solidarity initiatives and collective action." data-url="siembranc.org">
           <div class="row"><span class="line"><span class="name">Siembra NC</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.siembranc.org/" target="_blank" rel="noopener noreferrer">siembranc.org</a></div>
           <p class="desc">A Latinx organization providing mutual aid and organizing support to immigrant communities across North Carolina. They coordinate direct support through wage theft recovery, workers' rights education, and rapid response networks while building community power through solidarity initiatives and collective action.</p>
         </li>
-        <li data-name="triangle copwatch" data-desc="a mutual aid collective organizing community defense and police accountability initiatives across north carolina. they coordinate direct support, resource sharing, and community education while building networks of solidarity to protect communities and advocate for transformative justice solutions.">
+        <li data-name="triangle copwatch" data-desc="a mutual aid collective organizing community defense and police accountability initiatives across north carolina. they coordinate direct support, resource sharing, and community education while building networks of solidarity to protect communities and advocate for transformative justice solutions." data-url="instagram.com/trianglecopwatch">
           <div class="row"><span class="line"><span class="name">Triangle Copwatch</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/trianglecopwatch/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">A mutual aid collective organizing community defense and police accountability initiatives across North Carolina. They coordinate direct support, resource sharing, and community education while building networks of solidarity to protect communities and advocate for transformative justice solutions.</p>
         </li>
-        <li data-name="cooperate wnc" data-desc="western north carolina nonprofit that convenes mutual aid and co-op projects, funds relief groups after hurricane helene, and trains local leaders in cooperative skills.">
+        <li data-name="cooperate wnc" data-desc="western north carolina nonprofit that convenes mutual aid and co-op projects, funds relief groups after hurricane helene, and trains local leaders in cooperative skills." data-url="cooperatewnc.org">
           <div class="row"><span class="line"><span class="name">Cooperate WNC</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://cooperatewnc.org/" target="_blank" rel="noopener noreferrer">cooperatewnc.org</a></div>
           <p class="desc">Western North Carolina nonprofit that convenes mutual aid and co-op projects, funds relief groups after Hurricane Helene, and trains local leaders in cooperative skills.</p>
         </li>
-        <li data-name="roar (rural organizing and resistance)" data-desc="hurricane helene mutual aid hub based out of western north carolina.">
+        <li data-name="roar (rural organizing and resistance)" data-desc="hurricane helene mutual aid hub based out of western north carolina." data-url="instagram.com/_roar_wnc">
           <div class="row"><span class="line"><span class="name">ROAR (Rural Organizing and Resistance)</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/_roar_wnc/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Hurricane Helene mutual aid hub based out of Western North Carolina.</p>
         </li>
-        <li data-name="holler harm reduction" data-desc="a free and confidential service that provides delivery of harm reduction supplies and overdose prevention materials to folks using drugs in madison county, north carolina.">
+        <li data-name="holler harm reduction" data-desc="a free and confidential service that provides delivery of harm reduction supplies and overdose prevention materials to folks using drugs in madison county, north carolina." data-url="hollerharmreduction.org">
           <div class="row"><span class="line"><span class="name">Holler Harm Reduction</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.hollerharmreduction.org/" target="_blank" rel="noopener noreferrer">hollerharmreduction.org</a></div>
           <p class="desc">A free and confidential service that provides delivery of Harm Reduction supplies and overdose prevention materials to folks using drugs in Madison County, North Carolina.</p>
         </li>
-        <li data-name="down home nc" data-desc="rural membership organization with chapters in north carolina small towns that organizes low-income and working-class people around local campaigns, voter registration, and issues like labor, food, water and land.">
+        <li data-name="down home nc" data-desc="rural membership organization with chapters in north carolina small towns that organizes low-income and working-class people around local campaigns, voter registration, and issues like labor, food, water and land." data-url="downhomenc.org">
           <div class="row"><span class="line"><span class="name">Down Home NC</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://downhomenc.org/" target="_blank" rel="noopener noreferrer">downhomenc.org</a></div>
           <p class="desc">Rural membership organization with chapters in North Carolina small towns that organizes low-income and working-class people around local campaigns, voter registration, and issues like labor, food, water and land.</p>
         </li>
-        <li data-name="carolina migrant network" data-desc="cmn offers free represent for people in nc/sc detention and removal proceedings.">
+        <li data-name="carolina migrant network" data-desc="cmn offers free represent for people in nc/sc detention and removal proceedings." data-url="carolinamigrantnetwork.org">
           <div class="row"><span class="line"><span class="name">Carolina Migrant Network</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://carolinamigrantnetwork.org/" target="_blank" rel="noopener noreferrer">carolinamigrantnetwork.org</a></div>
           <p class="desc">CMN offers free represent for people in NC/SC detention and removal proceedings.</p>
         </li>
-        <li data-name="wayward" data-desc="arts and politics collective that screens films, publishes zines and books, hosts tabletop gaming events, and offers short residencies focused on land care.">
+        <li data-name="wayward" data-desc="arts and politics collective that screens films, publishes zines and books, hosts tabletop gaming events, and offers short residencies focused on land care." data-url="instagram.com/awaywardspace">
           <div class="row"><span class="line"><span class="name">wayward</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/awaywardspace/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Arts and politics collective that screens films, publishes zines and books, hosts tabletop gaming events, and offers short residencies focused on land care.</p>
         </li>
@@ -160,7 +162,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

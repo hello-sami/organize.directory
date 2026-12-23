@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -68,11 +70,11 @@
     <section id="section-0" class="group-section" data-section="section-0" data-title="Regional Organizations">
       <h2 class="hd"><span>Regional Organizations</span><span class="k" aria-hidden="true">2</span></h2>
       <ol class="groups">
-        <li data-name="food bank of alaska" data-desc="statewide food bank headquartered in anchorage. runs food pantries, mobile services and programs for children and seniors, and delivers food to rural alaska communities.">
+        <li data-name="food bank of alaska" data-desc="statewide food bank headquartered in anchorage. runs food pantries, mobile services and programs for children and seniors, and delivers food to rural alaska communities." data-url="foodbankofalaska.org">
           <div class="row"><span class="line"><span class="name">Food Bank of Alaska</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.foodbankofalaska.org/" target="_blank" rel="noopener noreferrer">foodbankofalaska.org</a></div>
           <p class="desc">Statewide food bank headquartered in Anchorage. Runs food pantries, mobile services and programs for children and seniors, and delivers food to rural Alaska communities.</p>
         </li>
-        <li data-name="mutual aid network of anchorage (mana)" data-desc="anchorage mutual aid network that matches neighbors who need help with local volunteers for grocery delivery, wellness checks, yard work, and navigating social services.">
+        <li data-name="mutual aid network of anchorage (mana)" data-desc="anchorage mutual aid network that matches neighbors who need help with local volunteers for grocery delivery, wellness checks, yard work, and navigating social services." data-url="wearemana.org">
           <div class="row"><span class="line"><span class="name">Mutual Aid Network of Anchorage (MANA)</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.wearemana.org/" target="_blank" rel="noopener noreferrer">wearemana.org</a></div>
           <p class="desc">Anchorage mutual aid network that matches neighbors who need help with local volunteers for grocery delivery, wellness checks, yard work, and navigating social services.</p>
         </li>
@@ -90,7 +92,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

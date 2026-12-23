@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,23 +69,23 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="community fridge catskill" data-desc="free food, community fridge - open to all 24/7">
+        <li data-name="community fridge catskill" data-desc="free food, community fridge - open to all 24/7" data-url="instagram.com/communityfridgecatskill">
           <div class="row"><span class="line"><span class="name">Community Fridge Catskill</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/communityfridgecatskill/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Free Food, Community Fridge - Open to all 24/7</p>
         </li>
-        <li data-name="athens community farm" data-desc="we are a community supported micro farm in the heart of the village of athens, new york that grows and distributes fruits, vegetables, and herbs.">
+        <li data-name="athens community farm" data-desc="we are a community supported micro farm in the heart of the village of athens, new york that grows and distributes fruits, vegetables, and herbs." data-url="athenscommunityfarm.org">
           <div class="row"><span class="line"><span class="name">Athens Community Farm</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://athenscommunityfarm.org/" target="_blank" rel="noopener noreferrer">athenscommunityfarm.org</a></div>
           <p class="desc">We are a community supported micro farm in the heart of the Village of Athens, New York that grows and distributes fruits, vegetables, and herbs.</p>
         </li>
-        <li data-name="sweet freedom farm" data-desc="black-led farm that grows culturally relevant, nutrient dense foods for communities impacted by food apartheid and the prison industrial complex.">
+        <li data-name="sweet freedom farm" data-desc="black-led farm that grows culturally relevant, nutrient dense foods for communities impacted by food apartheid and the prison industrial complex." data-url="sweetfreedomfarm.org">
           <div class="row"><span class="line"><span class="name">Sweet Freedom Farm</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.sweetfreedomfarm.org/" target="_blank" rel="noopener noreferrer">sweetfreedomfarm.org</a></div>
           <p class="desc">Black-led farm that grows culturally relevant, nutrient dense foods for communities impacted by food apartheid and the prison industrial complex.</p>
         </li>
-        <li data-name="philmont freestore" data-desc="free community pantry, corner main st/church st">
+        <li data-name="philmont freestore" data-desc="free community pantry, corner main st/church st" data-url="philmontfreestore.wordpress.com">
           <div class="row"><span class="line"><span class="name">Philmont Freestore</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://philmontfreestore.wordpress.com/" target="_blank" rel="noopener noreferrer">philmontfreestore.wordpress.com</a></div>
           <p class="desc">Free Community Pantry, corner Main St/Church St</p>
         </li>
-        <li data-name="hudson catskill housing" data-desc="a black-led initiative providing community resources focused on housing &amp; racial justice in hudson, catskill, albany &amp; beyond.">
+        <li data-name="hudson catskill housing" data-desc="a black-led initiative providing community resources focused on housing &amp; racial justice in hudson, catskill, albany &amp; beyond." data-url="hudsoncatskillhousing.org">
           <div class="row"><span class="line"><span class="name">Hudson Catskill Housing</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.hudsoncatskillhousing.org/" target="_blank" rel="noopener noreferrer">hudsoncatskillhousing.org</a></div>
           <p class="desc">A Black-led initiative providing community resources focused on housing &amp; racial justice in Hudson, Catskill, Albany &amp; beyond.</p>
         </li>
@@ -101,7 +103,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

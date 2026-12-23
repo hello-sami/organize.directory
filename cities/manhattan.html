@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -77,19 +79,19 @@
     <section id="east-village" class="group-section" data-section="east-village" data-title="East Village">
       <h2 class="hd"><span>East Village</span><span class="k" aria-hidden="true">4</span></h2>
       <ol class="groups">
-        <li data-name="evlovesnyc" data-desc="501c3 non-profit founded by friends striving to end food insecurity in nyc!">
+        <li data-name="evlovesnyc" data-desc="501c3 non-profit founded by friends striving to end food insecurity in nyc!" data-url="evloves.nyc">
           <div class="row"><span class="line"><span class="name">EVLovesNYC</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.evloves.nyc/" target="_blank" rel="noopener noreferrer">evloves.nyc</a></div>
           <p class="desc">501c3 non-profit founded by friends striving to end food insecurity in NYC!</p>
         </li>
-        <li data-name="ev neighbors who care" data-desc="mutual aid in the east village">
+        <li data-name="ev neighbors who care" data-desc="mutual aid in the east village" data-url="instagram.com/ev_neighbors_who_care">
           <div class="row"><span class="line"><span class="name">EV Neighbors Who Care</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/ev_neighbors_who_care/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Mutual aid in the East Village</p>
         </li>
-        <li data-name="sixth street center" data-desc="sixth street community center is a community-based not-for-profit organization founded in 1978 and committed to advancing social, environmental, housing, economic and racial justice in the east village and lower east side community.">
+        <li data-name="sixth street center" data-desc="sixth street community center is a community-based not-for-profit organization founded in 1978 and committed to advancing social, environmental, housing, economic and racial justice in the east village and lower east side community." data-url="sixthstreetcenter.org">
           <div class="row"><span class="line"><span class="name">Sixth Street Center</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.sixthstreetcenter.org/" target="_blank" rel="noopener noreferrer">sixthstreetcenter.org</a></div>
           <p class="desc">Sixth Street Community Center is a community-based not-for-profit organization founded in 1978 and committed to advancing social, environmental, housing, economic and racial justice in the East Village and Lower East Side community.</p>
         </li>
-        <li data-name="cafewal" data-desc="volunteer-run cafe in an east village church basement serving free meals to anyone, with job training, english classes, and legal help for west african migrants.">
+        <li data-name="cafewal" data-desc="volunteer-run cafe in an east village church basement serving free meals to anyone, with job training, english classes, and legal help for west african migrants." data-url="instagram.com/cafewal.nyc">
           <div class="row"><span class="line"><span class="name">Cafewal</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/cafewal.nyc/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Volunteer-run cafe in an East Village church basement serving free meals to anyone, with job training, English classes, and legal help for West African migrants.</p>
         </li>
@@ -99,11 +101,11 @@
     <section id="greenwich-village" class="group-section" data-section="greenwich-village" data-title="Greenwich Village">
       <h2 class="hd"><span>Greenwich Village</span><span class="k" aria-hidden="true">2</span></h2>
       <ol class="groups">
-        <li data-name="community care collective (ccc)" data-desc="washington sq park, mutual aid, environmentalism, &amp; liberation food distro: tuesdays, 12:30-3:30">
+        <li data-name="community care collective (ccc)" data-desc="washington sq park, mutual aid, environmentalism, &amp; liberation food distro: tuesdays, 12:30-3:30" data-url="instagram.com/cccollective.nyc">
           <div class="row"><span class="line"><span class="name">Community Care Collective (ccc)</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/cccollective.nyc/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Washington Sq Park, mutual aid, environmentalism, &amp; liberation food distro: Tuesdays, 12:30-3:30</p>
         </li>
-        <li data-name="wsp mutual aid" data-desc="mutual aid in washington square park every friday from 5 - 8 pm.">
+        <li data-name="wsp mutual aid" data-desc="mutual aid in washington square park every friday from 5 - 8 pm." data-url="instagram.com/wspmutualaid">
           <div class="row"><span class="line"><span class="name">WSP Mutual Aid</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/wspmutualaid/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Mutual Aid in Washington Square Park every Friday from 5 - 8 PM.</p>
         </li>
@@ -113,11 +115,11 @@
     <section id="hells-kitchen" class="group-section" data-section="hells-kitchen" data-title="Hell's Kitchen">
       <h2 class="hd"><span>Hell's Kitchen</span><span class="k" aria-hidden="true">2</span></h2>
       <ol class="groups">
-        <li data-name="hell's kitchen community cupboard" data-desc="free food pantry in hell's kitchen 24/7. mutual aid. take what you need, leave what you can">
+        <li data-name="hell's kitchen community cupboard" data-desc="free food pantry in hell's kitchen 24/7. mutual aid. take what you need, leave what you can" data-url="instagram.com/hkfridge">
           <div class="row"><span class="line"><span class="name">Hell's Kitchen Community Cupboard</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/hkfridge/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Free food pantry in Hell's Kitchen 24/7. Mutual aid. Take what you need, leave what you can</p>
         </li>
-        <li data-name="hells kitchen free store" data-desc="lower waste stream. waste diversion. neighbors helping neighbors. give what you can. take what you need.">
+        <li data-name="hells kitchen free store" data-desc="lower waste stream. waste diversion. neighbors helping neighbors. give what you can. take what you need." data-url="instagram.com/hkfreestore">
           <div class="row"><span class="line"><span class="name">Hells Kitchen Free Store</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/hkfreestore/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Lower waste stream. Waste diversion. neighbors helping neighbors. Give what you can. Take what you need.</p>
         </li>
@@ -127,47 +129,47 @@
     <section id="lower-east-side" class="group-section" data-section="lower-east-side" data-title="Lower East Side and Chinatown">
       <h2 class="hd"><span>Lower East Side and Chinatown</span><span class="k" aria-hidden="true">11</span></h2>
       <ol class="groups">
-        <li data-name="anarchy 99" data-desc="on sundays between 12-5pm the corner of e. 9th st and 1st ave is a hub of radical art, mutual aid, community power and anarchist resistance.">
+        <li data-name="anarchy 99" data-desc="on sundays between 12-5pm the corner of e. 9th st and 1st ave is a hub of radical art, mutual aid, community power and anarchist resistance." data-url="instagram.com/anarchy_9_9">
           <div class="row"><span class="line"><span class="name">Anarchy 99</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/anarchy_9_9/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">On Sundays between 12-5pm the corner of E. 9th St and 1st Ave is a hub of radical art, mutual aid, community power and anarchist resistance.</p>
         </li>
-        <li data-name="art against displacement" data-desc="aad supports fights against displacement. based in nyc's lower east side &amp; chinatown on unceded lenape land. we meet the 2nd tuesday of every month.">
+        <li data-name="art against displacement" data-desc="aad supports fights against displacement. based in nyc's lower east side &amp; chinatown on unceded lenape land. we meet the 2nd tuesday of every month." data-url="aad.nyc">
           <div class="row"><span class="line"><span class="name">Art Against Displacement</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://aad.nyc/" target="_blank" rel="noopener noreferrer">aad.nyc</a></div>
           <p class="desc">AAD supports fights against displacement. Based in NYC's Lower East Side &amp; Chinatown on unceded Lenape land. We meet the 2nd Tuesday of every month.</p>
         </li>
-        <li data-name="bluestockings" data-desc="former queer and feminist cooperative bookstore, cafe and activist space on the lower east side; the store closed in 2025 and volunteers say they are keeping it going online.">
+        <li data-name="bluestockings" data-desc="former queer and feminist cooperative bookstore, cafe and activist space on the lower east side; the store closed in 2025 and volunteers say they are keeping it going online." data-url="instagram.com/bluestockingsnyc">
           <div class="row"><span class="line"><span class="name">Bluestockings</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/bluestockingsnyc" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Former queer and feminist cooperative bookstore, cafe and activist space on the Lower East Side; the store closed in 2025 and volunteers say they are keeping it going online.</p>
         </li>
-        <li data-name="caaav: organizing asian communities" data-desc="caaav organizes working class asian immigrants in chinatown and astoria to make an intervention in the gentrification of our neighborhoods and new york city.">
+        <li data-name="caaav: organizing asian communities" data-desc="caaav organizes working class asian immigrants in chinatown and astoria to make an intervention in the gentrification of our neighborhoods and new york city." data-url="caaav.org">
           <div class="row"><span class="line"><span class="name">CAAAV: Organizing Asian Communities</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://caaav.org/" target="_blank" rel="noopener noreferrer">caaav.org</a></div>
           <p class="desc">CAAAV organizes working class Asian immigrants in Chinatown and Astoria to make an intervention in the gentrification of our neighborhoods and New York City.</p>
         </li>
-        <li data-name="chinatown art brigade" data-desc="the chinatown art brigade (cab) is a cultural collective of artists, media makers and activists creating art and media to advance social justice.">
+        <li data-name="chinatown art brigade" data-desc="the chinatown art brigade (cab) is a cultural collective of artists, media makers and activists creating art and media to advance social justice." data-url="chinatownartbrigade.org">
           <div class="row"><span class="line"><span class="name">Chinatown Art Brigade</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.chinatownartbrigade.org/" target="_blank" rel="noopener noreferrer">chinatownartbrigade.org</a></div>
           <p class="desc">The Chinatown Art Brigade (CAB) is a cultural collective of artists, media makers and activists creating art and media to advance social justice.</p>
         </li>
-        <li data-name="chinatown community fridge" data-desc="by our community, for our community">
+        <li data-name="chinatown community fridge" data-desc="by our community, for our community" data-url="instagram.com/chinatown.communityfridge">
           <div class="row"><span class="line"><span class="name">Chinatown Community Fridge</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/chinatown.communityfridge/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">By our community, for our community</p>
         </li>
-        <li data-name="feed the streets nyc" data-desc="a hand up, not a hand out, 501c3 nonprofit lower east side, nyc">
+        <li data-name="feed the streets nyc" data-desc="a hand up, not a hand out, 501c3 nonprofit lower east side, nyc" data-url="instagram.com/feedthestreets_nyc">
           <div class="row"><span class="line"><span class="name">Feed the Streets NYC</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/feedthestreets_nyc/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">A hand up, not a hand out, 501c3 nonprofit Lower East Side, NYC</p>
         </li>
-        <li data-name="food not bombs lower east side" data-desc="serving free vegan meals every sunday at 4:30pm inside the sw corner of tompkins square park (e 7th st &amp; ave a) dm us if you'd like to get involved!">
+        <li data-name="food not bombs lower east side" data-desc="serving free vegan meals every sunday at 4:30pm inside the sw corner of tompkins square park (e 7th st &amp; ave a) dm us if you'd like to get involved!" data-url="instagram.com/lesfoodnotbombs">
           <div class="row"><span class="line"><span class="name">Food Not Bombs Lower East Side</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/lesfoodnotbombs" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Serving free vegan meals every Sunday at 4:30pm inside the SW corner of Tompkins Square Park (E 7th st &amp; Ave A) DM us if you'd like to get involved!</p>
         </li>
-        <li data-name="tompkins distro" data-desc="saturday weekly community mutual aid distribution for migrant asylum seekers, unhoused neighbors &amp; all in need at tompkins square park. come help!">
+        <li data-name="tompkins distro" data-desc="saturday weekly community mutual aid distribution for migrant asylum seekers, unhoused neighbors &amp; all in need at tompkins square park. come help!" data-url="instagram.com/tompkins.distro">
           <div class="row"><span class="line"><span class="name">Tompkins Distro</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/tompkins.distro/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Saturday weekly community mutual aid distribution for migrant asylum seekers, unhoused neighbors &amp; all in need at Tompkins Square Park. Come help!</p>
         </li>
-        <li data-name="youth against displacement" data-desc="young and young at heart fighting displacement in the les and chinatown, picket with us every thu-sun 11am-1pm outside moca">
+        <li data-name="youth against displacement" data-desc="young and young at heart fighting displacement in the les and chinatown, picket with us every thu-sun 11am-1pm outside moca" data-url="instagram.com/youth_against_displacement">
           <div class="row"><span class="line"><span class="name">Youth Against Displacement</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/youth_against_displacement/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Young and young at heart fighting displacement in the LES and Chinatown, picket with us every Thu-Sun 11am-1pm outside MOCA</p>
         </li>
-        <li data-name="art against displacement" data-desc="aad supports fights against displacement. based in nyc’s lower east side &amp; chinatown on unceded lenape land. we meet the 2nd tuesday of every month.">
+        <li data-name="art against displacement" data-desc="aad supports fights against displacement. based in nyc’s lower east side &amp; chinatown on unceded lenape land. we meet the 2nd tuesday of every month." data-url="instagram.com/aad.nyc">
           <div class="row"><span class="line"><span class="name">Art Against Displacement</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/aad.nyc/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">AAD supports fights against displacement. Based in NYC’s Lower East Side &amp; Chinatown on unceded Lenape land. We meet the 2nd Tuesday of every month.</p>
         </li>
@@ -177,7 +179,7 @@
     <section id="lower-manhattan" class="group-section" data-section="lower-manhattan" data-title="Lower Manhattan">
       <h2 class="hd"><span>Lower Manhattan</span><span class="k" aria-hidden="true">1</span></h2>
       <ol class="groups">
-        <li data-name="friend of a friend nyc" data-desc="building networks of support with our unhoused friends &amp; neighbors in lower manhattan.">
+        <li data-name="friend of a friend nyc" data-desc="building networks of support with our unhoused friends &amp; neighbors in lower manhattan." data-url="instagram.com/friendofafriend_nyc">
           <div class="row"><span class="line"><span class="name">Friend of a Friend NYC</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/friendofafriend_nyc/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Building networks of support with our unhoused friends &amp; neighbors in Lower Manhattan.</p>
         </li>
@@ -187,7 +189,7 @@
     <section id="midtown" class="group-section" data-section="midtown" data-title="Midtown">
       <h2 class="hd"><span>Midtown</span><span class="k" aria-hidden="true">1</span></h2>
       <ol class="groups">
-        <li data-name="midtown south community council" data-desc="midtown south community council strives to dismantle the causes of homelessness by building an equitable, just, and sustainable social infrastructure.">
+        <li data-name="midtown south community council" data-desc="midtown south community council strives to dismantle the causes of homelessness by building an equitable, just, and sustainable social infrastructure." data-url="midtownsouthcc.org">
           <div class="row"><span class="line"><span class="name">Midtown South Community Council</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://midtownsouthcc.org/" target="_blank" rel="noopener noreferrer">midtownsouthcc.org</a></div>
           <p class="desc">Midtown South Community Council strives to dismantle the causes of homelessness by building an equitable, just, and sustainable social infrastructure.</p>
         </li>
@@ -197,11 +199,11 @@
     <section id="upper-east-side" class="group-section" data-section="upper-east-side" data-title="Upper East Side">
       <h2 class="hd"><span>Upper East Side</span><span class="k" aria-hidden="true">2</span></h2>
       <ol class="groups">
-        <li data-name="ues mutual aid" data-desc="neighborhood mutual aid network on manhattan's upper east side that runs bread rescue, street clean-ups, snow shoveling, clothing giveaways and a yearly holiday toy drive.">
+        <li data-name="ues mutual aid" data-desc="neighborhood mutual aid network on manhattan's upper east side that runs bread rescue, street clean-ups, snow shoveling, clothing giveaways and a yearly holiday toy drive." data-url="ues-mutual-aid.jimdosite.com">
           <div class="row"><span class="line"><span class="name">UES Mutual Aid</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://ues-mutual-aid.jimdosite.com/" target="_blank" rel="noopener noreferrer">ues-mutual-aid.jimdosite.com</a></div>
           <p class="desc">Neighborhood mutual aid network on Manhattan's Upper East Side that runs bread rescue, street clean-ups, snow shoveling, clothing giveaways and a yearly holiday toy drive.</p>
         </li>
-        <li data-name="ues collective action network" data-desc="neighbor-led mutual aid group on the upper east side. collects kits and donations for unhoused neighbors and hosts monthly social gatherings.">
+        <li data-name="ues collective action network" data-desc="neighbor-led mutual aid group on the upper east side. collects kits and donations for unhoused neighbors and hosts monthly social gatherings." data-url="instagram.com/ues.can">
           <div class="row"><span class="line"><span class="name">UES Collective Action Network</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/ues.can/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Neighbor-led mutual aid group on the Upper East Side. Collects kits and donations for unhoused neighbors and hosts monthly social gatherings.</p>
         </li>
@@ -211,51 +213,51 @@
     <section id="uptown" class="group-section" data-section="uptown" data-title="Uptown">
       <h2 class="hd"><span>Uptown</span><span class="k" aria-hidden="true">12</span></h2>
       <ol class="groups">
-        <li data-name="defend harlem" data-desc="defend harlem produces content, organizes public events, and connects with other organizations to raise community awareness about predatory development and create solutions to fight displacement.">
+        <li data-name="defend harlem" data-desc="defend harlem produces content, organizes public events, and connects with other organizations to raise community awareness about predatory development and create solutions to fight displacement." data-url="defendharlem.org">
           <div class="row"><span class="line"><span class="name">Defend Harlem</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://defendharlem.org/" target="_blank" rel="noopener noreferrer">defendharlem.org</a></div>
           <p class="desc">Defend Harlem produces content, organizes public events, and connects with other organizations to raise community awareness about predatory development and create solutions to fight displacement.</p>
         </li>
-        <li data-name="fort fridge" data-desc="community fridge in washington heights. take what you need, give what you can. 181st st &amp; fort washington ave. open 24/7">
+        <li data-name="fort fridge" data-desc="community fridge in washington heights. take what you need, give what you can. 181st st &amp; fort washington ave. open 24/7" data-url="instagram.com/fortfridge">
           <div class="row"><span class="line"><span class="name">Fort Fridge</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/fortfridge/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Community Fridge in Washington Heights. Take what you need, give what you can. 181st St &amp; Fort Washington Ave. Open 24/7</p>
         </li>
-        <li data-name="harlem 4 palestine" data-desc="fighting for liberation from harlem to palestine! dm us to get involved!">
+        <li data-name="harlem 4 palestine" data-desc="fighting for liberation from harlem to palestine! dm us to get involved!" data-url="instagram.com/harlem4palestine">
           <div class="row"><span class="line"><span class="name">Harlem 4 Palestine</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/harlem4palestine" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Fighting for liberation from Harlem to Palestine! DM us to get involved!</p>
         </li>
-        <li data-name="the harlem community fridge" data-desc="community fridge at 250 bradhurst ave">
+        <li data-name="the harlem community fridge" data-desc="community fridge at 250 bradhurst ave" data-url="instagram.com/the155streetfridge">
           <div class="row"><span class="line"><span class="name">The Harlem Community Fridge</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/the155streetfridge" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Community fridge at 250 Bradhurst Ave</p>
         </li>
-        <li data-name="indivisible harlem" data-desc="fighting for progressive values in harlem">
+        <li data-name="indivisible harlem" data-desc="fighting for progressive values in harlem" data-url="indivisibleharlem.com">
           <div class="row"><span class="line"><span class="name">Indivisible Harlem</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://indivisibleharlem.com/" target="_blank" rel="noopener noreferrer">indivisibleharlem.com</a></div>
           <p class="desc">fighting for progressive values in harlem</p>
         </li>
-        <li data-name="the people's peoples fridge" data-desc="mutual aid group + fridge, 2113 amsterdam ave outside @wordupbooks">
+        <li data-name="the people's peoples fridge" data-desc="mutual aid group + fridge, 2113 amsterdam ave outside @wordupbooks" data-url="instagram.com/thepeoplespeoplesfridge">
           <div class="row"><span class="line"><span class="name">The People's Peoples Fridge</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/thepeoplespeoplesfridge" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">mutual aid group + fridge, 2113 Amsterdam Ave outside @wordupbooks</p>
         </li>
-        <li data-name="upper manhattan tenant union" data-desc="tenant-led group organizing in our bldgs &amp; on our blocks to counter the violence of our landlords &amp; fight for safe, stable, &amp; dignified housing 4 all">
+        <li data-name="upper manhattan tenant union" data-desc="tenant-led group organizing in our bldgs &amp; on our blocks to counter the violence of our landlords &amp; fight for safe, stable, &amp; dignified housing 4 all" data-url="instagram.com/uptowntenants">
           <div class="row"><span class="line"><span class="name">Upper Manhattan Tenant Union</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/uptowntenants/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Tenant-led group organizing in our bldgs &amp; on our blocks to counter the violence of our landlords &amp; fight for safe, stable, &amp; dignified housing 4 all</p>
         </li>
-        <li data-name="uptown 4 palestine" data-desc="group of uptown manhattan residents organizing for palestinian liberation">
+        <li data-name="uptown 4 palestine" data-desc="group of uptown manhattan residents organizing for palestinian liberation" data-url="instagram.com/uptown4palestine">
           <div class="row"><span class="line"><span class="name">Uptown 4 Palestine</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/uptown4palestine/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Group of uptown Manhattan residents organizing for Palestinian liberation</p>
         </li>
-        <li data-name="the uptown fridge" data-desc="physical fridge location currently out of service. weekly distributions mid-late wed afternoons on sherman between thayer and arden">
+        <li data-name="the uptown fridge" data-desc="physical fridge location currently out of service. weekly distributions mid-late wed afternoons on sherman between thayer and arden" data-url="instagram.com/theuptownfridge">
           <div class="row"><span class="line"><span class="name">The Uptown Fridge</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/theuptownfridge/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Physical fridge location currently out of service. Weekly distributions mid-late Wed afternoons on Sherman between Thayer and Arden</p>
         </li>
-        <li data-name="uptown wagon" data-desc="a collective of neighbors who meet in uptown manhattan to distribute meals &amp; supplies to neighbors experiencing homelessness.">
+        <li data-name="uptown wagon" data-desc="a collective of neighbors who meet in uptown manhattan to distribute meals &amp; supplies to neighbors experiencing homelessness." data-url="instagram.com/uptownwagon">
           <div class="row"><span class="line"><span class="name">Uptown Wagon</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/uptownwagon/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">A collective of neighbors who meet in uptown Manhattan to distribute meals &amp; supplies to neighbors experiencing homelessness.</p>
         </li>
-        <li data-name="we the people" data-desc="building &amp; organizing through mutual aid efforts. weekly distro on lexington ave between 124th and 125th st">
+        <li data-name="we the people" data-desc="building &amp; organizing through mutual aid efforts. weekly distro on lexington ave between 124th and 125th st" data-url="wethepeople.nyc">
           <div class="row"><span class="line"><span class="name">We the People</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.wethepeople.nyc/" target="_blank" rel="noopener noreferrer">wethepeople.nyc</a></div>
           <p class="desc">Building &amp; organizing through mutual aid efforts. Weekly distro on Lexington Ave between 124th and 125th St</p>
         </li>
-        <li data-name="west harlem ayuda mutua" data-desc="">
+        <li data-name="west harlem ayuda mutua" data-desc="" data-url="instagram.com/westharlemayudamutua">
           <div class="row"><span class="line"><span class="name">West Harlem Ayuda Mutua</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/westharlemayudamutua/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
         </li>
       </ol>
@@ -272,7 +274,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

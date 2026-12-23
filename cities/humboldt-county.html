@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -78,15 +80,15 @@
     <section id="section-0" class="group-section" data-section="section-0" data-title="Local Organizations">
       <h2 class="hd"><span>Local Organizations</span><span class="k" aria-hidden="true">3</span></h2>
       <ol class="groups">
-        <li data-name="centro del pueblo" data-desc="united for the empowerment of the indigenous migrant peoples and latinx communities.">
+        <li data-name="centro del pueblo" data-desc="united for the empowerment of the indigenous migrant peoples and latinx communities." data-url="cdpueblo.com">
           <div class="row"><span class="line"><span class="name">Centro del Pueblo</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://cdpueblo.com/" target="_blank" rel="noopener noreferrer">cdpueblo.com</a></div>
           <p class="desc">United for the empowerment of the Indigenous Migrant Peoples and Latinx communities.</p>
         </li>
-        <li data-name="humboldt for palestine" data-desc="abolitionist, anti-imperialist organizing collective dedicated to the total liberation of palestine, from the river to the sea.">
+        <li data-name="humboldt for palestine" data-desc="abolitionist, anti-imperialist organizing collective dedicated to the total liberation of palestine, from the river to the sea." data-url="instagram.com/humboldtforpalestine">
           <div class="row"><span class="line"><span class="name">Humboldt for Palestine</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/humboldtforpalestine/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Abolitionist, anti-imperialist organizing collective dedicated to the total liberation of Palestine, from the river to the sea.</p>
         </li>
-        <li data-name="humboldt area center for harm reduction" data-desc="in addition to our harm reduction supply kits, our services include syringe access, naloxone training and distribution, linkage to low barrier medication assisted treatment, case management, and basic needs support.">
+        <li data-name="humboldt area center for harm reduction" data-desc="in addition to our harm reduction supply kits, our services include syringe access, naloxone training and distribution, linkage to low barrier medication assisted treatment, case management, and basic needs support." data-url="hachr707.org">
           <div class="row"><span class="line"><span class="name">Humboldt Area Center for Harm Reduction</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://hachr707.org/" target="_blank" rel="noopener noreferrer">hachr707.org</a></div>
           <p class="desc">In addition to our harm reduction supply kits, our services include syringe access, naloxone training and distribution, linkage to low barrier Medication Assisted Treatment, case management, and basic needs support.</p>
         </li>
@@ -104,7 +106,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

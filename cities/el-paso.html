@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,15 +69,15 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="la mujer obrera" data-desc="a women-led organization that develops and celebrates mexican heritage through economic development, community building, and mutual aid initiatives. they operate several social enterprises including café mayapán, lummetik trading co., and rayito de sol daycare, while maintaining programs focused on cultural preservation, food sovereignty, and community organizing through their tierra es vida community farm and various cultural programs.">
+        <li data-name="la mujer obrera" data-desc="a women-led organization that develops and celebrates mexican heritage through economic development, community building, and mutual aid initiatives. they operate several social enterprises including café mayapán, lummetik trading co., and rayito de sol daycare, while maintaining programs focused on cultural preservation, food sovereignty, and community organizing through their tierra es vida community farm and various cultural programs." data-url="mujerobrera.org">
           <div class="row"><span class="line"><span class="name">La Mujer Obrera</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.mujerobrera.org/" target="_blank" rel="noopener noreferrer">mujerobrera.org</a></div>
           <p class="desc">A women-led organization that develops and celebrates Mexican heritage through economic development, community building, and mutual aid initiatives. They operate several social enterprises including Café Mayapán, Lummetik Trading Co., and Rayito de Sol Daycare, while maintaining programs focused on cultural preservation, food sovereignty, and community organizing through their Tierra es Vida Community Farm and various cultural programs.</p>
         </li>
-        <li data-name="borderland rainbow center" data-desc="a community space in which lesbian, gay, bisexual, transgender, queer/questioning, intersex (lgbtqi) people and their allies can heal, grow, and empower themselves and others.">
+        <li data-name="borderland rainbow center" data-desc="a community space in which lesbian, gay, bisexual, transgender, queer/questioning, intersex (lgbtqi) people and their allies can heal, grow, and empower themselves and others." data-url="borderlandrainbow.org">
           <div class="row"><span class="line"><span class="name">Borderland Rainbow Center</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.borderlandrainbow.org/" target="_blank" rel="noopener noreferrer">borderlandrainbow.org</a></div>
           <p class="desc">A community space in which lesbian, gay, bisexual, transgender, queer/questioning, intersex (LGBTQI) people and their allies can heal, grow, and empower themselves and others.</p>
         </li>
-        <li data-name="border network for human rights" data-desc="fighting for justice, dignity &amp; social change at our southern border">
+        <li data-name="border network for human rights" data-desc="fighting for justice, dignity &amp; social change at our southern border" data-url="bnhr.org">
           <div class="row"><span class="line"><span class="name">Border Network for Human Rights</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://bnhr.org/" target="_blank" rel="noopener noreferrer">bnhr.org</a></div>
           <p class="desc">Fighting for justice, dignity &amp; social change at our southern border</p>
         </li>
@@ -93,7 +95,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,31 +69,31 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="under the umbrella" data-desc="a queer-owned and operated bookstore providing a safe community space and mutual aid resources for the lgbtq+ community in salt lake city. they offer a carefully curated selection of books centering queer voices and experiences, while fostering community connections and support through events, book clubs, and accessible pricing options.">
+        <li data-name="under the umbrella" data-desc="a queer-owned and operated bookstore providing a safe community space and mutual aid resources for the lgbtq+ community in salt lake city. they offer a carefully curated selection of books centering queer voices and experiences, while fostering community connections and support through events, book clubs, and accessible pricing options." data-url="undertheumbrellabookstore.com">
           <div class="row"><span class="line"><span class="name">Under the Umbrella</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.undertheumbrellabookstore.com/" target="_blank" rel="noopener noreferrer">undertheumbrellabookstore.com</a></div>
           <p class="desc">A queer-owned and operated bookstore providing a safe community space and mutual aid resources for the LGBTQ+ community in Salt Lake City. They offer a carefully curated selection of books centering queer voices and experiences, while fostering community connections and support through events, book clubs, and accessible pricing options.</p>
         </li>
-        <li data-name="salt lake community mutual aid" data-desc="we are a mutual aid collective practicing harm reduction and working to build resilient community structures in the salt lake valley. runs community fridges.">
+        <li data-name="salt lake community mutual aid" data-desc="we are a mutual aid collective practicing harm reduction and working to build resilient community structures in the salt lake valley. runs community fridges." data-url="slcmutualaid.com">
           <div class="row"><span class="line"><span class="name">Salt Lake Community Mutual Aid</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://slcmutualaid.com/" target="_blank" rel="noopener noreferrer">slcmutualaid.com</a></div>
           <p class="desc">We are a mutual aid collective practicing harm reduction and working to build resilient community structures in the Salt Lake Valley. Runs community fridges.</p>
         </li>
-        <li data-name="food not bombs salt lake city" data-desc="tues, thurs and sat. 11am at richmond park 444e 600s slc, ut since 2004. come get free food!">
+        <li data-name="food not bombs salt lake city" data-desc="tues, thurs and sat. 11am at richmond park 444e 600s slc, ut since 2004. come get free food!" data-url="instagram.com/foodnotbombssaltlakecity">
           <div class="row"><span class="line"><span class="name">Food Not Bombs Salt Lake City</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/foodnotbombssaltlakecity/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">Tues, Thurs and Sat. 11am at Richmond Park 444e 600s SLC, UT since 2004. Come get free food!</p>
         </li>
-        <li data-name="salt lake harm reduction project" data-desc="syringe exchange program in slc offering safe disposal, education, and covid resources at no cost.">
+        <li data-name="salt lake harm reduction project" data-desc="syringe exchange program in slc offering safe disposal, education, and covid resources at no cost." data-url="shrpexchange.org">
           <div class="row"><span class="line"><span class="name">Salt Lake Harm Reduction Project</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.shrpexchange.org/" target="_blank" rel="noopener noreferrer">shrpexchange.org</a></div>
           <p class="desc">Syringe Exchange Program in SLC offering safe disposal, education, and COVID resources at no cost.</p>
         </li>
-        <li data-name="salt lake community bail fund" data-desc="posts bail for people held in salt lake county jail and runs court support for people facing criminal and immigration hearings. works to end pretrial detention in utah.">
+        <li data-name="salt lake community bail fund" data-desc="posts bail for people held in salt lake county jail and runs court support for people facing criminal and immigration hearings. works to end pretrial detention in utah." data-url="slcbailfund.org">
           <div class="row"><span class="line"><span class="name">Salt Lake Community Bail Fund</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.slcbailfund.org/" target="_blank" rel="noopener noreferrer">slcbailfund.org</a></div>
           <p class="desc">Posts bail for people held in Salt Lake County jail and runs court support for people facing criminal and immigration hearings. Works to end pretrial detention in Utah.</p>
         </li>
-        <li data-name="wasatch tenants united" data-desc="volunteer-run tenants' group in salt lake city that organizes rallies, city council pack-ins, call-ins, neighborhood bbqs and mutual aid for renters.">
+        <li data-name="wasatch tenants united" data-desc="volunteer-run tenants' group in salt lake city that organizes rallies, city council pack-ins, call-ins, neighborhood bbqs and mutual aid for renters." data-url="wasatchtenantsunited.org">
           <div class="row"><span class="line"><span class="name">Wasatch Tenants United</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.wasatchtenantsunited.org/" target="_blank" rel="noopener noreferrer">wasatchtenantsunited.org</a></div>
           <p class="desc">Volunteer-run tenants' group in Salt Lake City that organizes rallies, City Council pack-ins, call-ins, neighborhood BBQs and mutual aid for renters.</p>
         </li>
-        <li data-name="armed queers salt lake city" data-desc="the armed queers are a revolutionary lgbtq organization dedicated to the defense, and success, of oppressed people’s movements.">
+        <li data-name="armed queers salt lake city" data-desc="the armed queers are a revolutionary lgbtq organization dedicated to the defense, and success, of oppressed people’s movements." data-url="instagram.com/armedqueersslc">
           <div class="row"><span class="line"><span class="name">Armed Queers Salt Lake City</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/armedqueersslc/" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">The Armed Queers are a revolutionary LGBTQ organization dedicated to the defense, and success, of oppressed people’s movements.</p>
         </li>
@@ -109,7 +111,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>

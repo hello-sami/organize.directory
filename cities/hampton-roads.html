@@ -24,9 +24,11 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
   <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plex-sans-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/assets/styles/system.css?v=62ce3b0e">
@@ -67,11 +69,11 @@
       <div id="sections-root">
     <section class="group-section" data-section="section-0" data-title="">
       <ol class="groups">
-        <li data-name="hampton roads harm reduction" data-desc="a community-based harm reduction organization providing support, resources, and education to people who use drugs in the hampton roads area. they work to reduce drug-related harms through mutual aid, advocacy, and direct support services.">
+        <li data-name="hampton roads harm reduction" data-desc="a community-based harm reduction organization providing support, resources, and education to people who use drugs in the hampton roads area. they work to reduce drug-related harms through mutual aid, advocacy, and direct support services." data-url="instagram.com/hamptonroadsharmreduction">
           <div class="row"><span class="line"><span class="name">Hampton Roads Harm Reduction</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://www.instagram.com/hamptonroadsharmreduction" target="_blank" rel="noopener noreferrer">instagram.com</a></div>
           <p class="desc">A community-based harm reduction organization providing support, resources, and education to people who use drugs in the Hampton Roads area. They work to reduce drug-related harms through mutual aid, advocacy, and direct support services.</p>
         </li>
-        <li data-name="hampton roads regional jail line" data-desc="a mutual aid initiative providing support and resources to incarcerated individuals and their families in hampton roads. they work to maintain connections between inmates and their communities while advocating for better conditions and systemic change.">
+        <li data-name="hampton roads regional jail line" data-desc="a mutual aid initiative providing support and resources to incarcerated individuals and their families in hampton roads. they work to maintain connections between inmates and their communities while advocating for better conditions and systemic change." data-url="hrrjl.com">
           <div class="row"><span class="line"><span class="name">Hampton Roads Regional Jail Line</span><span class="dots" aria-hidden="true"></span></span><a class="host" href="https://hrrjl.com/" target="_blank" rel="noopener noreferrer">hrrjl.com</a></div>
           <p class="desc">A mutual aid initiative providing support and resources to incarcerated individuals and their families in Hampton Roads. They work to maintain connections between inmates and their communities while advocating for better conditions and systemic change.</p>
         </li>
@@ -89,7 +91,7 @@
 
 </main>
 
-<script src="/assets/scripts/city-page.js?v=57d8e163" defer></script>
+<script src="/assets/scripts/city-page.js?v=3f33cfef" defer></script>
 
 </body>
 </html>
