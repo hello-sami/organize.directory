@@ -10,10 +10,9 @@
  *
  * Flags:
  *   --dry-run   Don't write anything, print counts only.
- *   --preview   Build the new (concept-d) design into dist-preview/ without
- *               touching the live output. To view locally:
+ *   --preview   Build into the gitignored dist-preview/ without touching the
+ *               live output. To view locally:
  *                 npx serve dist-preview
- *               Once verified, Phase 7 cleanup will flip the default path.
  */
 
 import fs from 'fs/promises';
@@ -21,6 +20,7 @@ import { readFileSync, existsSync } from 'fs';
 import path from 'path';
 import crypto from 'crypto';
 import { fileURLToPath } from 'url';
+import { ICON_FILES } from './site-files.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -65,10 +65,9 @@ function escapeRegExp(s) {
 // Hand-maintained pages (location.html, add.html, …) carry their own static
 // <head> and body rather than going through the renderers. This keeps their
 // shared parts in step with generated pages: the header bar is re-rendered
-// from renderMast(), any leftover footer is stripped, the head gets the same font
-// preload, favicons and browser tint, and assets get the same ?v=<hash>
-// cache-busting. Idempotent — re-running with nothing changed is a no-op, so
-// it only churns these files when something they share actually changed.
+// from renderMast(), any leftover footer is stripped, and assets get the same
+// ?v=<hash> cache-busting. Idempotent — re-running with nothing changed is a
+// no-op, so it only churns these files when something they share actually changed.
 const STATIC_PAGES = [
   'location.html', 'topics.html', 'guides.html',
   'add.html', '404.html',
@@ -78,51 +77,18 @@ const STATIC_PAGES = [
 const STATIC_CURRENT = { 'location.html': '/location', 'topics.html': '/topics', 'add.html': '/add' };
 
 function processStaticHead(html, file = '') {
-  // 1. Drop Google Fonts preconnects + stylesheet link (fonts are self-hosted).
-  html = html
-    .split('\n')
-    .filter(l => !/fonts\.(googleapis|gstatic)\.com/.test(l))
-    .join('\n');
-
-  // 2. Dark mode is gone: drop the pre-paint theme script and the toggle script.
-  html = html.replace(/[ \t]*<!-- Pre-paint theme init[^\n]*\n[ \t]*<script>[\s\S]*?<\/script>\n\n?/, '');
-  html = html.replace(/[ \t]*<script src="\/assets\/scripts\/theme-toggle\.js[^"]*" defer><\/script>\n/g, '');
-
-  // 3. One browser tint, the paper color.
-  html = html.replace(
-    /([ \t]*)<meta name="theme-color"[^>]*>(\n[ \t]*<meta name="theme-color"[^>]*>)*/,
-    `$1<meta name="theme-color" content="${PAPER_COLOR}">`,
-  );
-
-  // 4. Preload the body font (replacing the old Archivo preload).
-  html = html.replace(/<link rel="preload" href="\/assets\/fonts\/[^"]+\.woff2"/,
-    '<link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2"');
-  if (!html.includes('/assets/fonts/plex-sans-condensed-400-latin.woff2')) {
-    html = html.replace(
-      /([ \t]*)(<link rel="stylesheet" href="\/assets\/styles\/system\.css)/,
-      '$1<link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>\n$1$2',
-    );
-  }
-
-  // 5. SVG favicon first, PNGs as fallback.
-  if (!html.includes('href="/favicon.svg"')) {
-    html = html.replace(
-      /([ \t]*)(<link rel="apple-touch-icon")/,
-      '$1<link rel="icon" type="image/svg+xml" href="/favicon.svg">\n$1$2',
-    );
-  }
-
-  // 6. Match generated pages: large Twitter card (preview.png is a wide image).
-  html = html.replace(
-    /(<meta name="twitter:card" content=")summary(">)/,
-    '$1summary_large_image$2',
-  );
-
-  // 7. Shared header bar; the footer is gone (Add a group lives in the bar).
+  // 1. Shared header bar; the footer is gone (Add a group lives in the bar).
   html = html.replace(/<header class="(?:mast|bar)">[\s\S]*?<\/header>/, renderMast(STATIC_CURRENT[file] || ''));
   html = html.replace(/\n*<footer>[\s\S]*?<\/footer>\n*/, '\n\n');
 
-  // 8. Apply ?v=<hash> to every known asset (stripping any prior ?v=…).
+  // Font preloads: swap whatever preload links the page has for the full set,
+  // so every static page gets the same ones.
+  html = html.replace(
+    /<link rel="preload" href="\/assets\/fonts\/plex-sans-condensed-[^"]*"[^>]*>(?:\s*<link rel="preload" href="\/assets\/fonts\/plex-sans-condensed-[^"]*"[^>]*>)*/,
+    FONT_PRELOAD_LINKS,
+  );
+
+  // 2. Apply ?v=<hash> to every known asset (stripping any prior ?v=…).
   for (const a of VERSIONED_ASSETS) {
     const h = ASSET_HASHES[a];
     if (!h) continue;
@@ -174,6 +140,13 @@ function nonEmptySections(data) {
   return (data.sections || []).filter(s => s.initiatives && s.initiatives.length > 0);
 }
 
+// A page with no groups and no child places: it only shows "No groups are listed
+// here yet". Kept on purpose as an invitation to add groups, but it shouldn't be
+// offered to search engines (thin page), so it gets noindex and no sitemap entry.
+function isEmptyPage(data, children) {
+  return groupCount(data) === 0 && !(children && children.length);
+}
+
 function hostFromUrl(url) {
   try {
     return new URL(url).hostname.replace(/^www\./, '');
@@ -195,12 +168,21 @@ function notchSvg(cls = '') {
   return `<svg${cls ? ` class="${cls}"` : ''} viewBox="0 0 50 100" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="${NOTCH_PATH}"/></svg>`;
 }
 
-function systemHead({ title, description, canonicalPath, ogImage = '/preview.png' }) {
+// The three self-hosted font files the pages use (see @font-face in system.css).
+// All three are preloaded: the header and headings use the 500 and 700 weights,
+// so without a preload they are only found after the CSS arrives and the text
+// swaps in late. Used by systemHead() and, for the hand-written pages, by
+// processStaticHead().
+const FONT_PRELOAD_LINKS = ['400', '500', '700']
+  .map(w => `<link rel="preload" href="/assets/fonts/plex-sans-condensed-${w}-latin.woff2" as="font" type="font/woff2" crossorigin>`)
+  .join('\n  ');
+
+function systemHead({ title, description, canonicalPath, ogImage = '/preview.png', noindex = false }) {
   return `  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
   <title>${esc(title)}</title>
-  <meta name="description" content="${esc(description)}">
+  <meta name="description" content="${esc(description)}">${noindex ? '\n  <meta name="robots" content="noindex, follow">' : ''}
   <link rel="canonical" href="https://organize.directory${canonicalPath}">
   <meta name="theme-color" content="${PAPER_COLOR}">
 
@@ -219,9 +201,9 @@ function systemHead({ title, description, canonicalPath, ogImage = '/preview.png
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the body
-       weight so text doesn't flash late. -->
-  <link rel="preload" href="/assets/fonts/plex-sans-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- Fonts (self-hosted — see @font-face in system.css). Preload the weights
+       the page uses so text doesn't swap in late. -->
+  ${FONT_PRELOAD_LINKS}
 
   <!-- Styles -->
   <link rel="stylesheet" href="${assetUrl('/assets/styles/system.css')}">
@@ -301,7 +283,11 @@ function renderGroupItem(init) {
     : `<span class="name">${esc(name)}</span>`;
   const hostHtml = host ? `<a class="host" href="${esc(url)}"${extAttrs}>${esc(host)}</a>` : '';
   const descHtml = desc ? `\n          <p class="desc">${esc(desc)}</p>` : '';
-  return `        <li data-name="${esc(name.toLowerCase())}" data-desc="${esc(desc.toLowerCase())}">
+  // The address (no scheme or www) is searchable too, so "instagram.com" or a
+  // handle finds the listing even when the name doesn't say it.
+  const urlText = external ? url.replace(/^https?:\/\/(www\.)?/i, '').replace(/\/+$/, '').toLowerCase() : '';
+  const urlAttr = urlText ? ` data-url="${esc(urlText)}"` : '';
+  return `        <li data-name="${esc(name.toLowerCase())}" data-desc="${esc(desc.toLowerCase())}"${urlAttr}>
           <div class="row">${nameHtml}${hostHtml}</div>${descHtml}
         </li>`;
 }
@@ -406,26 +392,28 @@ ${noGroupsHtml}        <p class="empty" id="empty-state" hidden>${emptyText}</p>
 </body>`;
 }
 
+// Sections of a place page: the child places first (if any) as a dense index,
+// then the groups. Returns the HTML plus the thumb-index entries for it.
+function placeSections(data, children, { id, label }) {
+  const sections = nonEmptySections(data);
+  const hasChildren = children.length > 0;
+  const childrenHtml = hasChildren ? renderChildrenSection(children, { id, label }) : '';
+  const sectionsHtml = [childrenHtml, ...sections.map(renderGroupSection)].filter(Boolean).join('\n\n');
+  const entries = [
+    ...(hasChildren ? [{ id, title: label, count: children.length, hideCount: true }] : []),
+    ...sections.map(s => ({ id: s.id, title: s.title, count: s.initiatives.length })),
+  ];
+  return { sectionsHtml, entries };
+}
+
 function renderCity(data, { breadcrumbs, children }) {
   const titleTag = `${data.title} — Organize Directory`;
   const description = `Leftist, grassroots, and mutual aid organizations in ${data.title}.`;
 
-  const sections = nonEmptySections(data);
-
   // Parent chain, outermost first (New York → New York City).
   const stateName = breadcrumbs.length ? breadcrumbs[0].title : '';
 
-  const hasChildren = children.length > 0;
-  const childrenLabel = 'Neighborhoods';
-  const childrenHtml = hasChildren
-    ? renderChildrenSection(children, { id: 'neighborhoods', label: childrenLabel })
-    : '';
-  const sectionsHtml = [childrenHtml, ...sections.map(renderGroupSection)].filter(Boolean).join('\n\n');
-
-  const entries = [
-    ...(hasChildren ? [{ id: 'neighborhoods', title: childrenLabel, count: children.length, hideCount: true }] : []),
-    ...sections.map(s => ({ id: s.id, title: s.title, count: s.initiatives.length })),
-  ];
+  const { sectionsHtml, entries } = placeSections(data, children, { id: 'neighborhoods', label: 'Neighborhoods' });
 
   // "Part of New York City, New York." — nearest parent first.
   const parents = breadcrumbs.slice().reverse();
@@ -437,7 +425,7 @@ function renderCity(data, { breadcrumbs, children }) {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
-${systemHead({ title: titleTag, description, canonicalPath: `/${data.slug}` })}
+${systemHead({ title: titleTag, description, canonicalPath: `/${data.slug}`, noindex: isEmptyPage(data, children) })}
 </head>
 ${renderListPage({
     bodyClass: 'white',
@@ -458,25 +446,13 @@ function renderStateHub(data, { children }) {
   const titleTag = `${data.title} — Organize Directory`;
   const description = `Cities and statewide organizations in ${data.title}.`;
 
-  const sections = nonEmptySections(data);
-
   // A state's direct children mix cities, counties, and regions, so "Places".
-  const hasChildren = children.length > 0;
-  const childrenLabel = 'Places';
-  const childrenHtml = hasChildren
-    ? renderChildrenSection(children, { id: 'places', label: childrenLabel })
-    : '';
-  const sectionsHtml = [childrenHtml, ...sections.map(renderGroupSection)].filter(Boolean).join('\n\n');
-
-  const entries = [
-    ...(hasChildren ? [{ id: 'places', title: childrenLabel, count: children.length, hideCount: true }] : []),
-    ...sections.map(s => ({ id: s.id, title: s.title, count: s.initiatives.length })),
-  ];
+  const { sectionsHtml, entries } = placeSections(data, children, { id: 'places', label: 'Places' });
 
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
-${systemHead({ title: titleTag, description, canonicalPath: `/${data.slug}` })}
+${systemHead({ title: titleTag, description, canonicalPath: `/${data.slug}`, noindex: isEmptyPage(data, children) })}
 </head>
 ${renderListPage({
     bodyClass: 'white',
@@ -660,7 +636,8 @@ function computeStats(locationIndex, stateIndex, topicIndex) {
     groups: total(locationIndex) + total(stateIndex) + total(topicIndex),
     cities: Object.keys(locationIndex).length,
     categories: Object.keys(topicIndex).length,
-    generatedAt: new Date().toISOString(),
+    // No build timestamp on purpose: it changed on every build, so stats.json
+    // showed up as modified even when nothing in the data had changed.
   };
 }
 
@@ -670,7 +647,7 @@ function computeStats(locationIndex, stateIndex, topicIndex) {
 // equally good matches.
 function buildTitleIndex(locationIndex, stateIndex, topicIndex) {
   const entries = (index, type, urlFor) => Object.values(index)
-    .map(d => ({ slug: d.slug, title: d.title, type, url: urlFor(d.slug) }))
+    .map(d => ({ title: d.title, type, url: urlFor(d.slug) }))
     .sort((a, b) => a.title.localeCompare(b.title));
   return [
     ...entries(stateIndex, 'state', slug => `/${slug}`),
@@ -745,22 +722,25 @@ function buildRedirects(locationIndex, stateIndex) {
   return { text, sortedLocations, sortedStates };
 }
 
-function buildSitemap(sortedStates, sortedLocations, topicIndex) {
+// `emptySlugs`: pages with nothing on them, left out (they carry noindex).
+// `lastmodOf(path)`: the date for a URL (see pageDates); today if it has none.
+// /guides is a "coming soon" stub, so it is not listed until it has content.
+function buildSitemap(sortedStates, sortedLocations, topicIndex, { emptySlugs = new Set(), lastmodOf = () => null } = {}) {
   const today = new Date().toISOString().split('T')[0];
   const SITE = 'https://organize.directory';
-  const STATIC_PAGES = ['/', '/location', '/topics', '/guides', '/add'];
+  const PAGES = ['/', '/location', '/topics', '/add'];
   const sitemapUrls = [
-    ...STATIC_PAGES.map(p => ({ loc: SITE + p, priority: p === '/' ? '1.0' : '0.8' })),
-    ...sortedStates.map(slug => ({ loc: `${SITE}/${slug}`, priority: '0.7' })),
-    ...sortedLocations.map(slug => ({ loc: `${SITE}/${slug}`, priority: '0.6' })),
+    ...PAGES.map(p => ({ path: p, priority: p === '/' ? '1.0' : '0.8' })),
+    ...sortedStates.filter(slug => !emptySlugs.has(slug)).map(slug => ({ path: `/${slug}`, priority: '0.7' })),
+    ...sortedLocations.filter(slug => !emptySlugs.has(slug)).map(slug => ({ path: `/${slug}`, priority: '0.6' })),
     ...Object.values(topicIndex).map(d => d.slug).sort()
-      .map(slug => ({ loc: `${SITE}/topics/${slug}`, priority: '0.6' })),
-  ];
+      .map(slug => ({ path: `/topics/${slug}`, priority: '0.6' })),
+  ].map(u => ({ ...u, loc: SITE + u.path, lastmod: lastmodOf(u.path) || today }));
   const xml = [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
     ...sitemapUrls.map(u =>
-      `  <url><loc>${u.loc}</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>${u.priority}</priority></url>`,
+      `  <url><loc>${u.loc}</loc><lastmod>${u.lastmod}</lastmod><changefreq>weekly</changefreq><priority>${u.priority}</priority></url>`,
     ),
     '</urlset>',
     '',
@@ -773,6 +753,45 @@ function buildSitemap(sortedStates, sortedLocations, topicIndex) {
     '',
   ].join('\n');
   return { xml, robots, count: sitemapUrls.length };
+}
+
+// ─── Sitemap dates ──────────────────────────────────────────────────────────
+// A URL's <lastmod> should change only when its page does. Before a build
+// overwrites anything, each new page is compared with the file already on disk:
+// the same keeps the date the old sitemap.xml gave it; a different (or new)
+// page gets today. Hand-written pages (location, topics, add) aren't rendered
+// here, so they use the later of the old date and the file's modified date.
+
+function readOldLastmods(outRoot) {
+  const map = new Map();
+  const file = path.join(outRoot, 'sitemap.xml');
+  if (!existsSync(file)) return map;
+  const xml = readFileSync(file, 'utf-8');
+  for (const m of xml.matchAll(/<loc>https:\/\/organize\.directory([^<]*)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)) {
+    map.set(m[1], m[2]);
+  }
+  return map;
+}
+
+// `pages`: [{ path: '/nyc', file: where it will be written, html }]
+function pageDates(old, pages) {
+  const today = new Date().toISOString().split('T')[0];
+  const dates = new Map();
+  for (const { path: p, file, html } of pages) {
+    let same = false;
+    try { same = readFileSync(file, 'utf-8') === html; } catch { /* a new page */ }
+    dates.set(p, same && old.has(p) ? old.get(p) : today);
+  }
+  return dates;
+}
+
+async function staticPageDate(oldDate, file) {
+  try {
+    const modified = (await fs.stat(file)).mtime.toISOString().split('T')[0];
+    return oldDate && oldDate > modified ? oldDate : modified;
+  } catch {
+    return oldDate || null;
+  }
 }
 
 // ============================================================================
@@ -827,82 +846,85 @@ async function copyPreviewAssets(previewRoot) {
   }
 
   // Favicons + manifest + og-image
-  for (const f of [
-    'apple-touch-icon.png',
-    'favicon-32x32.png',
-    'favicon-16x16.png',
-    'favicon.ico',
-    'favicon.svg',
-    'site.webmanifest',
-    'preview.png',
-    'logo.svg',
-    'logo.png',
-    'android-chrome-192x192.png',
-    'android-chrome-512x512.png',
-  ]) {
+  for (const f of ICON_FILES) {
     await copyIfExists(path.join(ROOT, f), path.join(previewRoot, f));
   }
 }
 
 // ============================================================================
-// BUILD DISPATCHERS
+// BUILD
 // ============================================================================
 
-async function runLiveBuild({ locationIndex, stateIndex, topicIndex, childrenOf, stats }) {
-  // Live build writes into the repo root for Cloudflare Pages deployment.
-  // File paths stay nested under /cities/, /states/, /topics/ — the existing
-  // `_redirects` file maps `/<slug>` to these locations, so URL surface
-  // doesn't change during the design cutover.
-  const locationPairs = [];
-  for (const data of Object.values(locationIndex)) {
-    try {
-      const breadcrumbs = buildBreadcrumbs(data.slug, locationIndex, stateIndex);
-      const children = childrenOf[data.slug] || [];
-      const html = renderCity(data, { breadcrumbs, children });
-      locationPairs.push([path.join(ROOT, 'cities', `${data.slug}.html`), html]);
-    } catch (err) {
-      process.stderr.write(`ERROR rendering location ${data.slug}: ${err.message}\n`);
-      renderErrors++;
-    }
-  }
-  console.log(`Rendered ${locationPairs.length} cities`);
+// One build, two destinations. The live build writes into the repo root for
+// Cloudflare Pages: pages stay nested under /cities/, /states/, /topics/ and the
+// `_redirects` file maps `/<slug>` to them, so URLs don't change.
+// The preview build (--preview) writes into the gitignored dist-preview/ with
+// cities and states flat (`dist-preview/<slug>.html`), so `npx serve` with its
+// default `cleanUrls: true` resolves `/san-francisco` without `_redirects`. On a
+// slug collision (only `washington` right now) cities are written first and
+// states overwrite, matching the `_redirects` precedence.
+async function runBuild({ locationIndex, stateIndex, topicIndex, childrenOf, stats }) {
+  const outRoot = PREVIEW ? path.join(ROOT, 'dist-preview') : ROOT;
+  const dirFor = {
+    cities: PREVIEW ? outRoot : path.join(outRoot, 'cities'),
+    states: PREVIEW ? outRoot : path.join(outRoot, 'states'),
+    topics: path.join(outRoot, 'topics'),
+  };
+  const suffix = PREVIEW ? ' (preview)' : '';
 
-  const statePairs = [];
-  for (const data of Object.values(stateIndex)) {
-    try {
-      const children = childrenOf[data.slug] || [];
-      const html = renderStateHub(data, { children });
-      statePairs.push([path.join(ROOT, 'states', `${data.slug}.html`), html]);
-    } catch (err) {
-      process.stderr.write(`ERROR rendering state ${data.slug}: ${err.message}\n`);
-      renderErrors++;
+  // Render one kind of page. A page that throws is reported and skipped; the
+  // build still finishes, then exits 1 (see run()).
+  function renderPages(plural, kind, index, render) {
+    const pairs = [];
+    for (const data of Object.values(index)) {
+      try {
+        pairs.push([path.join(dirFor[plural], `${data.slug}.html`), render(data)]);
+      } catch (err) {
+        process.stderr.write(`${PREVIEW ? 'PREVIEW: error' : 'ERROR'} rendering ${kind} ${data.slug}: ${err.message}\n`);
+        renderErrors++;
+      }
     }
+    console.log(`Rendered ${pairs.length} ${plural}${suffix}`);
+    return pairs;
   }
-  console.log(`Rendered ${statePairs.length} states`);
 
-  const topicPairs = [];
-  for (const data of Object.values(topicIndex)) {
-    try {
-      const html = renderTopicPage(data);
-      topicPairs.push([path.join(ROOT, 'topics', `${data.slug}.html`), html]);
-    } catch (err) {
-      process.stderr.write(`ERROR rendering topic ${data.slug}: ${err.message}\n`);
-      renderErrors++;
-    }
-  }
-  console.log(`Rendered ${topicPairs.length} topics`);
+  const locationPairs = renderPages('cities', 'location', locationIndex, data =>
+    renderCity(data, {
+      breadcrumbs: buildBreadcrumbs(data.slug, locationIndex, stateIndex),
+      children: childrenOf[data.slug] || [],
+    }));
+  const statePairs = renderPages('states', 'state', stateIndex, data =>
+    renderStateHub(data, { children: childrenOf[data.slug] || [] }));
+  const topicPairs = renderPages('topics', 'topic', topicIndex, renderTopicPage);
 
   const homeHtml = renderHome(stats, { locationIndex, stateIndex });
 
   // Shared build outputs
   const titleIndex = buildTitleIndex(locationIndex, stateIndex, topicIndex);
   const { text: redirectsText, sortedLocations, sortedStates } = buildRedirects(locationIndex, stateIndex);
-  const { xml: sitemapXml, robots: robotsText, count: sitemapCount } = buildSitemap(sortedStates, sortedLocations, topicIndex);
 
-  if (DRY_RUN) return { locationPairs, statePairs, topicPairs, sitemapCount };
+  // Pages with nothing on them: no sitemap entry (they carry noindex).
+  const emptySlugs = new Set(
+    [...Object.values(locationIndex), ...Object.values(stateIndex)]
+      .filter(d => isEmptyPage(d, childrenOf[d.slug]))
+      .map(d => d.slug),
+  );
+
+  if (DRY_RUN) return;
+
+  // Work out each page's sitemap date now, while the files on disk are still the
+  // previous build's.
+  const oldLastmods = readOldLastmods(outRoot);
+  const urlPath = (kind, file) => (kind === 'topics' ? '/topics/' : '/') + path.basename(file, '.html');
+  const lastmods = pageDates(oldLastmods, [
+    ...locationPairs.map(([file, html]) => ({ path: urlPath('cities', file), file, html })),
+    ...statePairs.map(([file, html]) => ({ path: urlPath('states', file), file, html })),
+    ...topicPairs.map(([file, html]) => ({ path: urlPath('topics', file), file, html })),
+    { path: '/', file: path.join(outRoot, 'index.html'), html: homeHtml },
+  ]);
 
   // A fresh clone has no cities/ states/ topics/ folders until something is written.
-  for (const d of ['cities', 'states', 'topics']) await ensureDir(path.join(ROOT, d));
+  for (const d of new Set([...Object.values(dirFor), path.join(outRoot, 'data')])) await ensureDir(d);
 
   console.log('Writing cities...');
   await writeBatch(locationPairs);
@@ -910,116 +932,34 @@ async function runLiveBuild({ locationIndex, stateIndex, topicIndex, childrenOf,
   await writeBatch(statePairs);
   console.log('Writing topics...');
   await writeBatch(topicPairs);
-  await fs.writeFile(path.join(ROOT, 'index.html'), homeHtml, 'utf-8');
-  console.log('Wrote index.html (homepage)');
-  await fs.writeFile(path.join(ROOT, 'data', 'title-index.json'), JSON.stringify(titleIndex, null, 2), 'utf-8');
-  console.log('Wrote title-index.json');
-  await fs.writeFile(path.join(ROOT, '_redirects'), redirectsText, 'utf-8');
-  console.log(`Wrote _redirects (${sortedLocations.length + sortedStates.length} rules)`);
-  await fs.writeFile(path.join(ROOT, 'sitemap.xml'), sitemapXml, 'utf-8');
-  console.log(`Wrote sitemap.xml (${sitemapCount} urls)`);
-  await fs.writeFile(path.join(ROOT, 'robots.txt'), robotsText, 'utf-8');
-  console.log('Wrote robots.txt');
-  await fs.writeFile(path.join(ROOT, 'data', 'stats.json'), JSON.stringify(stats, null, 2), 'utf-8');
-  console.log(`Wrote data/stats.json (${stats.groups} groups, ${stats.cities} cities, ${stats.categories} categories)`);
-
-  const staticChanged = await processStaticPages(ROOT);
-  console.log(`Processed static pages (font + cache-bust): ${staticChanged} updated`);
-
-  return { locationPairs, statePairs, topicPairs, sitemapCount };
-}
-
-async function runPreviewBuild({ locationIndex, stateIndex, topicIndex, childrenOf, stats }) {
-  const PREVIEW_ROOT = path.join(ROOT, 'dist-preview');
-
-  // Render pages.
-  // URLs for cities and states are flat (`/san-francisco`, `/california`),
-  // so we write the HTML at `dist-preview/<slug>.html` — that way
-  // `npx serve` with its default `cleanUrls: true` resolves the URLs
-  // without needing the Cloudflare `_redirects` file in the preview.
-  // On collision (only `washington` right now), cities are written first
-  // and states overwrite — matching the `_redirects` precedence.
-  const locationPairs = [];
-  for (const data of Object.values(locationIndex)) {
-    try {
-      const breadcrumbs = buildBreadcrumbs(data.slug, locationIndex, stateIndex);
-      const children = childrenOf[data.slug] || [];
-      const html = renderCity(data, { breadcrumbs, children });
-      locationPairs.push([path.join(PREVIEW_ROOT, `${data.slug}.html`), html]);
-    } catch (err) {
-      process.stderr.write(`PREVIEW: error rendering location ${data.slug}: ${err.message}\n`);
-      renderErrors++;
-    }
-  }
-  console.log(`Rendered ${locationPairs.length} cities (preview)`);
-
-  const statePairs = [];
-  for (const data of Object.values(stateIndex)) {
-    try {
-      const children = childrenOf[data.slug] || [];
-      const html = renderStateHub(data, { children });
-      statePairs.push([path.join(PREVIEW_ROOT, `${data.slug}.html`), html]);
-    } catch (err) {
-      process.stderr.write(`PREVIEW: error rendering state ${data.slug}: ${err.message}\n`);
-      renderErrors++;
-    }
-  }
-  console.log(`Rendered ${statePairs.length} states (preview)`);
-
-  const topicPairs = [];
-  for (const data of Object.values(topicIndex)) {
-    try {
-      const html = renderTopicPage(data);
-      topicPairs.push([path.join(PREVIEW_ROOT, 'topics', `${data.slug}.html`), html]);
-    } catch (err) {
-      process.stderr.write(`PREVIEW: error rendering topic ${data.slug}: ${err.message}\n`);
-      renderErrors++;
-    }
-  }
-  console.log(`Rendered ${topicPairs.length} topics (preview)`);
-
-  const homeHtml = renderHome(stats, { locationIndex, stateIndex });
-
-  // Shared data outputs
-  const titleIndex = buildTitleIndex(locationIndex, stateIndex, topicIndex);
-  const { text: redirectsText, sortedLocations, sortedStates } = buildRedirects(locationIndex, stateIndex);
-  const { xml: sitemapXml, robots: robotsText, count: sitemapCount } = buildSitemap(sortedStates, sortedLocations, topicIndex);
-
-  if (DRY_RUN) return { locationPairs, statePairs, topicPairs, sitemapCount };
-
-  // Write everything into dist-preview/
-  await ensureDir(PREVIEW_ROOT);
-  await ensureDir(path.join(PREVIEW_ROOT, 'topics'));
-  await ensureDir(path.join(PREVIEW_ROOT, 'data'));
-
-  console.log('Writing cities...');
-  await writeBatch(locationPairs);
-  console.log('Writing states...');
-  await writeBatch(statePairs);
-  console.log('Writing topics...');
-  await writeBatch(topicPairs);
-
-  await fs.writeFile(path.join(PREVIEW_ROOT, 'index.html'), homeHtml, 'utf-8');
-  console.log('Wrote index.html (preview homepage)');
-
-  await fs.writeFile(path.join(PREVIEW_ROOT, 'data', 'title-index.json'), JSON.stringify(titleIndex, null, 2), 'utf-8');
+  await fs.writeFile(path.join(outRoot, 'index.html'), homeHtml, 'utf-8');
+  console.log(`Wrote index.html (${PREVIEW ? 'preview ' : ''}homepage)`);
+  await fs.writeFile(path.join(outRoot, 'data', 'title-index.json'), JSON.stringify(titleIndex, null, 2), 'utf-8');
   console.log('Wrote data/title-index.json');
-  await fs.writeFile(path.join(PREVIEW_ROOT, '_redirects'), redirectsText, 'utf-8');
+  await fs.writeFile(path.join(outRoot, '_redirects'), redirectsText, 'utf-8');
   console.log(`Wrote _redirects (${sortedLocations.length + sortedStates.length} rules)`);
-  await fs.writeFile(path.join(PREVIEW_ROOT, 'sitemap.xml'), sitemapXml, 'utf-8');
-  console.log(`Wrote sitemap.xml (${sitemapCount} urls)`);
-  await fs.writeFile(path.join(PREVIEW_ROOT, 'robots.txt'), robotsText, 'utf-8');
-  console.log('Wrote robots.txt');
-  await fs.writeFile(path.join(PREVIEW_ROOT, 'data', 'stats.json'), JSON.stringify(stats, null, 2), 'utf-8');
+  await fs.writeFile(path.join(outRoot, 'data', 'stats.json'), JSON.stringify(stats, null, 2), 'utf-8');
   console.log(`Wrote data/stats.json (${stats.groups} groups, ${stats.cities} cities, ${stats.categories} categories)`);
 
-  await copyPreviewAssets(PREVIEW_ROOT);
-  console.log('Copied /assets, favicons, and /js/title-search.js + /js/analytics.js into dist-preview/');
+  if (PREVIEW) {
+    await copyPreviewAssets(outRoot);
+    console.log('Copied /assets, favicons, and /js/title-search.js + /js/analytics.js into dist-preview/');
+  }
 
-  const staticChanged = await processStaticPages(PREVIEW_ROOT);
+  const staticChanged = await processStaticPages(outRoot);
   console.log(`Processed static pages (font + cache-bust): ${staticChanged} updated`);
 
-  return { locationPairs, statePairs, topicPairs, sitemapCount };
+  // The sitemap goes last: the hand-written pages' dates depend on the processing above.
+  for (const [p, f] of [['/location', 'location.html'], ['/topics', 'topics.html'], ['/add', 'add.html']]) {
+    lastmods.set(p, await staticPageDate(oldLastmods.get(p), path.join(outRoot, f)));
+  }
+  const { xml: sitemapXml, robots: robotsText, count: sitemapCount } = buildSitemap(
+    sortedStates, sortedLocations, topicIndex, { emptySlugs, lastmodOf: p => lastmods.get(p) },
+  );
+  await fs.writeFile(path.join(outRoot, 'sitemap.xml'), sitemapXml, 'utf-8');
+  console.log(`Wrote sitemap.xml (${sitemapCount} urls)`);
+  await fs.writeFile(path.join(outRoot, 'robots.txt'), robotsText, 'utf-8');
+  console.log('Wrote robots.txt');
 }
 
 // ============================================================================
@@ -1049,9 +989,7 @@ async function run() {
 
   const stats = computeStats(locationIndex, stateIndex, topicIndex);
 
-  const result = PREVIEW
-    ? await runPreviewBuild({ locationIndex, stateIndex, topicIndex, childrenOf, stats })
-    : await runLiveBuild({ locationIndex, stateIndex, topicIndex, childrenOf, stats });
+  await runBuild({ locationIndex, stateIndex, topicIndex, childrenOf, stats });
 
   const total = Object.keys(locationIndex).length + Object.keys(stateIndex).length + Object.keys(topicIndex).length;
   console.log(`\n── Summary ──

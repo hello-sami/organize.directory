@@ -2,17 +2,18 @@
 
 A static directory of mutual aid networks and grassroots groups, organized by city, state, and topic. Live at <https://organize.directory>.
 
-## Where things stand (as of 2026-11-17)
+## Where things stand (as of 2026-11-23)
 
 - **Live and working:** 337 city pages, 52 state/region pages, 41 topic pages, 2,625 listings. The Phone Book redesign (Oct 2026) is finished and live.
 - **Listings have been fact-checked** (Sept–Oct 2026): dead links, closed groups, boilerplate descriptions and the page structure were all reviewed and fixed.
 - **Not done:**
   - 7 pages have no listings: `rock-hill`, `topeka`, `hawaii-island`, `kauai`, `charleston-wv`, `south-al`, `sierra`. They were kept on purpose as invitations to add groups.
   - About 17 listings have no description (Instagram-only, couldn't be verified), and about 900 Instagram/Facebook-only listings can't be checked automatically.
-  - Five groups look inactive but were left in because it wasn't confirmed: CARES Free Store, FNB Fort Wayne, South Bay Mutual Aid, LGBTQ+ of Mobile Bay, Durango Peace & Justice.
+  - The five groups flagged as possibly inactive were checked on 2026-11-23. FNB Fort Wayne and South Bay Mutual Aid are active and stay (South Bay's donation link now points to its Hack Club page, because its Open Collective closed in 2024). CARES Free Store looks active and stays, now linked to its Casper Housing Authority page. LGBTQ+ of Mobile Bay (its website was taken over by spam and is down) and Durango Peace & Justice (website last updated 2021, last Facebook post Sept 2025) were removed. Neither was fully confirmed, so re-add them if either turns out to be running.
   - "See also" related-topics links aren't built (they need data first).
-  - `_headers` has a `/*.html` caching rule that never takes effect, because Pages serves pages without `.html`. Live HTML is `max-age=0, must-revalidate`. Whether to change that is a freshness-vs-speed choice (it affects how fast CMS edits show up).
-- **Not pushed:** check `git status` / `git log origin/main..HEAD`. A push deploys.
+  - Page caching (changed 2026-11-23, not yet deployed): Pages serves pages without `.html` and matches `_headers` against that bare address, so the old `/*.html` rule never applied. Pages now get a 5-minute browser cache (`max-age=300`) from the catch-all `/*` block, and every asset rule starts with `! Cache-Control` to opt out of it. A new rule that sets its own `Cache-Control` needs that line too, or Pages joins the two values into one broken header. Effect: a CMS edit can show up to 5 minutes late for someone who just viewed the page.
+- **Pushed:** everything committed is on `origin/main` (checked 2026-11-23). A push deploys, so before you push again check `git log origin/main..HEAD`.
+- **Half-finished: publishing only the website files.** `scripts/make-dist.js` is written and works (`npm run dist`), but nothing says Cloudflare Pages uses it yet. Until the Pages build settings are changed (build command `node scripts/make-dist.js`, output folder `dist`), Pages still serves the whole repo root, including `scripts/`, `package.json`, `README.md` and `.claude/`. I couldn't see those settings from here, so check them in the Cloudflare dashboard (Pages → organize-directory → Settings → Builds). If you switch it on, a new site file has to be added to the lists in `make-dist.js`, or it won't go live.
 
 ## Starting it up again
 
@@ -20,6 +21,8 @@ A static directory of mutual aid networks and grassroots groups, organized by ci
 npm install
 npm run dev      # preview the site at http://localhost:8788 (needs Wrangler, see below)
 ```
+
+That serves the repo as it is. To preview only what would be published (what `make-dist.js` picks out), run `npm run preview` instead.
 
 To edit content, use the local CMS (see "Local CMS" below) or edit `data/*.json` by hand and run `npm run build`.
 
@@ -41,11 +44,13 @@ scripts/
 ├── build.js              # JSON → HTML (incl. index.html), sitemap, robots, _redirects,
 │                         #   stats; content-hashes CSS/JS (?v=…) and keeps the head,
 │                         #   header bar of the hand-maintained pages in sync
+├── make-dist.js          # copies only the website files into dist/ (a whitelist). Not yet
+│                         #   confirmed as the live Pages build step; see "Deployment"
 ├── check-links.js        # read-only link checker for every website link in data/
 │                         #   (see "Checking links" below)
-├── make-paper.js         # one-off: regenerates the paper show-through images
-└── migrate.js            # legacy, one-time: turned the old hand-written HTML into
-                          #   data/*.json. Don't run it now: it would overwrite the JSON
+├── site-files.js         # the icon / logo / manifest file list that build.js (preview) and
+│                         #   make-dist.js share; add a new one here
+└── make-paper.js         # one-off: regenerates the paper show-through images
 assets/
 ├── styles/system.css   # Single source of truth for all styling (+ @font-face)
 ├── scripts/            # city-page.js (thumb notches, guide words, filter)
@@ -61,7 +66,7 @@ _redirects        # Generated by build: bare-slug → /cities/<slug> (no .html, 
 Also in the repo: the built pages (`cities/`, `states/`, `topics/`, `index.html`,
 `sitemap.xml`, `robots.txt`), the hand-maintained pages listed below, and the favicon
 and logo files. `dist-preview/` (from `build.js --preview`), `.cache/` and `_cms/` are
-local-only and gitignored, so a fresh clone won't have them. So are `design-mockups/` and `design-system.html` (design exploration; `design-mockups/MIGRATION-PLAN.md` is an out-of-date plan from the redesign, kept only as history).
+local-only and gitignored, so a fresh clone won't have them. So is `design-system.html` (design exploration). The old design mockups (including `design-mockups/rebrand/phonebook.html`, the Phone Book design reference), the 2025 brand files (`_brand-archive/`) and the April 2026 logo concepts (`logo-concepts/`) were moved out of the project on 2026-11-23 to `~/Documents/Projects/Archive/organize.directory/`. They were never in git, so that folder holds the only copy.
 
 Fonts are self-hosted (latin subset) and declared via `@font-face` in
 `system.css` — there is no Google Fonts request. CSS/JS are served `immutable`
@@ -89,13 +94,15 @@ npm install
 npm run build                  # regenerate cities/, states/, topics/, sitemap, _redirects, stats
 npm run dev                    # wrangler pages dev — serves locally with Pages semantics
 node scripts/check-links.js    # check every website link (see "Checking links")
+npm run dist                   # copy just the website files into dist/ (gitignored)
+npm run preview                # npm run dist, then serve dist/ with wrangler
 ```
 
 `npm run build` also takes `--dry-run` (print counts, write nothing) and `--preview`
 (build into the gitignored `dist-preview/` instead of the live folders):
 `node scripts/build.js --dry-run`, `node scripts/build.js --preview`.
 
-There is no separate dev server — `wrangler pages dev` serves the static files plus `_headers` and `_redirects`. Wrangler is not in `package.json`; it's installed globally on this Mac (`/opt/homebrew/bin/wrangler`). On a new machine, run `npm i -g wrangler`. If it refuses the compatibility date, use an older one.
+There is no separate dev server — `wrangler pages dev` serves the static files plus `_headers` and `_redirects`. Wrangler is not in `package.json`; it's installed globally on this Mac (`/opt/homebrew/bin/wrangler`, version 4.113). On a new machine, run `npm i -g wrangler`. The scripts pass the old compatibility date `2023-06-21` on purpose, because this Wrangler version refuses today's date.
 
 ## Adding a group
 
@@ -150,7 +157,7 @@ There's no contact page, contact form or newsletter (all removed 2026-10-29). Th
 
 ## Deployment
 
-Pushed to `main` → Cloudflare Pages deploys the repo root **exactly as committed — it does not run the build**. So the regenerated HTML has to be committed alongside the JSON; a push of `data/` alone changes nothing on the live site. The local CMS (`_cms/`, gitignored) does this automatically: after each edit it rebuilds and commits `data/` plus the build output (`cities/`, `states/`, `topics/`, `index.html`, `sitemap.xml`, `_redirects`, `robots.txt`).
+Pushed to `main` → Cloudflare Pages deploys the repo root **exactly as committed — it does not run `scripts/build.js`**. (The one open change is `make-dist.js`, which would make Pages publish a `dist/` folder instead of the whole root; see "Where things stand".) So the regenerated HTML has to be committed alongside the JSON; a push of `data/` alone changes nothing on the live site. The local CMS (`_cms/`, gitignored) does this automatically: after each edit it rebuilds and commits `data/` plus the build output (`cities/`, `states/`, `topics/`, `index.html`, `sitemap.xml`, `_redirects`, `robots.txt`).
 
 ## License
 

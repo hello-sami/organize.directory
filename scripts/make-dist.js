@@ -17,6 +17,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { ICON_FILES } from './site-files.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -27,18 +28,19 @@ const FILES = [
   'index.html', 'location.html', 'topics.html', 'guides.html', 'add.html', '404.html',
   // Cloudflare Pages config + crawler files
   '_headers', '_redirects', 'robots.txt', 'sitemap.xml',
-  // icons, logo, share image, manifest
-  'site.webmanifest', 'favicon.ico', 'favicon.svg', 'favicon-16x16.png', 'favicon-32x32.png',
-  'apple-touch-icon.png', 'android-chrome-192x192.png', 'android-chrome-512x512.png',
-  'logo.png', 'logo.svg', 'preview.png',
+  // icons, logo, share image, manifest (list shared with build.js)
+  ...ICON_FILES,
   // the two scripts the pages load (js/ also holds dev-only files, so no whole folder)
   'js/analytics.js', 'js/title-search.js',
+  // the only data files the site reads: the header search loads title-index.json.
+  // (stats.json is tiny and has always been public, so it stays.) The per-page
+  // JSON in data/locations, data/states and data/topics is source data for the
+  // build, not something the site loads, so it is not published.
+  'data/title-index.json', 'data/stats.json',
 ];
 
 // Whole folders copied as they are.
-//   data/ stays public: the header search reads data/title-index.json, and the
-//   JSON content has always been served (with CORS open, see _headers).
-const DIRS = ['cities', 'states', 'topics', 'assets', 'data'];
+const DIRS = ['cities', 'states', 'topics', 'assets'];
 
 // Top-level .html files that deliberately are NOT published.
 const HTML_NOT_PUBLISHED = ['design-system.html']; // local design exploration, gitignored

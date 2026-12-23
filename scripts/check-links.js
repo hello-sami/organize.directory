@@ -42,7 +42,7 @@ const PARKED = [
   /this domain has (expired|been registered)/i, /domain (name )?(has )?expired/i,
   /sedoparking|hugedomains|afternic\.com|dan\.com\/buy|parkingcrew|bodis\.com/i,
   /this (web )?site (is )?(currently )?(suspended|unavailable)/i, /account (has been )?suspended/i,
-  /related searches|sponsored listings/i,
+  /related searches[\s\S]*sponsored listings|sponsored listings[\s\S]*related searches/i, // both together; either alone shows up on real sites
 ];
 
 // ---------- 1. collect every link from data/ ----------
@@ -115,7 +115,8 @@ function judge(url, r) {
     if (/ENOTFOUND|EAI_AGAIN/.test(r.error)) return { verdict: 'dead', why: 'Domain no longer exists (DNS lookup fails)' };
     if (/CERT|SSL|TLS|certificate/i.test(r.error)) return { verdict: 'suspicious', why: `Certificate/SSL problem (${r.error})` };
     if (/ECONNREFUSED|ECONNRESET|UND_ERR_SOCKET/.test(r.error)) return { verdict: 'dead', why: `Server refuses connections (${r.error})` };
-    if (/Abort|Timeout/i.test(r.error)) return { verdict: 'dead', why: `No response after ${TIMEOUT_MS / 1000}s (timed out)` };
+    // A slow site isn't necessarily a dead one, so don't call it dead.
+    if (/Abort|Timeout/i.test(r.error)) return { verdict: 'suspicious', why: `No response after ${TIMEOUT_MS / 1000}s (timed out); slow or down, check by hand` };
     return { verdict: 'suspicious', why: `Could not connect (${r.error})` };
   }
   const { status, finalUrl, body } = r;
