@@ -130,7 +130,7 @@
       var sectionCounts = {};
 
       document.querySelectorAll('#sections-root li[data-name]').forEach(function(li){
-        var hay = (li.dataset.name || '') + ' ' + (li.dataset.desc || '');
+        var hay = (li.dataset.name || '') + ' ' + (li.dataset.desc || '') + ' ' + (li.dataset.url || '');
         var match = !q || hay.indexOf(q) !== -1;
         li.style.display = match ? '' : 'none';
         if (match) {

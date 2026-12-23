@@ -7,7 +7,7 @@ document.addEventListener("DOMContentLoaded", function () {
 let titleIndex = [];
 
 // "loading" until the index has been fetched (or given up on), then "ready"
-// (the real index) or "limited" (the short built-in fallback list).
+// (the real index) or "unavailable" (it couldn't be loaded, so nothing is searchable).
 let indexStatus = "loading";
 let indexLoaded = Promise.resolve(); // settles once the index is in place
 let activeInput = null; // the search box on this page
@@ -18,19 +18,34 @@ function initTitleSearch() {
      // Setup the search UI
      setupSearchUI();
 
-     // Load the search index. Whatever was typed while it loaded gets searched
-     // as soon as it arrives, instead of staying on "No matches found".
-     indexLoaded = loadSearchIndex().then(function () {
-          if (activeInput && activeInput.value.trim()) {
-               handleSearchInput({ target: activeInput });
-          }
-     });
+     // The index is only fetched once someone uses the search box (see
+     // ensureIndexLoaded), so a visit that never searches doesn't pay for it.
+     // The one exception: the browser put text back in the box (back button,
+     // reload), so that text should be searched now.
+     if (activeInput && activeInput.value.trim()) ensureIndexLoaded();
+}
+
+// Start loading the search index the first time it's needed; later calls get
+// the same promise. Whatever was typed while it loaded gets searched as soon as
+// it arrives, instead of staying on "Loading…" or "No matches found".
+let indexRequested = false;
+function ensureIndexLoaded() {
+     if (!indexRequested) {
+          indexRequested = true;
+          indexLoaded = loadSearchIndex().then(function () {
+               if (activeInput && activeInput.value.trim()) {
+                    handleSearchInput({ target: activeInput });
+               }
+          });
+     }
+     return indexLoaded;
 }
 
 // Jump to the top result for whatever is typed right now.
 async function openTopResult(searchInput, searchResults) {
-     // Wait for the index if it's still loading, so a quick Enter works.
-     await indexLoaded;
+     // Wait for the index (starting it if the box was never focused, e.g. a
+     // click on "Go"), so a quick Enter works.
+     await ensureIndexLoaded();
      // Results are debounced; refresh them for what's typed right now so a
      // quick Enter doesn't open the top hit for an earlier query.
      handleSearchInput({ target: searchInput });
@@ -123,7 +138,12 @@ function setupSearchUI() {
      searchContainer.appendChild(searchStatus);
 
      // Shared wiring for whichever input/results we ended up with
-     searchInput.addEventListener("input", debounce(handleSearchInput, 300));
+     const onInput = debounce(handleSearchInput, 300);
+     searchInput.addEventListener("input", onInput);
+     // Start fetching the index as soon as the box is focused (or typed in, for
+     // autofill), well before the 300 ms search delay ends.
+     searchInput.addEventListener("focus", ensureIndexLoaded);
+     searchInput.addEventListener("input", ensureIndexLoaded);
 
      document.addEventListener("click", function (event) {
           if (!searchContainer.contains(event.target)) {
@@ -139,6 +159,8 @@ function setupSearchUI() {
      const links = () =>
           Array.from(searchResults.querySelectorAll("a.title-search-result"));
      const close = () => {
+          // A search still waiting out its delay would reopen the list we just closed.
+          onInput.cancel();
           searchResults.style.display = "none";
           searchStatus.textContent = "";
           searchInput.focus();
@@ -194,118 +216,11 @@ async function loadSearchIndex() {
                }
           }
      } catch {
-          // Offline or unreadable: fall through to the built-in list.
+          // Offline or unreadable: fall through to "unavailable".
      }
 
-     titleIndex = [
-          ...(await getFallbackStatesIndex()),
-          ...(await getFallbackCitiesIndex()),
-     ];
-     indexStatus = "limited";
-}
-
-// Fallback states index if JSON file is not available
-async function getFallbackStatesIndex() {
-     const statesList = [
-          { title: "Alabama", url: "/states/alabama.html" },
-          { title: "Alaska", url: "/states/alaska.html" },
-          { title: "Arizona", url: "/states/arizona.html" },
-          { title: "Arkansas", url: "/states/arkansas.html" },
-          { title: "California", url: "/states/california.html" },
-          { title: "Colorado", url: "/states/colorado.html" },
-          { title: "Connecticut", url: "/states/connecticut.html" },
-          { title: "Delaware", url: "/states/delaware.html" },
-          {
-               title: "District of Columbia",
-               url: "/states/district-of-columbia.html",
-          },
-          { title: "Florida", url: "/states/florida.html" },
-          { title: "Georgia", url: "/states/georgia.html" },
-          { title: "Hawaii", url: "/states/hawaii.html" },
-          { title: "Idaho", url: "/states/idaho.html" },
-          { title: "Illinois", url: "/states/illinois.html" },
-          { title: "Indiana", url: "/states/indiana.html" },
-          { title: "Iowa", url: "/states/iowa.html" },
-          { title: "Kansas", url: "/states/kansas.html" },
-          { title: "Kentucky", url: "/states/kentucky.html" },
-          { title: "Louisiana", url: "/states/louisiana.html" },
-          { title: "Maine", url: "/states/maine.html" },
-          { title: "Maryland", url: "/states/maryland.html" },
-          { title: "Massachusetts", url: "/states/massachusetts.html" },
-          { title: "Michigan", url: "/states/michigan.html" },
-          { title: "Minnesota", url: "/states/minnesota.html" },
-          { title: "Mississippi", url: "/states/mississippi.html" },
-          { title: "Missouri", url: "/states/missouri.html" },
-          { title: "Montana", url: "/states/montana.html" },
-          { title: "Nebraska", url: "/states/nebraska.html" },
-          { title: "Nevada", url: "/states/nevada.html" },
-          { title: "New Hampshire", url: "/states/new-hampshire.html" },
-          { title: "New Jersey", url: "/states/new-jersey.html" },
-          { title: "New Mexico", url: "/states/new-mexico.html" },
-          { title: "New York", url: "/states/new-york.html" },
-          { title: "North Carolina", url: "/states/north-carolina.html" },
-          { title: "North Dakota", url: "/states/north-dakota.html" },
-          { title: "Ohio", url: "/states/ohio.html" },
-          { title: "Oklahoma", url: "/states/oklahoma.html" },
-          { title: "Oregon", url: "/states/oregon.html" },
-          { title: "Pennsylvania", url: "/states/pennsylvania.html" },
-          { title: "Rhode Island", url: "/states/rhode-island.html" },
-          { title: "South Carolina", url: "/states/south-carolina.html" },
-          { title: "South Dakota", url: "/states/south-dakota.html" },
-          { title: "Tennessee", url: "/states/tennessee.html" },
-          { title: "Texas", url: "/states/texas.html" },
-          { title: "Utah", url: "/states/utah.html" },
-          { title: "Vermont", url: "/states/vermont.html" },
-          { title: "Virginia", url: "/states/virginia.html" },
-          { title: "Washington", url: "/states/washington.html" },
-          { title: "West Virginia", url: "/states/west-virginia.html" },
-          { title: "Wisconsin", url: "/states/wisconsin.html" },
-          { title: "Wyoming", url: "/states/wyoming.html" },
-          { title: "US Territories", url: "/states/territories.html" },
-     ];
-     return statesList.map((state) => {
-          return {
-               title: state.title,
-               url: state.url,
-               type: "state",
-          };
-     });
-}
-
-// Fallback cities index if JSON file is not available
-async function getFallbackCitiesIndex() {
-     // This is a sample of cities - in a production environment, you would dynamically generate this
-     // from the server or create a comprehensive static list
-     const citiesList = [
-          { title: "New York City", url: "/cities/nyc.html" },
-          { title: "Los Angeles", url: "/cities/los-angeles.html" },
-          { title: "San Francisco", url: "/cities/san-francisco.html" },
-          { title: "Washington DC", url: "/cities/washington-dc.html" },
-          { title: "Manhattan", url: "/cities/manhattan.html" },
-          { title: "Brooklyn", url: "/cities/brooklyn.html" },
-          { title: "Bronx", url: "/cities/bronx.html" },
-          { title: "Queens", url: "/cities/queens.html" },
-          { title: "Staten Island", url: "/cities/staten-island.html" },
-          { title: "SF Bay Area", url: "/cities/sf-bay-area.html" },
-          { title: "East Bay", url: "/cities/east-bay.html" },
-          { title: "Portland", url: "/cities/portland.html" },
-          { title: "Phoenix", url: "/cities/phoenix.html" },
-          { title: "Omaha", url: "/cities/omaha-council-bluffs.html" },
-          { title: "Birmingham", url: "/cities/birmingham.html" },
-          { title: "Orlando", url: "/cities/orlando.html" },
-          { title: "Spokane", url: "/cities/spokane.html" },
-          { title: "Grand Rapids", url: "/cities/grand-rapids.html" },
-          { title: "Burlington", url: "/cities/burlington.html" },
-          { title: "Des Moines", url: "/cities/des-moines.html" },
-     ];
-
-     return citiesList.map((city) => {
-          return {
-               title: city.title,
-               url: city.url,
-               type: "city",
-          };
-     });
+     titleIndex = [];
+     indexStatus = "unavailable";
 }
 
 // Handle search input
@@ -378,12 +293,16 @@ function handleSearchInput(event) {
      } else {
           const noResults = document.createElement("div");
           noResults.className = "no-results";
-          noResults.textContent = "No matches found";
-          // On the short fallback list, "no match" may just mean "not in the
-          // short list", so don't let it read as "not in the directory".
-          if (indexStatus === "limited") {
-               noResults.textContent +=
-                    ". Search isn't fully available right now. Try browsing by state.";
+          if (indexStatus === "unavailable") {
+               // No index at all: "no matches" would be misleading, so say search
+               // is down and point at the lists that don't need it.
+               noResults.append("Search isn't available right now. Try ");
+               const browse = document.createElement("a");
+               browse.href = "/location";
+               browse.textContent = "browsing by state";
+               noResults.append(browse, ".");
+          } else {
+               noResults.textContent = "No matches found";
           }
           resultsContainer.appendChild(noResults);
      }
@@ -391,7 +310,9 @@ function handleSearchInput(event) {
      if (searchStatus) {
           searchStatus.textContent =
                results.length === 0
-                    ? "No matches found."
+                    ? indexStatus === "unavailable"
+                         ? "Search isn't available right now."
+                         : "No matches found."
                     : results.length === 1
                       ? "1 match. Press down arrow to move to it."
                       : results.length + " matches. Press down arrow to move through them.";
@@ -428,10 +349,12 @@ function appendHighlightedText(parent, text, query) {
 // Debounce function to prevent excessive processing during typing
 function debounce(func, delay) {
      let timeout;
-     return function () {
+     const debounced = function () {
           const context = this;
           const args = arguments;
           clearTimeout(timeout);
           timeout = setTimeout(() => func.apply(context, args), delay);
      };
+     debounced.cancel = () => clearTimeout(timeout);
+     return debounced;
 }
