@@ -3,24 +3,60 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self' https://cloudflareinsights.com https://www.google-analytics.com https://www.googletagmanager.com; img-src 'self' data: https://www.google-analytics.com; form-action 'self'; frame-src 'self';
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self' https://cloudflareinsights.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://www.googletagmanager.com; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com; form-action 'self'; frame-src 'self';
   Strict-Transport-Security: max-age=31536000; includeSubDomains
   cf-edge-cache: no-minify, no-rocket-loader, no-mirage, no-early-hints
   cf-apo: off
+  Cache-Control: public, max-age=300
 
-# HTML pages — short browser cache, long edge cache via stale-while-revalidate
-/*.html
-  Cache-Control: public, max-age=600, stale-while-revalidate=86400
-  Content-Type: text/html; charset=utf-8
-  Vary: Accept-Encoding
+# Pages (HTML): the catch-all rule above is the only one that reaches them.
+# Pages serves a page at its bare address (/brooklyn, /california) and matches
+# this file against that address, so rules like /*.html or /cities/* never apply.
+# So every page gets a 5-minute browser cache from the "/*" block, and each rule
+# below clears it first with "! Cache-Control" and sets its own. Without that
+# line, Pages would join the two values into one broken header.
+# A CMS edit can therefore show up to 5 minutes late for someone who just
+# viewed the page; assets are cache-busted by ?v= so they are not affected.
 
-# Homepage — same caching as other HTML (was no-store, which forced re-download
-# on every visit and is wasteful on a static site)
-/index.html
-  Cache-Control: public, max-age=600, stale-while-revalidate=86400
-
-# JSON files
-/*.json
+# JSON files. Written as separate, non-overlapping rules on purpose: when two
+# rules match one URL, Pages joins their Cache-Control values into one broken
+# header instead of letting the more specific rule win.
+#
+# The search index is short-lived: it changes on every build, and the header
+# search reads it without a version in the URL, so a long cache would leave
+# search missing new pages (or linking to removed ones) after a deploy.
+/data/title-index.json
+  ! Cache-Control
+  Cache-Control: public, max-age=60, must-revalidate
+  Content-Type: application/json
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, OPTIONS
+/data/locations/*
+  ! Cache-Control
+  Cache-Control: public, max-age=3600
+  Content-Type: application/json
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, OPTIONS
+/data/states/*
+  ! Cache-Control
+  Cache-Control: public, max-age=3600
+  Content-Type: application/json
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, OPTIONS
+/data/topics/*
+  ! Cache-Control
+  Cache-Control: public, max-age=3600
+  Content-Type: application/json
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, OPTIONS
+/data/stats.json
+  ! Cache-Control
+  Cache-Control: public, max-age=3600
+  Content-Type: application/json
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, OPTIONS
+/data/redirects.json
+  ! Cache-Control
   Cache-Control: public, max-age=3600
   Content-Type: application/json
   Access-Control-Allow-Origin: *
@@ -28,12 +64,14 @@
 
 # Static JS — long-lived, cache-bust via filename/version query
 /*.js
+  ! Cache-Control
   Cache-Control: public, max-age=31536000, immutable
   Content-Type: application/javascript; charset=utf-8
   Access-Control-Allow-Origin: *
 
 # CSS — long-lived (was no-store; that re-downloaded ~96KB on every page load)
 /*.css
+  ! Cache-Control
   Cache-Control: public, max-age=31536000, immutable
   Content-Type: text/css; charset=utf-8
   Vary: Accept-Encoding
@@ -42,24 +80,33 @@
 # (matches across path segments) but NOT brace expansion `{a,b}`, so the old
 # /*.{png,jpg,…} rule silently matched nothing and images fell back to no cache.
 /*.png
+  ! Cache-Control
   Cache-Control: public, max-age=604800
 /*.jpg
+  ! Cache-Control
   Cache-Control: public, max-age=604800
 /*.jpeg
+  ! Cache-Control
   Cache-Control: public, max-age=604800
 /*.gif
+  ! Cache-Control
   Cache-Control: public, max-age=604800
 /*.ico
+  ! Cache-Control
   Cache-Control: public, max-age=604800
 /*.svg
+  ! Cache-Control
   Cache-Control: public, max-age=604800
 /*.webp
+  ! Cache-Control
   Cache-Control: public, max-age=604800
 
 # Fonts (self-hosted woff2 in /assets/fonts/). Same brace-glob caveat as images.
 /*.woff2
+  ! Cache-Control
   Cache-Control: public, max-age=31536000, immutable
   Access-Control-Allow-Origin: *
 /*.woff
+  ! Cache-Control
   Cache-Control: public, max-age=31536000, immutable
   Access-Control-Allow-Origin: *
